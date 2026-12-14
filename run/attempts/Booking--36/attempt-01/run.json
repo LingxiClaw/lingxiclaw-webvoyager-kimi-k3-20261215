@@ -1,0 +1,201 @@
+{
+  "benchmark_contract": {
+    "valid": true,
+    "violations": [],
+    "allowed_non_browser_meta_tools": [
+      "expand_capability",
+      "update_plan",
+      "write_todos"
+    ]
+  },
+  "final_screenshot_capture": null,
+  "browser_owner_cleanup": {
+    "session_id": "webvoyager-85f735e72bbae0fb97d67893f9f13d06",
+    "stopped": true,
+    "deleted": true,
+    "isolation_confirmed": true,
+    "errors": [],
+    "delete_attempts": 1,
+    "stop": {
+      "session_id": "webvoyager-85f735e72bbae0fb97d67893f9f13d06",
+      "cancelled": false,
+      "completed": true
+    },
+    "delete": {
+      "browserOwnerReleased": true,
+      "removed": true
+    },
+    "elapsed_seconds": 2.377015665988438,
+    "cleanup_error": false
+  },
+  "phase_seconds": {
+    "agent": 245.0947136659961,
+    "cleanup": 2.377015665988438
+  },
+  "evidence_profile": "evidence-v2",
+  "judge_input_path": null,
+  "evidence_error": null,
+  "browser_instance_pid": null,
+  "model_config_snapshot": {
+    "requested_model": "Kimi-K3(MoMA)",
+    "effective_model": "ydy-kimi-K3",
+    "worker_runtime_model": "deepseek-v4-flash",
+    "catalog_model_name": "ydy-kimi-K3",
+    "catalog_model_id": 78,
+    "temperature": 0.0,
+    "max_output_tokens": 65536,
+    "worker_runtime": {
+      "api_base": "http://127.0.0.1:18100/v1/server/ai/llm/gw/v1",
+      "mcp_url": "http://127.0.0.1:18100/v1/mcp/lingxiclaw/default",
+      "access_base_url": "http://127.0.0.1:18100/v1",
+      "model": "deepseek-v4-flash",
+      "workdir": "[LOCAL_PATH]",
+      "db_path": "[LOCAL_PATH]/worker.db",
+      "max_turns": 256,
+      "context_window_tokens": 128000,
+      "max_run_duration_seconds": 2700,
+      "max_tool_calls": 192,
+      "command_timeout_seconds": 30,
+      "security_detection": {
+        "enabled": true,
+        "endpoint": "http://127.0.0.1:17688",
+        "mode": "block",
+        "scope": "all",
+        "timeout_seconds": 5.0,
+        "user_id_present": false
+      }
+    },
+    "model_limits": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 1000000,
+      "max_thinking_tokens": 1000000
+    },
+    "parameter_transport": {
+      "model": "top-level ChatRequest.model",
+      "temperature": "ChatRequest.metadata.webvoyager_eval.temperature",
+      "max_output_tokens": "ChatRequest.metadata.webvoyager_eval.max_output_tokens",
+      "note": "The local Lingxi /v1/chat schema exposes model directly but does not expose temperature/max_output_tokens as top-level fields. Those two values are sent as audit metadata and recorded as requested values; the worker must expose them separately to prove backend enforcement."
+    }
+  },
+  "prompt_sha256": "f73f43fe9558c92a2faefdf58c74ce217d750930991c47148dacf2e5afc9f03a",
+  "rate_limit_delay_seconds": null,
+  "isolation_lost": false,
+  "not_dispatched": false,
+  "schema_version": 1,
+  "task": {
+    "web_name": "Booking",
+    "id": "Booking--36",
+    "ques": "Search for a budget hotel in Rome under $100 per night for one adult from July 20 to July 23, 2027. Sort the results by price, identify if any of top three results offer breakfast.",
+    "web": "https://www.booking.com/"
+  },
+  "status": "error",
+  "started_at": "2026-12-14T13:31:52.304941Z",
+  "ended_at": "2026-12-14T13:35:59.781434+00:00",
+  "duration_seconds": 247.473,
+  "steps": 0,
+  "browser_operations": [],
+  "browser_budget": null,
+  "final_answer": "",
+  "agent_claimed_success": null,
+  "errors": [],
+  "screenshot_paths": [],
+  "history_path": null,
+  "final_state_path": null,
+  "usage": null,
+  "exception_type": "LingxiHTTPError",
+  "exception_message": "Lingxi HTTP 500: {\"error\":\"agent stopped after repeatedly requesting the same tools without making progress\"}",
+  "attempt_number": 1,
+  "session_id": "webvoyager-85f735e72bbae0fb97d67893f9f13d06",
+  "lingxi_error": "LingxiHTTPError: Lingxi HTTP 500: {\"error\":\"agent stopped after repeatedly requesting the same tools without making progress\"}",
+  "http_status": 500,
+  "max_browser_commands": 100,
+  "http_error_sha256": "716fa80fa1f03fc08e18e89c784dc5da7b00183362b1275f690d37ab90dcd19c",
+  "task_timeout_seconds": 4800,
+  "task_deadline_exceeded": false,
+  "lingxi_api_requests": [
+    {
+      "request_index": 1,
+      "session_id": "webvoyager-85f735e72bbae0fb97d67893f9f13d06",
+      "purpose": "browser_operation_v2_agent",
+      "endpoint": "http://127.0.0.1:18721/v1/chat",
+      "started_at": "2026-12-14T13:31:52.305379+00:00",
+      "model": "ydy-kimi-K3",
+      "temperature": 0.0,
+      "max_output_tokens": 65536,
+      "timeout_seconds": 4800,
+      "image_inputs": [],
+      "latency_scope": "lingxi_v1_chat_round_trip_including_agent_loop",
+      "status": "error",
+      "http_status": 500,
+      "exception_type": "LingxiHTTPError",
+      "exception_message": "Lingxi HTTP 500: {\"error\":\"agent stopped after repeatedly requesting the same tools without making progress\"}",
+      "ended_at": "2026-12-14T13:35:57.402743+00:00",
+      "elapsed_ms": 245094.229
+    }
+  ],
+  "model_config": {
+    "requested_model": "Kimi-K3(MoMA)",
+    "effective_model": "ydy-kimi-K3",
+    "worker_runtime_model": "deepseek-v4-flash",
+    "catalog_model_name": "ydy-kimi-K3",
+    "catalog_model_id": 78,
+    "temperature": 0.0,
+    "max_output_tokens": 65536,
+    "worker_runtime": {
+      "api_base": "http://127.0.0.1:18100/v1/server/ai/llm/gw/v1",
+      "mcp_url": "http://127.0.0.1:18100/v1/mcp/lingxiclaw/default",
+      "access_base_url": "http://127.0.0.1:18100/v1",
+      "model": "deepseek-v4-flash",
+      "workdir": "[LOCAL_PATH]",
+      "db_path": "[LOCAL_PATH]/worker.db",
+      "max_turns": 256,
+      "context_window_tokens": 128000,
+      "max_run_duration_seconds": 2700,
+      "max_tool_calls": 192,
+      "command_timeout_seconds": 30,
+      "security_detection": {
+        "enabled": true,
+        "endpoint": "http://127.0.0.1:17688",
+        "mode": "block",
+        "scope": "all",
+        "timeout_seconds": 5.0,
+        "user_id_present": false
+      }
+    },
+    "model_limits": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 1000000,
+      "max_thinking_tokens": 1000000
+    },
+    "parameter_transport": {
+      "model": "top-level ChatRequest.model",
+      "temperature": "ChatRequest.metadata.webvoyager_eval.temperature",
+      "max_output_tokens": "ChatRequest.metadata.webvoyager_eval.max_output_tokens",
+      "note": "The local Lingxi /v1/chat schema exposes model directly but does not expose temperature/max_output_tokens as top-level fields. Those two values are sent as audit metadata and recorded as requested values; the worker must expose them separately to prove backend enforcement."
+    }
+  },
+  "browser_interface": "browser_use_v2",
+  "v2_visual_evidence": {
+    "explicit_screenshot_call": false,
+    "explicit_screenshot_evidence": false,
+    "final_observe_screenshot": false,
+    "worker_evidence_screenshot_count": 0,
+    "judge_image_count": 0,
+    "evidence_owner": "external_evaluator",
+    "window_title_matched": null,
+    "window_selection_fallback": null,
+    "accepted_source": null
+  },
+  "v2_tool_catalog": [
+    "browser_v2_session",
+    "browser_v2_tabs",
+    "browser_v2_navigate",
+    "browser_v2_observe",
+    "browser_v2_act",
+    "browser_v2_run",
+    "browser_v2_wait",
+    "browser_v2_screenshot",
+    "browser_v2_eval",
+    "browser_v2_capability"
+  ]
+}
