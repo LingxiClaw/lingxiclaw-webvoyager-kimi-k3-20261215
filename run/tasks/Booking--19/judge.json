@@ -1,0 +1,43 @@
+{
+  "request_count": 1,
+  "input_sha256": "be17419a7ccdfd369b064805f55b9fe8a42d7d9006225da6caa5c072ed8789c2",
+  "prompt_sha256": "2868fc7b57e4a25a38ced36bdd47c347784848011eb543e13f7a0715079dde30",
+  "raw_response_path": "judge_raw_response.json",
+  "structured_output_mode": "json_object",
+  "schema_version": 1,
+  "task_id": "Booking--19",
+  "status": "completed",
+  "provider": "ark",
+  "model": "doubao-seed-2-0-pro-260215",
+  "created_at": "2026-12-14T16:32:29.373572Z",
+  "decision": {
+    "verdict": "success",
+    "reason": "All task requirements are met: the search was correctly set for Paris, France with check-in 2027-08-20 and check-out 2027-08-22. The top 3 non-promoted hotels with user ratings above 8.0 are correctly identified as Hôtel San Régis (9.3), L'Hôtel (9.2), Hotel Du Quai Voltaire (9.1), ordered by user review scores.",
+    "evidence": [
+      "Capture diagnostics confirm the search results URL includes dest_id=-1456928 (Paris), checkin=2027-08-20, checkout=2027-08-22 parameters",
+      "Element text e000019 confirms selected dates are displayed as 'Fri 20 Aug — Sun 22 Aug'",
+      "Page text e000030 lists Hôtel San Régis (score 9.3), L'Hôtel (score 9.2), Hotel Du Quai Voltaire (score 9.1), all located in Paris arrondissements with ratings above 8.0",
+      "Final screenshot verifies L'Hôtel has a user rating of 9.2 matching the stated score"
+    ],
+    "confidence": 0.8
+  },
+  "screenshot_paths": [],
+  "final_state_path": null,
+  "usage": {
+    "completion_tokens": 3486,
+    "prompt_tokens": 51539,
+    "total_tokens": 55025,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 3180,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "exception_type": null,
+  "exception_message": null
+}
