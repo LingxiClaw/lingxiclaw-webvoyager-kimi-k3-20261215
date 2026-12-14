@@ -1,0 +1,42 @@
+{
+  "request_count": 1,
+  "input_sha256": "9df8921a9febc185bc0a6d44218a5c6545ac5f653889da453fcd5eb8f54bd822",
+  "prompt_sha256": "2868fc7b57e4a25a38ced36bdd47c347784848011eb543e13f7a0715079dde30",
+  "raw_response_path": "judge_raw_response.json",
+  "structured_output_mode": "json_object",
+  "schema_version": 1,
+  "task_id": "BBC News--24",
+  "status": "completed",
+  "provider": "ark",
+  "model": "doubao-seed-2-0-pro-260215",
+  "created_at": "2026-12-14T16:29:00.263611Z",
+  "decision": {
+    "verdict": "success",
+    "reason": "The agent successfully completed the task: it identified the latest BBC News article about space exploration (published 9 hours ago, confirmed as the most recent among all relevant search results), accessed the full article content, and accurately summarized its key points, with all claims directly supported by captured browser metadata and page text.",
+    "evidence": [
+      "Element text from BBC search results (evidence ID e000007) confirms the article \"What a £100m rocket part gathering dust in English town reveals about Europe's space dilemma\" has a publish timestamp of 9 hours ago, which is newer than all other returned space exploration related articles (other articles dated 4 Dec 2026, 25 Nov 2026 or earlier).",
+      "Full page text capture of the target article (evidence ID e000009, URL https://www.bbc.com/news/articles/cwyvd0j1ml0lo) contains all content matching the key points listed in the agent's summary.",
+      "Capture diagnostics confirm the final accessed URL matches the target article URL, and the window title matches the article headline."
+    ],
+    "confidence": 1.0
+  },
+  "screenshot_paths": [],
+  "final_state_path": null,
+  "usage": {
+    "completion_tokens": 945,
+    "prompt_tokens": 21064,
+    "total_tokens": 22009,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 701,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "exception_type": null,
+  "exception_message": null
+}
