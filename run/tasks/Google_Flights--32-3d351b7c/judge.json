@@ -1,0 +1,43 @@
+{
+  "request_count": 1,
+  "input_sha256": "f8054ad5a78dc8fc8a4910b252ca7d9b02be1c488e9b61531a6384daa82c03e6",
+  "prompt_sha256": "2868fc7b57e4a25a38ced36bdd47c347784848011eb543e13f7a0715079dde30",
+  "raw_response_path": "judge_raw_response.json",
+  "structured_output_mode": "json_object",
+  "schema_version": 1,
+  "task_id": "Google Flights--32",
+  "status": "completed",
+  "provider": "ark",
+  "model": "doubao-seed-2-0-pro-260215",
+  "created_at": "2026-12-14T16:53:19.807226Z",
+  "decision": {
+    "verdict": "success",
+    "reason": "All task requirements are met: search parameters are correct (round-trip from Stockholm to Toronto, departing July 3 2027, returning July 10 2027), results are sorted by shortest travel time (duration), and the shortest total travel time of 10 hr 45 min is identified.",
+    "evidence": [
+      "Capture diagnostics confirm the page title matches \"Stockholm to Toronto | Google Flights\" and the URL contains the correct search parameters: dates 2027-07-03/2027-07-10, origin Stockholm (/m/06mxs), destination Toronto.",
+      "Screenshots verify the search form has origin set to Stockholm, destination set to Toronto, departure date Sat, Jul 3, return date Sat, Jul 10 2027.",
+      "Screenshot evidence shows results are explicitly labeled \"Sorted by duration\", with the top (shortest) result being a Scandinavian Airlines flight with 10 hr 45 min total travel time.",
+      "Browser page text lists all flight durations, confirming the 10 hr 45 min flight is the shortest when sorted by duration."
+    ],
+    "confidence": 0.95
+  },
+  "screenshot_paths": [],
+  "final_state_path": null,
+  "usage": {
+    "completion_tokens": 1136,
+    "prompt_tokens": 59458,
+    "total_tokens": 60594,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 876,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "exception_type": null,
+  "exception_message": null
+}

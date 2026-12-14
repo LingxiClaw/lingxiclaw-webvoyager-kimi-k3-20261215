@@ -1,0 +1,43 @@
+{
+  "request_count": 1,
+  "input_sha256": "9d66cc085df811fdd7ccd30544e39558aa1073e400690f271df434d49bed135d",
+  "prompt_sha256": "2868fc7b57e4a25a38ced36bdd47c347784848011eb543e13f7a0715079dde30",
+  "raw_response_path": "judge_raw_response.json",
+  "structured_output_mode": "json_object",
+  "schema_version": 1,
+  "task_id": "GitHub--7",
+  "status": "completed",
+  "provider": "ark",
+  "model": "doubao-seed-2-0-pro-260215",
+  "created_at": "2026-12-14T16:50:14.607957Z",
+  "decision": {
+    "verdict": "success",
+    "reason": "All task requirements are fully satisfied: the official ALBERT GitHub repository is correctly identified as google-research/albert, the most recent commit is properly located, and the two files changed in that commit are verified via both page element text and the final commit page screenshot.",
+    "evidence": [
+      "Element text from evidence ID e000006 confirms the most recent commit group in the repository's commit history is dated \"Commits on Apr 12, 2023\", the latest date present.",
+      "Element text from evidence ID e000007 confirms the top commit in the latest group has SHA `b772393d3dae115b493258ce8e37c17b2cc62100` and commit message \"Replace deprecated tf.contrib.data.map_and_batch(...) with tf.data.experimental.map_and_batch(...).\"",
+      "Element text from evidence ID e000009 confirms the two files changed in this commit are `classifier_utils.py` and `squad_utils.py`.",
+      "Final screenshot of the commit page at https://github.com/google-research/albert/commit/b772393d3dae115b493258ce8e37c17b2cc62100 verifies the repository is google-research/albert, shows a \"2 files changed\" header, and explicitly lists the two changed files."
+    ],
+    "confidence": 1.0
+  },
+  "screenshot_paths": [],
+  "final_state_path": null,
+  "usage": {
+    "completion_tokens": 1006,
+    "prompt_tokens": 12706,
+    "total_tokens": 13712,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 652,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "exception_type": null,
+  "exception_message": null
+}

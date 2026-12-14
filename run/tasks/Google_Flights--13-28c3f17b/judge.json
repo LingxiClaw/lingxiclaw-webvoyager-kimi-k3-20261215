@@ -1,0 +1,42 @@
+{
+  "request_count": 1,
+  "input_sha256": "0cc2e0d7cc61190284871d3fc29895f41474d174996372346d3d65cfc523dd87",
+  "prompt_sha256": "2868fc7b57e4a25a38ced36bdd47c347784848011eb543e13f7a0715079dde30",
+  "raw_response_path": "judge_raw_response.json",
+  "structured_output_mode": "json_object",
+  "schema_version": 1,
+  "task_id": "Google Flights--13",
+  "status": "completed",
+  "provider": "ark",
+  "model": "doubao-seed-2-0-pro-260215",
+  "created_at": "2026-12-14T16:50:41.281135Z",
+  "decision": {
+    "verdict": "success",
+    "reason": "All task requirements are met: the correct search parameters (origin New York, destination Tokyo, departure July 10 2027, return July 24 2027) are applied, and the cheapest round-trip flight is correctly identified and verified against page text and visual evidence.",
+    "evidence": [
+      "Final window URL matches the expected Google Flights search URL encoding the correct origin, destination, and travel dates",
+      "Page text from the final search results states 'Cheapest from SGD 1,753' and lists the corresponding Air Canada flight: departs LGA 8:30 PM Sat Jul 10 2027, arrives NRT 2:55 PM +2 Jul 12 2027, 2 stops (YUL, YVR), 29 hr 25 min, SGD 1,753 round trip, with the next cheapest flight priced at SGD 1,759 confirming this is the lowest available",
+      "Final screenshot confirms the search parameters are correct (origin New York, destination Tokyo, travel dates Jul 10 and Jul 24 2027) and displays 'Cheapest from SGD 1,753'"
+    ],
+    "confidence": 1.0
+  },
+  "screenshot_paths": [],
+  "final_state_path": null,
+  "usage": {
+    "completion_tokens": 985,
+    "prompt_tokens": 56516,
+    "total_tokens": 57501,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 710,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "exception_type": null,
+  "exception_message": null
+}

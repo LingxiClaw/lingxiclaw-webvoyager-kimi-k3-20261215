@@ -1,0 +1,43 @@
+{
+  "request_count": 1,
+  "input_sha256": "856efab0dd047dee0a6ef5e244d7ac8026c10320d087589ef474f3a5df46aa04",
+  "prompt_sha256": "2868fc7b57e4a25a38ced36bdd47c347784848011eb543e13f7a0715079dde30",
+  "raw_response_path": "judge_raw_response.json",
+  "structured_output_mode": "json_object",
+  "schema_version": 1,
+  "task_id": "Google Flights--2",
+  "status": "completed",
+  "provider": "ark",
+  "model": "doubao-seed-2-0-pro-260215",
+  "created_at": "2026-12-14T16:51:26.754741Z",
+  "decision": {
+    "verdict": "success",
+    "reason": "All task requirements are satisfied: the lowest eligible one-way fare for 1 adult traveling from JFK to Heathrow on the next upcoming June 22 (2027, the only relevant available date as the 2026 date was already past) is confirmed as SGD 435. All search parameters match the task constraints, and the lowest fare is clearly visible in the sorted cheapest flight results.",
+    "evidence": [
+      "Final screenshot verifies search parameters: one-way trip, 1 adult, New York JFK to London LHR, departure date Tue Jun 22, with the Cheapest sort tab active labeled 'Cheapest from SGD 435'",
+      "Final screenshot displays the lowest listed fare as SGD 435 for an Icelandair 1-stop flight via KEF under Other flights",
+      "Page text evidence (e000034) confirms the Icelandair flight (11:10 PM JFK departure on Jun 22, 1 stop at KEF, arriving at LHR) is priced at SGD 435, with no lower eligible fares present in results",
+      "Page text evidence confirms the selected departure date is 2027-06-22, the correct next upcoming June 22 in the 2026-12 search context"
+    ],
+    "confidence": 1.0
+  },
+  "screenshot_paths": [],
+  "final_state_path": null,
+  "usage": {
+    "completion_tokens": 1182,
+    "prompt_tokens": 55333,
+    "total_tokens": 56515,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 890,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "exception_type": null,
+  "exception_message": null
+}

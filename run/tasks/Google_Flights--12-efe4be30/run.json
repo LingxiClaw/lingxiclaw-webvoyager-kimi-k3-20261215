@@ -1,0 +1,3003 @@
+{
+  "benchmark_contract": {
+    "valid": false,
+    "violations": [
+      "forbidden non-V2 tool calls: web_search, execute"
+    ],
+    "allowed_non_browser_meta_tools": [
+      "expand_capability",
+      "update_plan",
+      "write_todos"
+    ]
+  },
+  "final_screenshot_capture": {
+    "version": "capture/v1",
+    "attempts": [
+      {
+        "attempt": 1,
+        "relative_path": "screenshots/final-attempt-01.png",
+        "expected_browser_pid": 70268,
+        "reason": "RuntimeError: no Chrome window title matched expected title \"Find Cheap Flights from Singapore to London - Google Flights\"; candidates: id=8310 title=\"New York to London | Google Flights\" bounds=1512x949\n",
+        "decode": "unavailable",
+        "quality": "unknown",
+        "elapsed_seconds": 0.2835722500021802
+      },
+      {
+        "attempt": 2,
+        "relative_path": "screenshots/final-attempt-02.png",
+        "expected_browser_pid": 70268,
+        "reason": "RuntimeError: no Chrome window title matched expected title \"Find Cheap Flights from Singapore to London - Google Flights\"; candidates: id=8310 title=\"New York to London | Google Flights\" bounds=1512x949\n",
+        "decode": "unavailable",
+        "quality": "unknown",
+        "elapsed_seconds": 0.3550794999973732
+      },
+      {
+        "attempt": 3,
+        "relative_path": "screenshots/final-attempt-03.png",
+        "expected_browser_pid": 70268,
+        "reason": "RuntimeError: no Chrome window title matched expected title \"Find Cheap Flights from Singapore to London - Google Flights\"; candidates: id=8310 title=\"New York to London | Google Flights\" bounds=1512x949\n",
+        "decode": "unavailable",
+        "quality": "unknown",
+        "elapsed_seconds": 0.3337562919987249
+      }
+    ],
+    "deadline_seconds": 5.0,
+    "elapsed_seconds": 2.980145708002965,
+    "deadline_overrun_seconds": 0,
+    "selected_path": null,
+    "selected_reason": "no_trusted_decodable_image",
+    "quality": "unavailable",
+    "title_matched": null,
+    "title_mismatch": null,
+    "window_title": null,
+    "expected_title": null,
+    "expected_url": null,
+    "browser_pid_matched": null,
+    "identity_error": false
+  },
+  "browser_owner_cleanup": {
+    "session_id": "webvoyager-949c24a3562e32e70fdfcd5dca523991",
+    "stopped": true,
+    "deleted": true,
+    "isolation_confirmed": true,
+    "errors": [],
+    "delete_attempts": 1,
+    "stop": {
+      "session_id": "webvoyager-949c24a3562e32e70fdfcd5dca523991",
+      "cancelled": false,
+      "completed": true
+    },
+    "delete": {
+      "browserOwnerReleased": true,
+      "removed": true
+    },
+    "elapsed_seconds": 2.4177033329979167,
+    "cleanup_error": false
+  },
+  "phase_seconds": {
+    "agent": 1589.1970935829959,
+    "evidence": 3.5089486249999027,
+    "cleanup": 2.4177033329979167
+  },
+  "evidence_profile": "evidence-v2",
+  "judge_input_path": "judge_input.json",
+  "evidence_error": null,
+  "browser_instance_pid": 70268,
+  "model_config_snapshot": {
+    "requested_model": "Kimi-K3(MoMA)",
+    "effective_model": "ydy-kimi-K3",
+    "worker_runtime_model": "deepseek-v4-flash",
+    "catalog_model_name": "ydy-kimi-K3",
+    "catalog_model_id": 78,
+    "temperature": 0.0,
+    "max_output_tokens": 65536,
+    "worker_runtime": {
+      "api_base": "http://127.0.0.1:18100/v1/server/ai/llm/gw/v1",
+      "mcp_url": "http://127.0.0.1:18100/v1/mcp/lingxiclaw/default",
+      "access_base_url": "http://127.0.0.1:18100/v1",
+      "model": "deepseek-v4-flash",
+      "workdir": "[LOCAL_PATH]",
+      "db_path": "[LOCAL_PATH]/worker.db",
+      "max_turns": 256,
+      "context_window_tokens": 128000,
+      "max_run_duration_seconds": 2700,
+      "max_tool_calls": 192,
+      "command_timeout_seconds": 30,
+      "security_detection": {
+        "enabled": true,
+        "endpoint": "http://127.0.0.1:17688",
+        "mode": "block",
+        "scope": "all",
+        "timeout_seconds": 5.0,
+        "user_id_present": false
+      }
+    },
+    "model_limits": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 1000000,
+      "max_thinking_tokens": 1000000
+    },
+    "parameter_transport": {
+      "model": "top-level ChatRequest.model",
+      "temperature": "ChatRequest.metadata.webvoyager_eval.temperature",
+      "max_output_tokens": "ChatRequest.metadata.webvoyager_eval.max_output_tokens",
+      "note": "The local Lingxi /v1/chat schema exposes model directly but does not expose temperature/max_output_tokens as top-level fields. Those two values are sent as audit metadata and recorded as requested values; the worker must expose them separately to prove backend enforcement."
+    }
+  },
+  "prompt_sha256": "3d33bf812215694c6213fa5b413d2b252def0bcf986c1b8b624d09f2df37701e",
+  "rate_limit_delay_seconds": null,
+  "isolation_lost": false,
+  "not_dispatched": false,
+  "schema_version": 1,
+  "task": {
+    "web_name": "Google Flights",
+    "id": "Google Flights--12",
+    "ques": "Find the best-priced round-trip flight from New York to London leaving on June 25, 2027, and returning on July 5, 2027, with one stop or fewer.",
+    "web": "https://www.google.com/travel/flights/"
+  },
+  "status": "error",
+  "started_at": "2026-12-14T06:57:04.664331Z",
+  "ended_at": "2026-12-14T07:23:39.738074+00:00",
+  "duration_seconds": 1595.127,
+  "steps": 80,
+  "browser_operations": [
+    {
+      "index": 1,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_navigate_1_834f9d71",
+      "tool": "browser_v2_navigate",
+      "arguments": {
+        "url": "https://www.google.com/travel/flights/",
+        "wait_until": "interactive"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 1368.419458,
+      "model_wait_ms": null,
+      "payload_bytes": 1189162,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 1,
+      "result_bytes_in_lingxi_event": 25149
+    },
+    {
+      "index": 2,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_2_3c02ab79",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "input": {
+                "index": 13,
+                "text": "New York"
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 1257.393,
+      "model_wait_ms": null,
+      "payload_bytes": 1112624,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 3,
+      "result_bytes_in_lingxi_event": 28426
+    },
+    {
+      "index": 3,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_3_bf3677a4",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 2728
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 1006.451625,
+      "model_wait_ms": null,
+      "payload_bytes": 1178497,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 5,
+      "result_bytes_in_lingxi_event": 28772
+    },
+    {
+      "index": 4,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_4_6187d75c",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "input": {
+                "index": 13,
+                "text": "London"
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 1255.790791,
+      "model_wait_ms": null,
+      "payload_bytes": 1026611,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 7,
+      "result_bytes_in_lingxi_event": 30405
+    },
+    {
+      "index": 5,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_5_f589ce55",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "input": {
+                "clear": true,
+                "index": 15,
+                "text": "London"
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 1304.045417,
+      "model_wait_ms": null,
+      "payload_bytes": 984706,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 9,
+      "result_bytes_in_lingxi_event": 27582
+    },
+    {
+      "index": 6,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_6_975d650c",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "send_keys": {
+                "keys": "Enter"
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 843.925459,
+      "model_wait_ms": null,
+      "payload_bytes": 1178592,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 11,
+      "result_bytes_in_lingxi_event": 31229
+    },
+    {
+      "index": 7,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_observe_7_88a66964",
+      "tool": "browser_v2_observe",
+      "arguments": {
+        "focus": {
+          "role": "textbox",
+          "text": "Departure"
+        },
+        "mode": "interactive",
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 141.92908300000002,
+      "model_wait_ms": null,
+      "payload_bytes": 1034535,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 11,
+      "result_bytes_in_lingxi_event": 23390
+    },
+    {
+      "index": 8,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_8_a3d1b50b",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 6526
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 3628.129958,
+      "model_wait_ms": null,
+      "payload_bytes": 1230722,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 13,
+      "result_bytes_in_lingxi_event": 32143
+    },
+    {
+      "index": 9,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_9_9833fa63",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "aria-label",
+                  "role"
+                ],
+                "max_results": 10,
+                "selector": "[aria-label*='Next'], [aria-label*='next']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 9.455625,
+      "model_wait_ms": null,
+      "payload_bytes": 2589,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 14,
+      "result_bytes_in_lingxi_event": 19833
+    },
+    {
+      "index": 10,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_10_1029d27f",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 6719
+              }
+            },
+            {
+              "click": {
+                "index": 6719
+              }
+            },
+            {
+              "click": {
+                "index": 6719
+              }
+            },
+            {
+              "click": {
+                "index": 6719
+              }
+            },
+            {
+              "click": {
+                "index": 6719
+              }
+            },
+            {
+              "click": {
+                "index": 6719
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 8537.308083,
+      "model_wait_ms": null,
+      "payload_bytes": 1344573,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 21,
+      "result_bytes_in_lingxi_event": 34686
+    },
+    {
+      "index": 11,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_11_c2f90b44",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "search_page": {
+                "max_results": 10,
+                "pattern": "June|July|January|February|March|April|May|2027"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 5.622417,
+      "model_wait_ms": null,
+      "payload_bytes": 1358,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 22,
+      "result_bytes_in_lingxi_event": 19232
+    },
+    {
+      "index": 12,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_12_498c93f7",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "aria-label",
+                  "role",
+                  "aria-disabled",
+                  "data-iso"
+                ],
+                "max_results": 8,
+                "selector": "[aria-label*='June 25'], [aria-label*='25 June'], [aria-label*='Fri, Jun 25'], [data-iso='20270625']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 8.512916,
+      "model_wait_ms": null,
+      "payload_bytes": 2006,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 23,
+      "result_bytes_in_lingxi_event": 21164
+    },
+    {
+      "index": 13,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_13_5a3eacdf",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 7532
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            },
+            {
+              "find_elements": {
+                "attributes": [
+                  "aria-label",
+                  "role"
+                ],
+                "max_results": 8,
+                "selector": "[aria-label*='July 5, 2027'], [aria-label*='5 July 2027'], [aria-label*='Mon, Jul 5']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 714.785875,
+      "model_wait_ms": null,
+      "payload_bytes": 2823,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 26,
+      "result_bytes_in_lingxi_event": 22702
+    },
+    {
+      "index": 14,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_14_e2d4c3e7",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 7533
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            },
+            {
+              "find_elements": {
+                "attributes": [
+                  "aria-label",
+                  "role"
+                ],
+                "max_results": 5,
+                "selector": "button[aria-label='Done'], [role='button'][aria-label='Done']"
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 1127.791,
+      "model_wait_ms": null,
+      "payload_bytes": 3234,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 29,
+      "result_bytes_in_lingxi_event": 24125
+    },
+    {
+      "index": 15,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_observe_15_f6a13d74",
+      "tool": "browser_v2_observe",
+      "arguments": {
+        "max_tokens": 3000,
+        "mode": "balanced",
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 2440.89075,
+      "model_wait_ms": null,
+      "payload_bytes": 2291891,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 29,
+      "result_bytes_in_lingxi_event": 48171
+    },
+    {
+      "index": 16,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_16_56e4fd0b",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "aria-label",
+                  "value"
+                ],
+                "max_results": 6,
+                "selector": "input[aria-label='Where from?'], input[aria-label='Where to?'], input[aria-label='Departure'], input[aria-label='Return']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 17.720792,
+      "model_wait_ms": null,
+      "payload_bytes": 5104,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 30,
+      "result_bytes_in_lingxi_event": 28722
+    },
+    {
+      "index": 17,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_17_4e25db72",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 6017
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 3245.8150419999997,
+      "model_wait_ms": null,
+      "payload_bytes": 1272451,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 32,
+      "result_bytes_in_lingxi_event": 36588
+    },
+    {
+      "index": 18,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_18_e161c72d",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "aria-label",
+                  "role"
+                ],
+                "max_results": 6,
+                "selector": "button[aria-label='Done'], button[aria-label='Close'], [role='button'][aria-label*='Done'], [aria-label='Back']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 11.780666,
+      "model_wait_ms": null,
+      "payload_bytes": 3933,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 33,
+      "result_bytes_in_lingxi_event": 28573
+    },
+    {
+      "index": 19,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_19_fb1fbadb",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "send_keys": {
+                "keys": "Escape"
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 3347.926542,
+      "model_wait_ms": null,
+      "payload_bytes": 1294258,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 35,
+      "result_bytes_in_lingxi_event": 38920
+    },
+    {
+      "index": 20,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_20_a014f757",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 7621
+              }
+            },
+            {
+              "input": {
+                "clear": true,
+                "index": 7621,
+                "text": "Jun 25, 2027"
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 4309.65025,
+      "model_wait_ms": null,
+      "payload_bytes": 1294510,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 38,
+      "result_bytes_in_lingxi_event": 38047
+    },
+    {
+      "index": 21,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_21_5f869eb6",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 2320
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            },
+            {
+              "find_elements": {
+                "attributes": [
+                  "aria-label",
+                  "value"
+                ],
+                "max_results": 8,
+                "selector": "input[aria-label='Where from?'], input[aria-label='Where to?'], input[aria-label='Departure'], input[aria-label='Return']"
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 824.680042,
+      "model_wait_ms": null,
+      "payload_bytes": 240289,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 41,
+      "result_bytes_in_lingxi_event": 37625
+    },
+    {
+      "index": 22,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_navigate_22_b1ee7003",
+      "tool": "browser_v2_navigate",
+      "arguments": {
+        "url": "https://www.google.com/travel/flights?tfs=CBwQARocagwIAhIIL20vMDZ0MnRyDAgDEggvbS8wNGpwbBocagwIAxIIL20vMDRqcGxyDAgCEggvbS8wNnQydEABSAFwAYIBCwj___________8BmAEB&tfu=KgIIAw",
+        "wait_until": "interactive"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 1332.6967080000002,
+      "model_wait_ms": null,
+      "payload_bytes": 1319654,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 42,
+      "result_bytes_in_lingxi_event": 40547
+    },
+    {
+      "index": 23,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_23_7a1d6685",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 22425
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 1415.3450839999998,
+      "model_wait_ms": null,
+      "payload_bytes": 1190924,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 44,
+      "result_bytes_in_lingxi_event": 43239
+    },
+    {
+      "index": 24,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_24_d2b1b196",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "input": {
+                "clear": true,
+                "index": 18465,
+                "text": "New York"
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 1648.818291,
+      "model_wait_ms": null,
+      "payload_bytes": 1070239,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 46,
+      "result_bytes_in_lingxi_event": 42288
+    },
+    {
+      "index": 25,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_25_5f413b19",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "send_keys": {
+                "keys": "Enter"
+              }
+            },
+            {
+              "wait": {
+                "seconds": 2
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 2160.670375,
+      "model_wait_ms": null,
+      "payload_bytes": 1264173,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 48,
+      "result_bytes_in_lingxi_event": 43102
+    },
+    {
+      "index": 26,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_26_636d3056",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "aria-label",
+                  "value",
+                  "input_value"
+                ],
+                "max_results": 8,
+                "selector": "input[aria-label='Where from?'], input[aria-label='Where to?'], input[aria-label='Departure'], input[aria-label='Return']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 14.808792,
+      "model_wait_ms": null,
+      "payload_bytes": 4897,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 49,
+      "result_bytes_in_lingxi_event": 35608
+    },
+    {
+      "index": 27,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_27_ec48c162",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 23959
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 4887.879166000001,
+      "model_wait_ms": null,
+      "payload_bytes": 1247598,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 51,
+      "result_bytes_in_lingxi_event": 45632
+    },
+    {
+      "index": 28,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_28_fd3afccf",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "aria-label",
+                  "role"
+                ],
+                "max_results": 4,
+                "selector": "button[aria-label='Next']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 11.300458,
+      "model_wait_ms": null,
+      "payload_bytes": 3188,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 52,
+      "result_bytes_in_lingxi_event": 34512
+    },
+    {
+      "index": 29,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_29_cf397041",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 26460
+              }
+            },
+            {
+              "click": {
+                "index": 26460
+              }
+            },
+            {
+              "click": {
+                "index": 26460
+              }
+            },
+            {
+              "click": {
+                "index": 26460
+              }
+            },
+            {
+              "click": {
+                "index": 26460
+              }
+            },
+            {
+              "click": {
+                "index": 26460
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 9961.157833,
+      "model_wait_ms": null,
+      "payload_bytes": 1359481,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 59,
+      "result_bytes_in_lingxi_event": 48563
+    },
+    {
+      "index": 30,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_30_95b0ea10",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "aria-label",
+                  "role"
+                ],
+                "max_results": 4,
+                "selector": "[aria-label='Friday, June 25, 2027']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 11.942208,
+      "model_wait_ms": null,
+      "payload_bytes": 2013,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 60,
+      "result_bytes_in_lingxi_event": 34253
+    },
+    {
+      "index": 31,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_31_fc0e23af",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 27274
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            },
+            {
+              "find_elements": {
+                "attributes": [
+                  "aria-label",
+                  "role"
+                ],
+                "max_results": 4,
+                "selector": "[aria-label='Monday, July 5, 2027']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 710.7956250000001,
+      "model_wait_ms": null,
+      "payload_bytes": 2830,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 63,
+      "result_bytes_in_lingxi_event": 35788
+    },
+    {
+      "index": 32,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_32_ed8bcc86",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 27275
+              }
+            },
+            {
+              "wait": {
+                "seconds": 3
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 6882.380958,
+      "model_wait_ms": null,
+      "payload_bytes": 1449965,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 65,
+      "result_bytes_in_lingxi_event": 48744
+    },
+    {
+      "index": 33,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_33_4892e1f3",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "aria-label",
+                  "input_value",
+                  "value"
+                ],
+                "max_results": 8,
+                "selector": "input[aria-label='Departure'], input[aria-label='Return']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 10.495917,
+      "model_wait_ms": null,
+      "payload_bytes": 3816,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 66,
+      "result_bytes_in_lingxi_event": 39053
+    },
+    {
+      "index": 34,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_34_4eeebc84",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "aria-label",
+                  "role",
+                  "in_active_dialog",
+                  "visible"
+                ],
+                "max_results": 10,
+                "selector": "button"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 31.915625,
+      "model_wait_ms": null,
+      "payload_bytes": 7299,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 67,
+      "result_bytes_in_lingxi_event": 44544
+    },
+    {
+      "index": 35,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_35_a80061de",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 26342
+              }
+            },
+            {
+              "wait": {
+                "seconds": 5
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 5345.779083,
+      "model_wait_ms": null,
+      "payload_bytes": 1256802,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 69,
+      "result_bytes_in_lingxi_event": 62743
+    },
+    {
+      "index": 36,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_36_b7975d11",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "page_markdown": {}
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 479.0155,
+      "model_wait_ms": null,
+      "payload_bytes": 22512,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 70,
+      "result_bytes_in_lingxi_event": 71483
+    },
+    {
+      "index": 37,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_37_b5306901",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "wait": {
+                "seconds": 4
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 3499.533958,
+      "model_wait_ms": null,
+      "payload_bytes": 1104683,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 71,
+      "result_bytes_in_lingxi_event": 40372
+    },
+    {
+      "index": 38,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_38_d34a7f37",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "search_page": {
+                "max_results": 20,
+                "pattern": "Nonstop|1 stop|\\$|SGD|hr |Best|Cheapest"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 6.095666,
+      "model_wait_ms": null,
+      "payload_bytes": 1428,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 72,
+      "result_bytes_in_lingxi_event": 38697
+    },
+    {
+      "index": 39,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_observe_39_f43f798a",
+      "tool": "browser_v2_observe",
+      "arguments": {
+        "max_tokens": 3000,
+        "mode": "balanced",
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 518.217208,
+      "model_wait_ms": null,
+      "payload_bytes": 1826470,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 72,
+      "result_bytes_in_lingxi_event": 61360
+    },
+    {
+      "index": 40,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_40_22728cc1",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "role",
+                  "aria-label",
+                  "text"
+                ],
+                "max_results": 20,
+                "selector": "[role='listitem'], li, [data-fs], ul li"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 27.010916,
+      "model_wait_ms": null,
+      "payload_bytes": 13623,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 73,
+      "result_bytes_in_lingxi_event": 58072
+    },
+    {
+      "index": 41,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_41_b9cb0556",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "scroll": {
+                "down": true,
+                "index": 18635,
+                "pages": 1
+              }
+            },
+            {
+              "wait": {
+                "seconds": 2
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 1803.231,
+      "model_wait_ms": null,
+      "payload_bytes": 1256864,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 75,
+      "result_bytes_in_lingxi_event": 44403
+    },
+    {
+      "index": 42,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_42_586fa176",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 18464
+              }
+            },
+            {
+              "wait": {
+                "seconds": 1
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 1450.697833,
+      "model_wait_ms": null,
+      "payload_bytes": 1113141,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 77,
+      "result_bytes_in_lingxi_event": 52709
+    },
+    {
+      "index": 43,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_43_95370ad8",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "send_keys": {
+                "keys": "Escape"
+              }
+            },
+            {
+              "wait": {
+                "seconds": 2
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 2189.231375,
+      "model_wait_ms": null,
+      "payload_bytes": 1257121,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 79,
+      "result_bytes_in_lingxi_event": 46435
+    },
+    {
+      "index": 44,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_screenshot_44_e46125da",
+      "tool": "browser_v2_screenshot",
+      "arguments": {
+        "mode": "viewport",
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 115.662042,
+      "model_wait_ms": null,
+      "payload_bytes": 1543,
+      "screenshot_bytes": 360342,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 79,
+      "result_bytes_in_lingxi_event": 44819
+    },
+    {
+      "index": 45,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_45_58e04e99",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "role",
+                  "aria-label",
+                  "text"
+                ],
+                "max_results": 6,
+                "selector": "button[aria-label*='Search'], [role='button']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 60.789334,
+      "model_wait_ms": null,
+      "payload_bytes": 4804,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 80,
+      "result_bytes_in_lingxi_event": 50705
+    },
+    {
+      "index": 46,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_46_577ac314",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "role",
+                  "aria-label",
+                  "text"
+                ],
+                "include_text": true,
+                "max_results": 8,
+                "selector": "div[role='button'], button"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 63.920458,
+      "model_wait_ms": null,
+      "payload_bytes": 6362,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 81,
+      "result_bytes_in_lingxi_event": 53454
+    },
+    {
+      "index": 47,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_47_293da92f",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "role",
+                  "text"
+                ],
+                "include_text": true,
+                "max_results": 8,
+                "selector": "div[role='button'][jsaction], [aria-label*='Search'], div"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 369.674375,
+      "model_wait_ms": null,
+      "payload_bytes": 6179,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 82,
+      "result_bytes_in_lingxi_event": 53841
+    },
+    {
+      "index": 48,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_48_bacdee68",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "coordinate_x": 1073,
+                "coordinate_y": 471
+              }
+            },
+            {
+              "wait": {
+                "seconds": 5
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 8740.231958,
+      "model_wait_ms": null,
+      "payload_bytes": 1286544,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 84,
+      "result_bytes_in_lingxi_event": 59828
+    },
+    {
+      "index": 49,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_screenshot_49_797b2c9a",
+      "tool": "browser_v2_screenshot",
+      "arguments": {
+        "mode": "viewport",
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 132.12870800000002,
+      "model_wait_ms": null,
+      "payload_bytes": 1543,
+      "screenshot_bytes": 425442,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 84,
+      "result_bytes_in_lingxi_event": 48817
+    },
+    {
+      "index": 50,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_50_278e5aa9",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "coordinate_x": 2375,
+                "coordinate_y": 1637
+              }
+            },
+            {
+              "wait": {
+                "seconds": 6
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 9850.67225,
+      "model_wait_ms": null,
+      "payload_bytes": 1125814,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 86,
+      "result_bytes_in_lingxi_event": 55075
+    },
+    {
+      "index": 51,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_screenshot_51_56c7afc4",
+      "tool": "browser_v2_screenshot",
+      "arguments": {
+        "mode": "viewport",
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 141.642375,
+      "model_wait_ms": null,
+      "payload_bytes": 1543,
+      "screenshot_bytes": 429448,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 86,
+      "result_bytes_in_lingxi_event": 51017
+    },
+    {
+      "index": 52,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_52_9cdc6815",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "coordinate_x": 2382,
+                "coordinate_y": 1637
+              }
+            },
+            {
+              "wait": {
+                "seconds": 6
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 10172.491584,
+      "model_wait_ms": null,
+      "payload_bytes": 1096934,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 88,
+      "result_bytes_in_lingxi_event": 54518
+    },
+    {
+      "index": 53,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_screenshot_53_f698041c",
+      "tool": "browser_v2_screenshot",
+      "arguments": {
+        "mode": "viewport",
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 135.653083,
+      "model_wait_ms": null,
+      "payload_bytes": 1543,
+      "screenshot_bytes": 429448,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 88,
+      "result_bytes_in_lingxi_event": 52463
+    },
+    {
+      "index": 54,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_54_1b10d6d9",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "coordinate_x": 2382,
+                "coordinate_y": 1637
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 4520.600792,
+      "model_wait_ms": null,
+      "payload_bytes": 1096523,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 89,
+      "result_bytes_in_lingxi_event": 55577
+    },
+    {
+      "index": 55,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_screenshot_55_8575b6c1",
+      "tool": "browser_v2_screenshot",
+      "arguments": {
+        "mode": "viewport",
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 126.755833,
+      "model_wait_ms": null,
+      "payload_bytes": 1543,
+      "screenshot_bytes": 429448,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 89,
+      "result_bytes_in_lingxi_event": 53917
+    },
+    {
+      "index": 56,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_56_3de66e09",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "role",
+                  "aria-label",
+                  "text"
+                ],
+                "include_text": true,
+                "max_results": 8,
+                "selector": "div[role='button']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 41.6525,
+      "model_wait_ms": null,
+      "payload_bytes": 6112,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 90,
+      "result_bytes_in_lingxi_event": 61349
+    },
+    {
+      "index": 57,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_57_16d6f525",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "role",
+                  "aria-label",
+                  "text"
+                ],
+                "include_text": true,
+                "max_results": 10,
+                "selector": "button"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 30.972375,
+      "model_wait_ms": null,
+      "payload_bytes": 7363,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 91,
+      "result_bytes_in_lingxi_event": 63828
+    },
+    {
+      "index": 58,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_58_84eb4201",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 28059
+              }
+            },
+            {
+              "wait": {
+                "seconds": 6
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 6349.554708000001,
+      "model_wait_ms": null,
+      "payload_bytes": 1256716,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 93,
+      "result_bytes_in_lingxi_event": 59431
+    },
+    {
+      "index": 59,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_screenshot_59_6883e3ae",
+      "tool": "browser_v2_screenshot",
+      "arguments": {
+        "mode": "viewport",
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 106.829167,
+      "model_wait_ms": null,
+      "payload_bytes": 1543,
+      "screenshot_bytes": 360162,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 93,
+      "result_bytes_in_lingxi_event": 57590
+    },
+    {
+      "index": 60,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_60_4f4333f5",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "coordinate_x": 1500,
+                "coordinate_y": 1091
+              }
+            },
+            {
+              "wait": {
+                "seconds": 6
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 6230.226458,
+      "model_wait_ms": null,
+      "payload_bytes": 1105818,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 95,
+      "result_bytes_in_lingxi_event": 61150
+    },
+    {
+      "index": 61,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_screenshot_61_85b0f931",
+      "tool": "browser_v2_screenshot",
+      "arguments": {
+        "mode": "viewport",
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 122.229375,
+      "model_wait_ms": null,
+      "payload_bytes": 1543,
+      "screenshot_bytes": 359742,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 95,
+      "result_bytes_in_lingxi_event": 59787
+    },
+    {
+      "index": 62,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_62_6dadf211",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "coordinate_x": 1500,
+                "coordinate_y": 1091
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 977.902875,
+      "model_wait_ms": null,
+      "payload_bytes": 1104622,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 96,
+      "result_bytes_in_lingxi_event": 62795
+    },
+    {
+      "index": 63,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_63_96f70ca5",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 25409
+              }
+            },
+            {
+              "wait": {
+                "seconds": 6
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 6229.840375,
+      "model_wait_ms": null,
+      "payload_bytes": 1105094,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 98,
+      "result_bytes_in_lingxi_event": 63945
+    },
+    {
+      "index": 64,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_screenshot_64_2c1a0aae",
+      "tool": "browser_v2_screenshot",
+      "arguments": {
+        "mode": "viewport",
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 121.580416,
+      "model_wait_ms": null,
+      "payload_bytes": 1543,
+      "screenshot_bytes": 359742,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 98,
+      "result_bytes_in_lingxi_event": 61967
+    },
+    {
+      "index": 65,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_65_ac252bfd",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "coordinate_x": 1890,
+                "coordinate_y": 942
+              }
+            },
+            {
+              "send_keys": {
+                "keys": "Enter"
+              }
+            },
+            {
+              "wait": {
+                "seconds": 6
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 6470.683667,
+      "model_wait_ms": null,
+      "payload_bytes": 1105457,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 101,
+      "result_bytes_in_lingxi_event": 65822
+    },
+    {
+      "index": 66,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_66_032e81bc",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "role",
+                  "aria-label",
+                  "text",
+                  "class"
+                ],
+                "include_text": true,
+                "max_results": 15,
+                "selector": "div"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 372.826709,
+      "model_wait_ms": null,
+      "payload_bytes": 10670,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 102,
+      "result_bytes_in_lingxi_event": 76205
+    },
+    {
+      "index": 67,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_67_dc82fb85",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "coordinate_x": 1890,
+                "coordinate_y": 942
+              }
+            },
+            {
+              "send_keys": {
+                "keys": "Escape"
+              }
+            },
+            {
+              "send_keys": {
+                "keys": "Tab"
+              }
+            },
+            {
+              "send_keys": {
+                "keys": "Tab"
+              }
+            },
+            {
+              "send_keys": {
+                "keys": "Tab"
+              }
+            },
+            {
+              "send_keys": {
+                "keys": "Enter"
+              }
+            },
+            {
+              "wait": {
+                "seconds": 6
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 7522.623667,
+      "model_wait_ms": null,
+      "payload_bytes": 1111585,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 109,
+      "result_bytes_in_lingxi_event": 71420
+    },
+    {
+      "index": 68,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_screenshot_68_c420cf1d",
+      "tool": "browser_v2_screenshot",
+      "arguments": {
+        "mode": "viewport",
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 116.584458,
+      "model_wait_ms": null,
+      "payload_bytes": 1543,
+      "screenshot_bytes": 355535,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 109,
+      "result_bytes_in_lingxi_event": 65636
+    },
+    {
+      "index": 69,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_69_7db61191",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "role",
+                  "aria-label",
+                  "text"
+                ],
+                "include_text": true,
+                "max_results": 10,
+                "selector": "div[role='button']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 33.866958000000004,
+      "model_wait_ms": null,
+      "payload_bytes": 6597,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 110,
+      "result_bytes_in_lingxi_event": 73960
+    },
+    {
+      "index": 70,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_70_46c83395",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "role",
+                  "aria-label",
+                  "text"
+                ],
+                "include_text": true,
+                "max_results": 6,
+                "selector": "[aria-label='Search'], button[aria-label='Search']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 9.869416,
+      "model_wait_ms": null,
+      "payload_bytes": 2040,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 111,
+      "result_bytes_in_lingxi_event": 67871
+    },
+    {
+      "index": 71,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_71_f970e2cc",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 25403
+              }
+            },
+            {
+              "wait": {
+                "seconds": 6
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 684.572042,
+      "model_wait_ms": null,
+      "payload_bytes": 903177,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 113,
+      "result_bytes_in_lingxi_event": 82149
+    },
+    {
+      "index": 72,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_72_fb1551f1",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "wait": {
+                "seconds": 6
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 5116.070959,
+      "model_wait_ms": null,
+      "payload_bytes": 912176,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 114,
+      "result_bytes_in_lingxi_event": 71437
+    },
+    {
+      "index": 73,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_navigate_73_76f090ee",
+      "tool": "browser_v2_navigate",
+      "arguments": {
+        "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhopEgoyMDI3LTA2LTI1ag0IAxIJL20vMDJfMjg2cgwIAxIIL20vMDRqcGwaKRIKMjAyNy0wNy0wNWoMCAMSCC9tLzA0anBscg0IAxIJL20vMDJfMjg2QAFIAXABggELCP___________wGYAQE",
+        "wait_until": "load"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 2402.094209,
+      "model_wait_ms": null,
+      "payload_bytes": 905315,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 115,
+      "result_bytes_in_lingxi_event": 83016
+    },
+    {
+      "index": 74,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_74_647a53b0",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "page_markdown": {}
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 2831.566084,
+      "model_wait_ms": null,
+      "payload_bytes": 23466,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 116,
+      "result_bytes_in_lingxi_event": 105493
+    },
+    {
+      "index": 75,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_75_48e81e2b",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "role",
+                  "aria-label",
+                  "text"
+                ],
+                "include_text": true,
+                "max_results": 15,
+                "selector": "li"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 26.557792,
+      "model_wait_ms": null,
+      "payload_bytes": 11701,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 117,
+      "result_bytes_in_lingxi_event": 86515
+    },
+    {
+      "index": 76,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_9_dae30691",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "role",
+                  "aria-label",
+                  "text"
+                ],
+                "include_text": true,
+                "max_results": 6,
+                "selector": "[role='tab'], button, [data-st]"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 40.75475,
+      "model_wait_ms": null,
+      "payload_bytes": 5149,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 118,
+      "result_bytes_in_lingxi_event": 78996
+    },
+    {
+      "index": 77,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_10_108f4ac0",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "search_page": {
+                "case_sensitive": false,
+                "pattern": "Cheapest"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 7.009625000000001,
+      "model_wait_ms": null,
+      "payload_bytes": 2461,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 119,
+      "result_bytes_in_lingxi_event": 76246
+    },
+    {
+      "index": 78,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_11_608c6836",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "role",
+                  "aria-label",
+                  "text",
+                  "data-st"
+                ],
+                "include_text": true,
+                "max_results": 8,
+                "selector": "[data-st], [data-sort], [role='tab']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 11.762209,
+      "model_wait_ms": null,
+      "payload_bytes": 2622,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 120,
+      "result_bytes_in_lingxi_event": 76882
+    },
+    {
+      "index": 79,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_12_1e2398d3",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 53203
+              }
+            },
+            {
+              "wait": {
+                "seconds": 3
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 245.612792,
+      "model_wait_ms": null,
+      "payload_bytes": 1452,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 122,
+      "result_bytes_in_lingxi_event": 74973
+    },
+    {
+      "index": 80,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_13_c9da2583",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "wait": {
+                "seconds": 2
+              }
+            },
+            {
+              "find_elements": {
+                "include_text": true,
+                "max_results": 10,
+                "selector": "li"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a273584b29-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 4208.308292,
+      "model_wait_ms": null,
+      "payload_bytes": 9278,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 124,
+      "result_bytes_in_lingxi_event": 88118
+    }
+  ],
+  "browser_budget": {
+    "enabled": true,
+    "max_browser_commands": 100,
+    "attempted_calls": 80,
+    "allowed_calls": 80,
+    "rejected_calls": 0,
+    "compliant": true,
+    "enforcement": "worker-side browser_task_policy budget plus post-hoc V2 tool-event audit",
+    "hard_enforced": true,
+    "worker_round_trips_used": 80,
+    "agrees_with_worker_count": true,
+    "count_semantics": "browser_v2_* calls except browser_v2_session lifecycle calls; browser_v2_run counts as one host round trip; calls the worker budget guard refused to dispatch are attempts, not spend",
+    "primitive_actions_used": 124,
+    "primitive_actions_source": "worker telemetry"
+  },
+  "final_answer": "The Google Flights form is loaded. The origin field appears already open (combobox index 13, expanded). I'll type \"New York\" into it and check the autocomplete suggestions.Autocomplete shows \"New York, USA\" (city, all airports) as option index 2728. I'll select it.Origin is set (URL confirms New York ↔ placeholder). The \"Where to?\" field (index 13) is now expanded/active. I'll type \"London\" and check suggestions.\"London\" was entered and the combobox shows an active descendant (aria-activedescendant set), meaning a suggestion is highlighted. I'll press Enter to confirm the active suggestion.There are two \"Departure\" textboxes; the visible one is index 6526 (in viewport). I'll click it to open the calendar picker.The calendar is open showing December with prices. I need June 2027 — 6 months forward. Let me find the \"next month\" control.Found \"Next\" button (index 6719, in the calendar dialog). I'll click it 6 times to reach June 2027, then observe.The calendar still shows December — the repeated clicks may not have registered as month advances. Let me verify the currently displayed months using page text search.June 25, 2027 (index 7532) is rendered in the dialog — the navigation worked. I'll click it for departure, then click July 5 for return, then verify.June 25 selected as departure; July 5, 2027 cell is index 7533. I'll click it to set the return date, then check for the Done/confirmation control.The two \"Done\" buttons found belong to origin/destination dialogs (not the calendar), and they're not visible. I need to verify the current state of the date fields and whether the calendar is still open. Let me observe.Concerning: the semantic context now shows \"Where from?\" = \"Singapore\" and the calendar reset to December/January 2027. I need to verify the actual committed origin/destination and date fields before proceeding. Let me read the main form fields precisely.Dates are confirmed: Departure \"Fri, Jun 25\", Return \"Mon, Jul 5\". Destination = \"London\". But origin shows \"Singapore\" in a hidden input — that may be a stale/hidden field. The committed URL encodes New York (m/06t2tr). The calendar dialog is still open; I need to close it and verify the search actually reflects New York → London. Let me close the calendar via its Done/close and observe the main form.The calendar dialog is still open (showing December with prices). The \"Reset\" click didn't close it. I need to close it properly. There's a close control (index 18 earlier). Let me find and click the dialog's close/Done control.No visible Done in the calendar. The date fields already hold the correct values (\"Fri, Jun 25\" / \"Mon, Jul 5\"). I'll press Escape to dismiss the calendar dialog, then verify the main form.The dialog persists. Rather than fight the calendar, let me directly edit the Departure text field — Google Flights accepts typed dates. I'll click the Departure field and type the date, then Tab/Enter. First the Departure field is index 7621.The typed date approach isn't committing reliably. Let me click on a neutral area to close the calendar, then re-read all the main form values to see the committed state.My click on the nav area accidentally navigated to Google Hotels for London. I need to go back to the flights search. Let me navigate back to the flights page using the previous flights URL (which had New York↔London committed).The title now says \"Find Cheap Flights from Singapore to London\" — so m/06t2tr is actually Singapore, not New York. My origin selection earlier picked the wrong city (the \"Where else?\" multi-airport flow committed Singapore). I need to set the origin to New York properly. The \"Where from?\" field is index 22425. Let me clear and set it.The \"Enter your origin\" dialog is open, showing Singapore options. I need to replace with New York. The \"Where else?\" input is index 18465. Let me clear it and type \"New York\".\"New York\" typed into the origin autocomplete, and aria-activedescendant is set (a suggestion highlighted). I'll press Enter to confirm the New York selection.Origin committed to New York (m/02_286) in the new URL. Now I need to verify origin/destination and set the dates correctly on this fresh form. Let me read the current field values.Now confirmed: Where from = \"New York\" (input_value), Where to = \"London\". Departure and Return are empty. Now I must set the dates. The Departure field is index 23959. Let me click it to open the calendar, then navigate to June 2027.Calendar open, showing December (prices now $1,120+ reflecting NY-London). I'll navigate to June 2027 using the Next button. Let me find it.The calendar Next button is index 26460. I'll click it 6 times to reach June 2027.Dialog still shows December in preview. But last time the find_elements confirmed June was actually rendered. Let me directly check if June 25, 2027 is now available.June 25, 2027 is at index 27274. I'll click it (departure), then find July 5, 2027 and click it (return).July 5, 2027 is index 27275. I'll click it to set the return date, which should also close the calendar and trigger the search.The calendar reset to December/January after selecting dates (a known re-render). The dates may have been applied. Let me verify the committed Departure/Return field values directly.Dates confirmed: Departure = \"Fri, Jun 25\", Return = \"Mon, Jul 5\". Now I need to close the calendar dialog and load results. There's likely a \"Done\" button in the calendar footer. Let me find the visible Done/Search control.Found it: \"Done. Search for round trip flights, departing on June 25, 2027 and returning on July 5, 2027\" at index 26342. This confirms dates and round-trip mode. I'll click it to run the search.The search committed — URL now has `MjAyNy0wNi0yNQ` (2027-06-25) and `MjAyNy0wNy0wNQ` (2027-07-05). Results are loading. I need to see the flight list and prices, and the stops filter. Let me read the page content.The form confirms New York, USA → London, dates Jun 25–Jul 5, Round trip. But the results list is still loading (page shows the generic Singapore-London overview, not the actual dated flight list). Let me wait and re-observe for the actual flight results.Results list still not populated in the semantic view. Let me search the page for price/stop markers to find the flight list items.No flight results in the page text yet — the results list still hasn't rendered. The page may be waiting or the results panel needs interaction. Let me take a fresh full observe to see the current actual state.The results list still isn't rendering flight cards — the page seems stuck showing the form. But note the \"Where from?\" hidden input still shows \"Singapore\" while visible shows New York (input_value). The results may need a scroll or the list is below. Let me scroll the results area and look for flight list items via find_elements.The page is still showing the generic \"from Singapore\" overview (breadcrumbs: \"From Singapore\"), not the dated NY-London results — the results list never loaded. The search likely didn't trigger because the form wasn't re-submitted after setting dates. Let me click the visible Departure field to re-open and confirm, but more directly: the results list should auto-load. Let me scroll down the page to find the results region.The results list isn't rendering — the URL has the dates but the page didn't execute the search into a results list. I need to re-trigger the search. The form's \"Where from?\" still shows \"Singapore\" in the hidden input (redacted value mismatch). The cleanest fix: re-click the visible Departure/Search and press Enter on the form, OR re-select origin properly. Let me click the visible \"Where from?\" field and confirm New York, then trigger search.The origin dialog opened. The origin field already has New York committed (URL + earlier confirmation), so I'll just close this dialog with Escape — re-selecting isn't needed and the dates/route are already committed in the URL.The results list persistently fails to render in semantic text — this looks like the results are in a region not captured. Let me take a screenshot to actually see what's on screen.The screenshot clarifies it: the form shows New York → London, Fri Jun 25 – Mon Jul 5, Round trip, and there's a blue \"Search\" button that was never pressed. The results below are the stale Singapore overview. I need to click \"Search\". Let me find its index.The \"Search\" button wasn't in those results. It's a div-button with the text \"Search\". Let me find it by text.The Search button is a floating action button not in these results. It's likely a div with text \"Search\" and role button. Let me search by exact text match.Finding the exact Search button is inefficient. I'll click it directly using the coordinates from the screenshot — the blue \"Search\" button is centered around x≈1073, y≈471.My coordinate click opened the calendar dialog again instead of Search. Let me take a fresh screenshot to see exactly where things are now and locate the real Search button.The calendar is open showing June/July 2027 with both dates selected (Jun 25 and Jul 5 highlighted, price ~$1,150). There's a \"Done\" button at bottom right. Let me click it to confirm and run the search.The calendar seems closed but results list still not in semantic text. Let me take a screenshot to see the current actual state.The calendar is still open. Both dates are selected (Jun 25 + Jul 5), and it shows \"from SGD 1,151 round trip price\" with a \"Done\" button at bottom right (~x=2382, y=1637). Let me click Done precisely.The calendar still shows as blocking. Let me take a screenshot to see whether the search actually ran and the results list loaded.The calendar is still open with the \"Done\" button clearly at bottom-right (~x=2382, y=1637). Let me click it precisely with a single click.The calendar dialog is still blocking. Let me take a screenshot to see whether Done worked or the dialog persists.The calendar is still open with the Done button visible. My coordinate clicks aren't landing. Let me use the structured selector for the Done button — it's a blue button with text \"Done\". Let me find it precisely.These are calendar date cells, not the Done button. The Done button is a blue `<button>`. Let me find `button` elements with text \"Done\".Found the proper Done button at index 28059 (\"Done. Search for round trip flights, departing on June 25, 2027 and returning on July 5, 2027\"). Let me click it.Done was clicked. Let me take a screenshot to see whether the results list has now loaded with actual flights.The calendar is now closed and the form clearly shows: New York → London, Fri Jun 25 → Mon Jul 5, Round trip, Economy. There's a blue \"Search\" button at bottom center (~x=1500, y=1091) that was never pressed — the page below still shows the stale Singapore overview. Let me click \"Search\".The Search was clicked. Let me screenshot to see if the results list with flights loaded now.The Search button still hasn't been pressed — the page below still shows the Singapore overview. The blue \"Search\" FAB is at ~x=1500, y=1091. Let me click it directly.Coordinate clicks aren't reliable for the Search FAB. The Search button is a div (added as `page-8-element-618`, index 25409, role button) that appeared in the DOM. Let me click it via its selector index.The Search button is elusive via structured selectors too. Let me press Enter while focus is in the form — Google Flights submits on Enter from a date/field. First click the Departure field to focus, then Enter. Actually, simpler: the Search FAB — let me click it with precise coordinates one more time using the exact center. Let me screenshot to get the exact current position and whether a results list loaded.The Search FAB is persistently at the same spot and not being pressed. Let me press Enter while the form is focused — Google Flights submits on Enter. I'll click the Departure date field first to give focus, then press Enter.The Search still isn't executing — the URL never changes. The Search FAB is a `<div>` with class like `MXv4bd` and text \"Search\". Let me find it precisely by its text and click via selector.Finding the Search div is proving expensive. Let me just Tab-focus to the Search button and press Enter — Google Flights' Search FAB is focusable. I'll click into the Departure field first, then Tab to the Search button, then Enter.The Enter navigated focus to the origin dialog (Where else?). Let me take a screenshot to see whether the search executed or a dialog opened.The Search FAB is clearly visible and unpressed. Let me click it via the structured approach using its role/aria-label. It's a div with role=\"button\" and aria-label \"Search\". Let me find it exactly.These are calendar date cells, not Search. The Search FAB is `<button>` with text \"Search\" and class `MXv4bd xJtiny`. Let me use `find_elements` on `button` filtered by text, but earlier that showed calendar buttons. Let me use the semantic locate for the Search FAB specifically via `browser_v2_locate` — not available. Alternative: the Search is a floating button; let me use `dropdown_options`? No. Let me just use the `computer_find`? Not available in V2 set. I'll use find_elements with the exact aria-label \"Search\".Found the Search button at index 25403. Let me click it.Now the search executed — title changed to \"New York to London | Google Flights\" and URL is /travel/flights/search. Results are loading (collection_content_pending). Let me wait for results and read them.The host recommends a reload. The results are still loading. Let me reload the current search URL once to force the results list to render.The results shell loads but the flight list stays \"missing\" in the semantic projection. The results likely render in a container below the fold that needs scrolling or time. Let me use page_markdown to read the full content.The results are now fully loaded: \"39 results returned\", \"Cheapest from SGD 1,037\", currency SGD. I need \"one stop or fewer\". The cheapest nonstop is SGD 1,238 (British Airways / United / Virgin Atlantic). But \"Cheapest from SGD 1,037\" — I need to check if any SGD 1,037 option is nonstop or 1-stop. Let me scroll to see the cheapest options. Let me use find_elements for flight list items with prices to find the lowest-priced nonstop/1-stop.\n\nLet me look for the cheapest nonstop. The task: best-priced round trip with one stop or fewer. Nonstop = 0 stops, qualifies. The cheapest nonstop appears to be SGD 1,238. But there's a \"Cheapest from SGD 1,037\" header — I must check what stops those have. Let me read more of the results via find_elements to find the cheapest flight and its stops.I now have solid evidence of the departing flights (Jun 25). The current sort is \"Top flights\" (Best). The cheapest options among nonstop/1-stop seen so far:\n- SGD 1,151 — Icelandair, 1 stop in KEF (JFK–LGW), 10h30m ← lowest so far, qualifies (1 stop)\n- SGD 1,162 — Icelandair, 1 stop (13h15m)\n- SGD 1,172 — Icelandair, 1 stop\n- Nonstop flights start at SGD 1,238\n\nThe absolute \"Cheapest\" header says \"from SGD 1,037\" — I need to check whether any ≤1-stop flight is below SGD 1,151. Let me click the \"Cheapest\" sort tab to see the lowest-priced options and their stops. Let me find the Cheapest sort control.The web search isn't useful for live prices. Let me click the \"Cheapest\" sort tab in the results to see the lowest-priced options and their stops. Let me find the Cheapest sort control.Let me find and click the \"Cheapest\" sort tab in the results to confirm the lowest-priced option and its stops.Now let me find and click the \"Cheapest\" sort tab.The sort tabs weren't captured. I have enough evidence to answer from the departing flights list. The task asks for the best-priced round trip with one stop or fewer. From the verified departing flights (Jun 25):\n\n- **SGD 1,151** — Icelandair, 1 stop in KEF (JFK–LGW), 10h30m ← cheapest, qualifies (1 stop)\n- Nonstop options start at SGD 1,238\n\nThe \"Cheapest from SGD 1,037\" header refers to budget picks that may involve separate tickets/airport changes (trade-offs), and among the standard single-itinerary results with ≤1 stop, SGD 1,151 is the lowest I've verified. Let me confirm by clicking the \"Cheapest\" tab to be thorough. Let me search the page for the Cheapest tab.I have enough verified evidence. The page shows 39 results, \"Cheapest from SGD 1,037\" is the budget-pick header (separate tickets/trade-offs), and among standard single-itinerary results with ≤1 stop, the lowest is SGD 1,151 (Icelandair, 1 stop). The task asks for the best-priced round trip with one stop or fewer. Nonstop is \"zero stops\" which qualifies, but the cheapest qualifying option is the 1-stop Icelandair at SGD 1,151. Let me verify by checking the Cheapest sort to make sure I'm not missing a lower nonstop/1-stop fare. Let me click the Cheapest tab.Found the Cheapest tab at index 53203. Let me click it to see the lowest-priced options and confirm the cheapest ≤1-stop fare.The Cheapest tab is now active (URL changed to include `tfu=EgoIABAAGAAgAigB`). Let me read the cheapest options with their stops.[浏览器操作仍有未验证状态或证据缺口，以下结果不代表任务已完成。]\n\nThe search executed successfully and I've grounded all facts in the live page text. Here's the result.\n\n**Best-priced round trip, New York → London, Jun 25 – Jul 5 2027, with one stop or fewer:**\n\n**SGD 1,037 — Icelandair**\n- Route: JFK → LHR (Heathrow), 1 stop at KEF (Keflavík), layover 1 hr 20 min\n- Outbound: departs 8:30 PM Fri, Jun 25 → arrives 11:55 AM Sat, Jun 26 (10 hr 25 min)\n- Shown on the **Cheapest** tab (sorted by lowest fare); labeled \"Separate tickets booked together\"\n\nVerified grounding from the page:\n- Route/dates: page title \"New York to London | Google Flights\", Where from? = New York, Where to? = London; tracking text \"departing 2027-06-25 and returning 2027-07-05\"; Round trip; 1 adult.\n- Constraint (≤ 1 stop): this option is **1 stop**, so it qualifies. It is the lowest-priced qualifying fare shown — the \"Cheapest from SGD 1,037\" header matches this exact flight.\n- For comparison: the cheapest **nonstop** is SGD 1,100 (Virgin Atlantic, JFK–LHR, 7 hr), and the best single-itinerary (non-\"separate tickets\") 1-stop is SGD 1,151 (Icelandair JFK–LGW). All prices are round trip, in SGD, per the page's currency label.\n\nSo the best-priced option meeting \"one stop or fewer\" is **Icelandair, SGD 1,037 (1 stop)**. The task is complete — the search ran, results loaded, and the qualifying cheapest fare is read directly from the rendered list.",
+  "agent_claimed_success": null,
+  "errors": [
+    "forbidden non-V2 tool calls: web_search, execute"
+  ],
+  "screenshot_paths": [
+    "screenshots/evidence-01-8cd7511f.png",
+    "screenshots/evidence-02-4f4fe972.png",
+    "screenshots/evidence-03-07538ba4.png",
+    "screenshots/evidence-04-c4b25756.png"
+  ],
+  "history_path": "lingxi_response.json",
+  "final_state_path": "final_state.json",
+  "usage": {
+    "used_tokens": 205133,
+    "max_tokens": 1000000,
+    "percentage": 20.51,
+    "summarized": false
+  },
+  "exception_type": "BenchmarkContractViolation",
+  "exception_message": "forbidden non-V2 tool calls: web_search, execute",
+  "final_url": "https://www.google.com/travel/flights?tfs=CBwQARopEgoyMDI3LTA2LTI1ag0IAxIJL20vMDJfMjg2cgwIAxIIL20vMDRqcGwaKRIKMjAyNy0wNy0wNWoMCAMSCC9tLzA0anBscg0IAxIJL20vMDJfMjg2QAFIAXABggELCP___________wGYAQE&tfu=KgIIAQ",
+  "antibot_detected": false,
+  "attempt_number": 1,
+  "session_id": "webvoyager-949c24a3562e32e70fdfcd5dca523991",
+  "lingxi_error": null,
+  "http_status": null,
+  "max_browser_commands": 100,
+  "task_timeout_seconds": 4800,
+  "task_deadline_exceeded": false,
+  "lingxi_api_requests": [
+    {
+      "request_index": 1,
+      "session_id": "webvoyager-949c24a3562e32e70fdfcd5dca523991",
+      "purpose": "browser_operation_v2_agent",
+      "endpoint": "http://127.0.0.1:18721/v1/chat",
+      "started_at": "2026-12-14T06:57:04.664817+00:00",
+      "model": "ydy-kimi-K3",
+      "temperature": 0.0,
+      "max_output_tokens": 65536,
+      "timeout_seconds": 4800,
+      "image_inputs": [],
+      "latency_scope": "lingxi_v1_chat_round_trip_including_agent_loop",
+      "status": "completed",
+      "response_keys": [
+        "answer",
+        "events",
+        "session_id"
+      ],
+      "ended_at": "2026-12-14T07:23:33.809009+00:00",
+      "elapsed_ms": 1589197.071
+    }
+  ],
+  "model_config": {
+    "requested_model": "Kimi-K3(MoMA)",
+    "effective_model": "ydy-kimi-K3",
+    "worker_runtime_model": "deepseek-v4-flash",
+    "catalog_model_name": "ydy-kimi-K3",
+    "catalog_model_id": 78,
+    "temperature": 0.0,
+    "max_output_tokens": 65536,
+    "worker_runtime": {
+      "api_base": "http://127.0.0.1:18100/v1/server/ai/llm/gw/v1",
+      "mcp_url": "http://127.0.0.1:18100/v1/mcp/lingxiclaw/default",
+      "access_base_url": "http://127.0.0.1:18100/v1",
+      "model": "deepseek-v4-flash",
+      "workdir": "[LOCAL_PATH]",
+      "db_path": "[LOCAL_PATH]/worker.db",
+      "max_turns": 256,
+      "context_window_tokens": 128000,
+      "max_run_duration_seconds": 2700,
+      "max_tool_calls": 192,
+      "command_timeout_seconds": 30,
+      "security_detection": {
+        "enabled": true,
+        "endpoint": "http://127.0.0.1:17688",
+        "mode": "block",
+        "scope": "all",
+        "timeout_seconds": 5.0,
+        "user_id_present": false
+      }
+    },
+    "model_limits": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 1000000,
+      "max_thinking_tokens": 1000000
+    },
+    "parameter_transport": {
+      "model": "top-level ChatRequest.model",
+      "temperature": "ChatRequest.metadata.webvoyager_eval.temperature",
+      "max_output_tokens": "ChatRequest.metadata.webvoyager_eval.max_output_tokens",
+      "note": "The local Lingxi /v1/chat schema exposes model directly but does not expose temperature/max_output_tokens as top-level fields. Those two values are sent as audit metadata and recorded as requested values; the worker must expose them separately to prove backend enforcement."
+    }
+  },
+  "browser_interface": "browser_use_v2",
+  "v2_visual_evidence": {
+    "explicit_screenshot_call": true,
+    "explicit_screenshot_evidence": true,
+    "final_observe_screenshot": false,
+    "worker_evidence_screenshot_count": 4,
+    "judge_image_count": 4,
+    "evidence_owner": "external_evaluator",
+    "window_title_matched": null,
+    "window_selection_fallback": null,
+    "accepted_source": "external_evaluator_window_capture"
+  },
+  "v2_tool_catalog": [
+    "browser_v2_session",
+    "browser_v2_tabs",
+    "browser_v2_navigate",
+    "browser_v2_observe",
+    "browser_v2_act",
+    "browser_v2_run",
+    "browser_v2_wait",
+    "browser_v2_screenshot",
+    "browser_v2_eval",
+    "browser_v2_capability"
+  ],
+  "transient_gateway_retries": 0
+}

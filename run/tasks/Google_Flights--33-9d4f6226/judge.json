@@ -1,0 +1,43 @@
+{
+  "request_count": 1,
+  "input_sha256": "29acaf66ab40c47c6ad9e9a406c1a8cdef468bd768ea76e030400fd260e2fcc4",
+  "prompt_sha256": "2868fc7b57e4a25a38ced36bdd47c347784848011eb543e13f7a0715079dde30",
+  "raw_response_path": "judge_raw_response.json",
+  "structured_output_mode": "json_object",
+  "schema_version": 1,
+  "task_id": "Google Flights--33",
+  "status": "completed",
+  "provider": "ark",
+  "model": "doubao-seed-2-0-pro-260215",
+  "created_at": "2026-12-14T16:53:21.046002Z",
+  "decision": {
+    "verdict": "success",
+    "reason": "All task requirements are fulfilled: the agent correctly configured and ran a search for one-way flights from Shanghai to Vancouver on July 27, 2027, retrieved complete flight results with explicit carbon dioxide emission values for each option, and completed a valid comparison of the options based on those emissions, with all data and parameters verified by page text, the final screenshot, and search URL metadata.",
+    "evidence": [
+      "Capture diagnostics confirm the search URL is valid, page title matches 'Shanghai to Vancouver | Google Flights', corresponding to the required trip parameters.",
+      "Final screenshot shows the search form is correctly set to one-way trip, Shanghai as origin, Vancouver as destination, departure date Tue, Jul 27, with visible flight results including CO2 emission labels.",
+      "Page text from multiple tool events (160, 180, 212) contains verifiable CO2 emission values for all retrieved flights, including the lowest emission Air Canada nonstop (517 kg CO2e, -17% emissions) and highest emission EVA Air 1-stop (924 kg CO2e, +49% emissions) cited in the comparison.",
+      "The agent's full comparison of flight options by CO2 emissions, including trade-offs between emissions, price, and itinerary, is directly grounded in the verified emission data from the page results."
+    ],
+    "confidence": 0.95
+  },
+  "screenshot_paths": [],
+  "final_state_path": null,
+  "usage": {
+    "completion_tokens": 1590,
+    "prompt_tokens": 55389,
+    "total_tokens": 56979,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1296,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "exception_type": null,
+  "exception_message": null
+}

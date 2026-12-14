@@ -1,0 +1,43 @@
+{
+  "request_count": 1,
+  "input_sha256": "3b218ce3c7d201eb8972f8133853456e51e8dadb7343d3bb5b1ac75d21ed7154",
+  "prompt_sha256": "2868fc7b57e4a25a38ced36bdd47c347784848011eb543e13f7a0715079dde30",
+  "raw_response_path": "judge_raw_response.json",
+  "structured_output_mode": "json_object",
+  "schema_version": 1,
+  "task_id": "Google Flights--11",
+  "status": "completed",
+  "provider": "ark",
+  "model": "doubao-seed-2-0-pro-260215",
+  "created_at": "2026-12-14T16:50:39.184881Z",
+  "decision": {
+    "verdict": "success",
+    "reason": "All task requirements are fulfilled: the round-trip flight search for New York to Tokyo with the specified dates (July 10, 2027 departure, July 24, 2027 return) was completed successfully. The option with the least number of stops (nonstop/0 stops) was identified, and the prices of these nonstop flights were compared, with the cheapest nonstop option being American Airlines at SGD 2,239 round trip.",
+    "evidence": [
+      "Final screenshot (screenshots/final-attempt-01.png) displays the Google Flights results page for New York to Tokyo, with the correct departure date (Sat, Jul 10) and return date (Sat, Jul 24), showing nonstop flight options.",
+      "Element text from event 230 (call_id: browser_v2_run_40_de202231) confirms the nonstop (0 stops, least possible) flight details: American Airlines for SGD 2,239 round trip, United/ANA for SGD 2,241, JAL/American for SGD 2,330, ANA/United for SGD 2,371, with flights with 1 or 2 stops having more stops than nonstop options.",
+      "Capture diagnostics confirm the page URL matches the expected search URL with the correct route and date parameters, and the window title is 'New York to Tokyo | Google Flights'.",
+      "Page text from event 234 confirms the 'Top departing flights' section contains the matching nonstop flight pricing and stop count details."
+    ],
+    "confidence": 1.0
+  },
+  "screenshot_paths": [],
+  "final_state_path": null,
+  "usage": {
+    "completion_tokens": 1069,
+    "prompt_tokens": 56693,
+    "total_tokens": 57762,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 715,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "exception_type": null,
+  "exception_message": null
+}
