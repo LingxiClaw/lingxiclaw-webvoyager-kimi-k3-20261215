@@ -1,0 +1,3788 @@
+{
+  "answer": "页面已加载，输入框在 index 18，计算按钮在 47。输入表达式并提交：已提交，URL 已变为结果页。现在读取结果区域文本：页面已出结果但文本值在图片/公式里。读取页面正文获取数值：[浏览器操作仍有未验证状态或证据缺口，以下结果不代表任务已完成。]\n\n结果已从 Wolfram|Alpha 结果页正文中确认（URL: `wolframalpha.com/input?i=%281%2B0.1*i%29%5E8+%2B+%281-0.2*i%29%5E8`）：\n\n- 输入：`(1 + 0.1 i)^8 + (1 - 0.2 i)^8`，��面注明 \"Assuming i is the imaginary unit\"\n- Result：`0.717183... - 0.425258... i`\n- Alternate complex forms 中明确给出：`0.717183 - 0.425258 i`\n\n**答案：(1+0.1i)⁸ + (1−0.2i)⁸ ≈ 0.717183 − 0.425258 i**（极坐标形式：r ≈ 0.833784，θ ≈ −0.535225 弧度）。",
+  "events": [
+    {
+      "session_id": "webvoyager-ef7c54b31e244eba6b014dd3d54301d4",
+      "type": "session_started"
+    },
+    {
+      "text": "Let",
+      "type": "thinking"
+    },
+    {
+      "text": " me start",
+      "type": "thinking"
+    },
+    {
+      "text": " by expanding the browser",
+      "type": "thinking"
+    },
+    {
+      "text": "_use_v2 capability",
+      "type": "thinking"
+    },
+    {
+      "text": ".",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 0.97,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 9734
+    },
+    {
+      "arguments": "{\"capability\":\"browser_use_v2\"}",
+      "name": "expand_capability",
+      "tool_call_id": "expand_capability_0_2a2a0d18",
+      "type": "tool_start"
+    },
+    {
+      "name": "expand_capability",
+      "ok": true,
+      "result": {
+        "data": {
+          "capability": "browser_use_v2",
+          "instructions": "<browser_use_v2_routing>\n网页任务只用 browser_v2_*，不用 browser-use-cli、execute/shell、recognize_image、web_search 或 computer_*。仅结束时简答。导航已内含 interactive、semantic_v1、1800 tokens、无截图 post_observe；先消费它，不要紧接独立 observe。最多升级一次 balanced/3000。列表候选用 run(find_elements)，长文正文才用有界 run(page_markdown)。复杂表单先用可见控件；只有页面提供或验证过才用查询 URL，禁止猜查询语法。combobox/searchbox 先点开，用 post_observe 的新 input/option。恢复路径必须保留原查询词和全部约束，分类/首页不能代替特定搜索。search_page 只匹配当前页。满足条件即答，仅缺条件才开详情。页变且无 post_observe 才轻量 observe。复用 target_state 已确认字段，选中不代表提交或结果加载。列表按观察到的分页/容器 index 继续，去重候选并保留名称和达标字段；排序须有依据。empty_results 仅说明当前结果集为空，未检查剩余页不得声称全局无匹配。详情冲突就换候选。blocking_consent 用返回的按钮索引解除；human_verification_required 交给用户。collection_content_pending 用一次 run(wait+post_observe)；collection_content_missing 按返回的恢复状态处理。正文 empty/partial 按缺失条件读取具体区域，不重复相同导出。预算内及时留证，截图不等于完成，最后一次调用可补关键事实。permission_denied、不可重试错误禁止换参数盲试；未知效果先核实，不重放。仅主路径缺能力时展开 browser_use_v2_advanced。\n</browser_use_v2_routing>",
+          "note": "These tools are now callable directly by name.",
+          "toolCount": 4
+        },
+        "ok": true
+      },
+      "tool_call_id": "expand_capability_0_2a2a0d18",
+      "type": "tool_end"
+    },
+    {
+      "text": " ",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 1.23,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 12333
+    },
+    {
+      "arguments": "{\"url\": \"https://www.wolframalpha.com/\", \"create_session_if_missing\": true, \"wait_until\": \"interactive\"}",
+      "name": "browser_v2_navigate",
+      "tool_call_id": "browser_v2_navigate_1_0ce41f1c",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_navigate",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_navigate_1_0ce41f1c",
+            "calls": {
+              "attempted": 1,
+              "dispatched": 1,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 1
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "4e9ba779-aba7-4aa5-9365-8f87b79053ef",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "c18e072f-92bf-483b-8f03-b189fb9460a9",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_navigate_1_0ce41f1c",
+                "characters": 314,
+                "complete": false,
+                "delivered_characters": 314,
+                "document_id": null,
+                "evidence_id": "page_text-ee637366d0f8477d",
+                "observation_id": 1,
+                "pointer": "/result/output/post_observe/model/text",
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a273fe2b83-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": null,
+                "truncation": {
+                  "reason": "source_limit",
+                  "truncated": true
+                },
+                "url": "https://www.wolframalpha.com/"
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 86921
+          },
+          "browser_page_state": {
+            "collection": {
+              "containers": [],
+              "continuation": "unknown_until_remaining_pages_or_container_are_checked",
+              "count_scope": "returned_sample",
+              "has_more": null,
+              "items": [],
+              "matched_item_count": 0,
+              "scroll_targets": [
+                {
+                  "element_id": "page-1-element-5",
+                  "index": 18,
+                  "name": "WolframAlpha input field",
+                  "role": "textbox"
+                },
+                {
+                  "element_id": "page-1-element-153",
+                  "index": 329,
+                  "name": null,
+                  "role": null
+                }
+              ],
+              "status": "not_applicable",
+              "total_item_count": null,
+              "truncated": true,
+              "visible_item_count": 0
+            },
+            "content": {
+              "body_completeness": "unknown",
+              "expanded_controls": [],
+              "next": "use_named_region_for_missing_prose; an_observation_preview_is_not_the_full_body",
+              "regions": [],
+              "scroll_guidance": {
+                "advisory": true,
+                "allowed": true,
+                "blocked_reason": null,
+                "next": "scroll_one_observed_container_then_compare_the_new_target_facts",
+                "progress": null,
+                "requires": "a_named_missing_target_or_a_known_content_direction; distance_below_the_fold_is_not_a_reason",
+                "targets": [
+                  {
+                    "element_id": "page-1-element-5",
+                    "index": 18,
+                    "name": "WolframAlpha input field",
+                    "role": "textbox"
+                  },
+                  {
+                    "element_id": "page-1-element-153",
+                    "index": 329,
+                    "name": null,
+                    "role": null
+                  }
+                ]
+              }
+            },
+            "controls": {
+              "candidates": [],
+              "comboboxes": [],
+              "completeness": "unknown",
+              "date_fields": [],
+              "date_state": {
+                "boundary_mode": "none",
+                "boundary_order": "unknown",
+                "commit_ready": false,
+                "completion_control": null,
+                "fields": [],
+                "matches_requested_dates": "unknown",
+                "next": "read_every_required_boundary_back_from_the_main_form_and_close_the_picker_before_submitting",
+                "observed_trip_mode": null,
+                "picker_open": false
+              },
+              "filters": {
+                "applied_controls": [],
+                "proves_task_constraints": false,
+                "result_alignment": "unknown"
+              },
+              "grids": [],
+              "primary_submit_control": {
+                "disabled": null,
+                "element_id": "page-1-element-13",
+                "id": null,
+                "index": 47,
+                "label": "Compute input button",
+                "name": "Compute input button",
+                "role": "button",
+                "selected": null,
+                "value": null
+              },
+              "provenance": "returned_selectors",
+              "result_controls": [],
+              "selected_options": [],
+              "sort_headers": [],
+              "visible_headings": []
+            },
+            "dialog": null,
+            "evidence": {
+              "capture_incomplete": false,
+              "completeness": "partial",
+              "elements": [
+                {
+                  "bounds": {
+                    "height": 38.078125,
+                    "width": 722.0,
+                    "x": 370.5,
+                    "y": 225.0
+                  },
+                  "href": null,
+                  "id": null,
+                  "index": 18,
+                  "name": "WolframAlpha input field",
+                  "role": "textbox",
+                  "value": null
+                },
+                {
+                  "bounds": {
+                    "height": 28.0,
+                    "width": 28.0,
+                    "x": 1098.5,
+                    "y": 230.0390625
+                  },
+                  "href": null,
+                  "id": null,
+                  "index": 47,
+                  "name": "Compute input button",
+                  "role": "button",
+                  "value": null
+                },
+                {
+                  "bounds": {
+                    "height": 1478.4375,
+                    "width": 1528.0,
+                    "x": -16.0,
+                    "y": -16.0
+                  },
+                  "href": null,
+                  "id": null,
+                  "index": 329,
+                  "name": null,
+                  "role": null,
+                  "value": null
+                },
+                {
+                  "id": "document",
+                  "index": 0,
+                  "text": "[18]<textarea aria-label=\"WolframAlpha input field\" role=\"textbox\" data-browser-scrollable=\"true\">WolframAlpha input field</textarea>\n[47]<button aria-describedby=\"tooltip3\" aria-label=\"Compute input button\" type=\"submit\" role=\"button\">Compute input button</button>\n[329]<div data-browser-scrollable=\"true\"></div>\n"
+                }
+              ],
+              "text_preview": "[18]<textarea aria-label=\"WolframAlpha input field\" role=\"textbox\" data-browser-scrollable=\"true\">WolframAlpha input field</textarea>\n[47]<button aria-describedby=\"tooltip3\" aria-label=\"Compute input button\" type=\"submit\" role=\"button\">Comp...",
+              "truncated": true
+            },
+            "form": {
+              "ambiguous_fields": [],
+              "field_count": 1,
+              "fields": [
+                {
+                  "active_descendant": null,
+                  "checked": null,
+                  "controls": null,
+                  "disabled": false,
+                  "element_id": "page-1-element-5",
+                  "expanded": null,
+                  "id": null,
+                  "index": 18,
+                  "name": "WolframAlpha input field",
+                  "required": false,
+                  "role": "textbox",
+                  "selected": null,
+                  "value": null
+                }
+              ],
+              "matched_field_count": 1,
+              "pending_fields": [],
+              "reusable_fields": [],
+              "submit_indexes": [
+                47
+              ],
+              "truncated": true,
+              "verification_status": "not_applicable"
+            },
+            "host_state": "ready",
+            "last_effect": {
+              "action": "browser_navigate",
+              "after_fingerprint": 10930807009373928822,
+              "before_fingerprint": null,
+              "control_transition": "unknown",
+              "desired_value": null,
+              "field_checks": [],
+              "next_step": "none",
+              "retryable": false,
+              "status": "confirmed",
+              "verification_required": false
+            },
+            "obstruction": {
+              "cleared": null,
+              "close_controls": [],
+              "consent_controls": {
+                "accept": [],
+                "reject": []
+              },
+              "executed_by": "the_next_counted_browser_v2_run; the_host_never_clicks_during_observation",
+              "kind": "none",
+              "recommended_action": "none",
+              "target": null,
+              "verification": "the_next_observation_must_show_the_obstruction_gone"
+            },
+            "page": {
+              "document_id": null,
+              "generation": 4,
+              "load_state": null,
+              "navigation_generation": 1,
+              "observation_id": 1,
+              "page_epoch": 1,
+              "session_id": "session-000001a273fe2b83-0000000000000001",
+              "snapshot_kind": "full_or_unspecified",
+              "target_id": null,
+              "title": "Wolfram|Alpha: Computational Intelligence",
+              "url": "https://www.wolframalpha.com/"
+            },
+            "pagination": [],
+            "recovery": {
+              "category": "none",
+              "requires_verification": false
+            },
+            "submission": {
+              "constraints_verified": false,
+              "next_required": "enter_the_requested_value_into_the_located_field",
+              "stage": "target_located",
+              "stages": [
+                "target_located",
+                "value_entered",
+                "candidate_confirmed",
+                "value_readback",
+                "submitted",
+                "results_ready",
+                "constraints_verified"
+              ],
+              "status": "unknown"
+            },
+            "surface": "form",
+            "tables": [],
+            "target_state": {
+              "field_status": "not_applicable",
+              "next": "use_returned_facts_for_the_next_unmet_condition",
+              "pending_field_count": 0,
+              "result_status": "not_applicable",
+              "reuse_returned_facts": true,
+              "reuse_verified_fields": [],
+              "submission_status": "unknown"
+            },
+            "version": "browser-page-state/v1"
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": true,
+              "fact_checks": [],
+              "original_task": "Calculate (1+0.1*i)^8 + (1−0.2*i)^8  where i is a complex number.",
+              "requirements": [
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "computed value",
+                    "group": "g1",
+                    "id": "c1",
+                    "object": "result of the expression (1+0.1*i)^8 + (1−0.2*i)^8",
+                    "operator": "present",
+                    "quantity": 1,
+                    "source": "Calculate (1+0.1*i)^8 + (1−0.2*i)^8  where i is a complex number.",
+                    "value": null
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                }
+              ],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [
+              {
+                "literal_observed": false,
+                "reason": "literal_presence_does_not_prove_task_constraint",
+                "status": "unverified",
+                "value": "1+0.1*i)^8"
+              },
+              {
+                "literal_observed": false,
+                "reason": "literal_presence_does_not_prove_task_constraint",
+                "status": "unverified",
+                "value": "1−0.2*i)^8"
+              }
+            ],
+            "constraints_verified": false,
+            "contract_complete": false,
+            "contract_issues": [
+              "The clause 'where i is a complex number' is ambiguous: it is unspecified whether 'i' denotes the imaginary unit (sqrt(-1)) or an arbitrary complex number."
+            ],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": 4,
+            "invalid_calls": 0,
+            "last_effect_status": "confirmed",
+            "navigations_used": 1,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": 1,
+            "page_evidence_count": 1,
+            "page_url": "https://www.wolframalpha.com/",
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 1,
+            "recovery": {
+              "category": null,
+              "max_same_state_retries": 1,
+              "next": "none",
+              "remaining_operations": 99
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 99,
+            "round_trips_used": 1,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": {
+                "pagination": [],
+                "scroll_targets": [
+                  {
+                    "element_id": "page-1-element-5",
+                    "index": 18,
+                    "name": "WolframAlpha input field",
+                    "role": "textbox"
+                  },
+                  {
+                    "element_id": "page-1-element-153",
+                    "index": 329,
+                    "name": null,
+                    "role": null
+                  }
+                ]
+              },
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": "unknown",
+              "result_scope_generation": 0,
+              "result_status": "not_applicable",
+              "sort_evidence": [],
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 1
+            },
+            "sequence": 1,
+            "stale_recovery_count": 0,
+            "status": "ready",
+            "submission_stage": "target_located",
+            "submission_status": "unknown",
+            "surface": "form",
+            "task_evidence_hint": null,
+            "verification_usage": {
+              "completion_tokens": 1298,
+              "missing_usage": 0,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "971dc8f5-cf45-41b6-8cae-2b13e54968bf",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "fcbffc7e-160d-4c20-b0c8-7968c1ebdfc5",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 903,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "continuation": {
+            "base_observation_id": 1,
+            "delta_fallback_reason": null,
+            "generation": 4,
+            "kind": "observe_delta",
+            "next_arguments": {
+              "delta_from_observation_id": 1,
+              "mode": "interactive",
+              "projection": "semantic_v1",
+              "session_id": "session-000001a273fe2b83-0000000000000001"
+            },
+            "next_tool": "browser_observe",
+            "snapshot_kind": "full",
+            "source": "post_observe"
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "diagnostic_reasons": [
+              "preview_truncated"
+            ],
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "document_generation": 1,
+            "host_features": {
+              "control_guidance": true,
+              "cookie_policy": "user_decision",
+              "evidence_recovery": true,
+              "popup_guidance": true
+            },
+            "page_epoch": 1,
+            "recovery": {
+              "elapsed_ms": 0,
+              "error": null,
+              "gap": null,
+              "host_read_requests": 0,
+              "outcome": "not_required",
+              "plan": null,
+              "returned_bytes": 0,
+              "scope": "one_bounded_read_only_plan_per_observation",
+              "skipped_reason": null,
+              "stabilized": false
+            },
+            "scroll_guidance": {
+              "advisory": true,
+              "allowed": true,
+              "blocked_reason": null,
+              "next": "scroll_one_observed_container_then_compare_the_new_target_facts",
+              "progress": null,
+              "requires": "a_named_missing_target_or_a_known_content_direction; distance_below_the_fold_is_not_a_reason",
+              "targets": [
+                {
+                  "element_id": "page-1-element-5",
+                  "index": 18,
+                  "name": "WolframAlpha input field",
+                  "role": "textbox"
+                },
+                {
+                  "element_id": "page-1-element-153",
+                  "index": 329,
+                  "name": null,
+                  "role": null
+                }
+              ]
+            },
+            "semantic_coverage": "sufficient",
+            "semantic_reason": "semantic_content_sufficient",
+            "state": "ready",
+            "submission": {
+              "constraints_verified": false,
+              "next_required": "enter_the_requested_value_into_the_located_field",
+              "stage": "target_located",
+              "stages": [
+                "target_located",
+                "value_entered",
+                "candidate_confirmed",
+                "value_readback",
+                "submitted",
+                "results_ready",
+                "constraints_verified"
+              ],
+              "status": "unknown"
+            },
+            "targeted_dom_fallback_used": false
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-1",
+          "result": {
+            "capability_id": "navigate",
+            "output": {
+              "completed": true,
+              "final_url": "https://www.wolframalpha.com/",
+              "post_observe": {
+                "delivery": {
+                  "full_mode_flag": "--full-observe-output",
+                  "mode": "compact",
+                  "omitted_duplicated_state_fields": [
+                    "llm_representation",
+                    "markdown",
+                    "selector_map",
+                    "nodes",
+                    "ax_nodes",
+                    "screenshot",
+                    "tabs",
+                    "url",
+                    "title",
+                    "page_info",
+                    "browser_errors"
+                  ],
+                  "projection_version": "browser-use-model-observation/v1alpha3"
+                },
+                "generation": 4,
+                "model": {
+                  "budget": {
+                    "estimated_tokens": 1529,
+                    "estimated_total_bytes": 6115,
+                    "max_characters": 8000,
+                    "max_tokens": 1800,
+                    "omitted": {
+                      "attributes": 303,
+                      "budget_nodes": 256,
+                      "decorative_svg_nodes": 115,
+                      "non_content_nodes": 103,
+                      "selector_details": 155,
+                      "visual_regions": 97
+                    },
+                    "reserved_transport_bytes": 4096,
+                    "serialized_bytes": 2019,
+                    "truncated": true
+                  },
+                  "capture": {
+                    "accessibility": "success",
+                    "dom": "success",
+                    "incomplete": false,
+                    "navigation_or_tree_changed": false,
+                    "screenshot": "skipped",
+                    "stale_action_guard": "latest_observation_and_generation_required; navigation_invalidates_element_ids"
+                  },
+                  "generation": 4,
+                  "mode": "interactive",
+                  "observation_id": 1,
+                  "projection_version": "browser-use-model-observation/v1alpha3",
+                  "selectors": [
+                    {
+                      "bounds": {
+                        "height": 38.078125,
+                        "width": 722.0,
+                        "x": 370.5,
+                        "y": 225.0
+                      },
+                      "element_id": "page-1-element-5",
+                      "index": 18,
+                      "name": "WolframAlpha input field",
+                      "node_id": "observation-1-node-18",
+                      "role": "textbox",
+                      "tag_name": "textarea"
+                    },
+                    {
+                      "attributes": {
+                        "type": "submit"
+                      },
+                      "bounds": {
+                        "height": 28.0,
+                        "width": 28.0,
+                        "x": 1098.5,
+                        "y": 230.0390625
+                      },
+                      "element_id": "page-1-element-13",
+                      "index": 47,
+                      "name": "Compute input button",
+                      "node_id": "observation-1-node-47",
+                      "role": "button",
+                      "tag_name": "button"
+                    },
+                    {
+                      "bounds": {
+                        "height": 1478.4375,
+                        "width": 1528.0,
+                        "x": -16.0,
+                        "y": -16.0
+                      },
+                      "element_id": "page-1-element-153",
+                      "index": 329,
+                      "node_id": "observation-1-node-329",
+                      "tag_name": "div"
+                    }
+                  ],
+                  "snapshot_kind": "full",
+                  "text": "[18]<textarea aria-label=\"WolframAlpha input field\" role=\"textbox\" data-browser-scrollable=\"true\">WolframAlpha input field</textarea>\n[47]<button aria-describedby=\"tooltip3\" aria-label=\"Compute input button\" type=\"submit\" role=\"button\">Compute input button</button>\n[329]<div data-browser-scrollable=\"true\"></div>\n",
+                  "title": "Wolfram|Alpha: Computational Intelligence",
+                  "url": "https://www.wolframalpha.com/",
+                  "visual_regions": [
+                    {
+                      "bounds": {
+                        "height": 60.0,
+                        "width": 221.0,
+                        "x": 276.5,
+                        "y": 654.578125
+                      },
+                      "frame_id": "2891938BDAEB60F990072CFB7514FD3B",
+                      "kind": "chart",
+                      "reason": "visual_encoding_requires_pixels",
+                      "selector_index": 83,
+                      "target_id": "2891938BDAEB60F990072CFB7514FD3B"
+                    }
+                  ]
+                },
+                "observation_id": 1,
+                "state": {
+                  "budget": {
+                    "delivered_characters": 119868,
+                    "estimated_tokens": 29967,
+                    "max_ax_nodes": 600,
+                    "max_characters": 120000,
+                    "max_nodes": 800,
+                    "max_tokens": 30000,
+                    "truncation_reason": "max_characters"
+                  },
+                  "capture_versions": {
+                    "after": {
+                      "cache_generation": 3,
+                      "dom_tree_version": 3,
+                      "frame_tree_version": 10,
+                      "lifecycle_event_count": 32,
+                      "navigation_version": 1,
+                      "session_count": 1,
+                      "target_count": 2
+                    },
+                    "before": {
+                      "cache_generation": 3,
+                      "dom_tree_version": 3,
+                      "frame_tree_version": 10,
+                      "lifecycle_event_count": 32,
+                      "navigation_version": 1,
+                      "session_count": 1,
+                      "target_count": 2
+                    }
+                  },
+                  "captured_at_ms": 1797242371123,
+                  "compatibility_version": "browser-use-dom/v1alpha3",
+                  "generation": 4,
+                  "navigation_or_tree_changed_during_capture": false,
+                  "observation_incomplete": false,
+                  "truncated": true
+                }
+              },
+              "post_observe_error": null,
+              "ready_state": "complete",
+              "requested_url": "https://www.wolframalpha.com/",
+              "timed_out": false,
+              "timeout_ms": 5000,
+              "title": "Wolfram|Alpha: Computational Intelligence",
+              "wait_until": "interactive"
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "full_observation_count": 1,
+            "model_estimated_tokens": 1529,
+            "model_projection_bytes": 2019,
+            "omitted_attributes": 303,
+            "omitted_budget_nodes": 256,
+            "omitted_decorative_svg_nodes": 115,
+            "omitted_non_content_nodes": 103,
+            "omitted_selector_details": 155,
+            "omitted_visual_regions": 97,
+            "raw_result_bytes": 858281,
+            "request_bytes": 357,
+            "result_bytes": 858281,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 4286.3976250000005
+          },
+          "session_id": "session-000001a273fe2b83-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": null,
+            "mcp_wall_ms": 4290.151833999999,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 623,
+              "mcp_arguments": 99,
+              "service_request": 357,
+              "structured_before_telemetry": 4607
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 3.71225,
+            "server_retry_count": 0,
+            "service_ms": 4286.4010419999995,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_navigate_1_0ce41f1c",
+      "type": "tool_end"
+    },
+    {
+      "text": "The",
+      "type": "thinking"
+    },
+    {
+      "text": " page loaded",
+      "type": "thinking"
+    },
+    {
+      "text": " with input",
+      "type": "thinking"
+    },
+    {
+      "text": " field",
+      "type": "thinking"
+    },
+    {
+      "text": " at index 18 and",
+      "type": "thinking"
+    },
+    {
+      "text": " Compute button at 47. Type",
+      "type": "thinking"
+    },
+    {
+      "text": " the expression",
+      "type": "thinking"
+    },
+    {
+      "text": " and submit",
+      "type": "thinking"
+    },
+    {
+      "text": ".",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 1.63,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 16265
+    },
+    {
+      "text": "页面已加载，输入框在 index 18，计算按钮在 47。输入表达式并提交：",
+      "type": "assistant_delta"
+    },
+    {
+      "arguments": "{\"batch\": {\"actions\":[{\"input\":{\"index\":18,\"text\":\"(1+0.1*i)^8 + (1-0.2*i)^8\"}},{\"click\":{\"index\":47}},{\"wait\":{\"seconds\":5}}]}, \"post_observe\": true, \"session_id\": \"session-000001a273fe2b83-0000000000000001\"}",
+      "name": "browser_v2_run",
+      "tool_call_id": "browser_v2_run_2_ef0e70f6",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_run",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_run_2_ef0e70f6",
+            "calls": {
+              "attempted": 2,
+              "dispatched": 2,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 2
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "4e9ba779-aba7-4aa5-9365-8f87b79053ef",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "c18e072f-92bf-483b-8f03-b189fb9460a9",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "e601d553-c958-41bf-b2d0-bf7bad8d5ece",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_run_2_ef0e70f6",
+                "characters": 542,
+                "complete": false,
+                "delivered_characters": 542,
+                "document_id": null,
+                "evidence_id": "page_text-18961096f97d92d3",
+                "observation_id": 2,
+                "pointer": "/result/output/post_observe/model/text",
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a273fe2b83-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": null,
+                "truncation": {
+                  "reason": "source_limit",
+                  "truncated": true
+                },
+                "url": "https://www.wolframalpha.com/input?i=%281%2B0.1*i%29%5E8+%2B+%281-0.2*i%29%5E8"
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 86921
+          },
+          "browser_page_state": {
+            "collection": {
+              "containers": [],
+              "continuation": "unknown_until_remaining_pages_or_container_are_checked",
+              "count_scope": "returned_sample",
+              "has_more": null,
+              "items": [],
+              "matched_item_count": 0,
+              "scroll_targets": [
+                {
+                  "element_id": "page-2-element-6",
+                  "index": 329,
+                  "name": null,
+                  "role": null
+                },
+                {
+                  "element_id": "page-2-element-7",
+                  "index": 330,
+                  "name": null,
+                  "role": null
+                },
+                {
+                  "element_id": "page-2-element-18",
+                  "index": 827,
+                  "name": "WolframAlpha input field",
+                  "role": "textbox"
+                },
+                {
+                  "element_id": "page-2-element-55",
+                  "index": 1173,
+                  "name": null,
+                  "role": null
+                }
+              ],
+              "status": "not_applicable",
+              "total_item_count": null,
+              "truncated": true,
+              "visible_item_count": 0
+            },
+            "content": {
+              "body_completeness": "unknown",
+              "expanded_controls": [],
+              "next": "use_named_region_for_missing_prose; an_observation_preview_is_not_the_full_body",
+              "regions": [],
+              "scroll_guidance": {
+                "advisory": true,
+                "allowed": false,
+                "blocked_reason": "form_pending",
+                "next": "resolve_the_blocking_state_before_scrolling",
+                "progress": null,
+                "requires": "a_named_missing_target_or_a_known_content_direction; distance_below_the_fold_is_not_a_reason",
+                "targets": [
+                  {
+                    "element_id": "page-2-element-6",
+                    "index": 329,
+                    "name": null,
+                    "role": null
+                  },
+                  {
+                    "element_id": "page-2-element-7",
+                    "index": 330,
+                    "name": null,
+                    "role": null
+                  },
+                  {
+                    "element_id": "page-2-element-18",
+                    "index": 827,
+                    "name": "WolframAlpha input field",
+                    "role": "textbox"
+                  },
+                  {
+                    "element_id": "page-2-element-55",
+                    "index": 1173,
+                    "name": null,
+                    "role": null
+                  }
+                ]
+              }
+            },
+            "controls": {
+              "candidates": [],
+              "comboboxes": [],
+              "completeness": "unknown",
+              "date_fields": [],
+              "date_state": {
+                "boundary_mode": "none",
+                "boundary_order": "unknown",
+                "commit_ready": false,
+                "completion_control": null,
+                "fields": [],
+                "matches_requested_dates": "unknown",
+                "next": "read_every_required_boundary_back_from_the_main_form_and_close_the_picker_before_submitting",
+                "observed_trip_mode": null,
+                "picker_open": false
+              },
+              "filters": {
+                "applied_controls": [],
+                "proves_task_constraints": false,
+                "result_alignment": "unknown"
+              },
+              "grids": [],
+              "primary_submit_control": {
+                "disabled": null,
+                "element_id": "page-2-element-15",
+                "id": null,
+                "index": 769,
+                "label": "Compute input button",
+                "name": "Compute input button",
+                "role": "button",
+                "selected": null,
+                "value": null
+              },
+              "provenance": "returned_selectors",
+              "result_controls": [],
+              "selected_options": [],
+              "sort_headers": [],
+              "visible_headings": []
+            },
+            "dialog": null,
+            "evidence": {
+              "capture_incomplete": false,
+              "completeness": "partial",
+              "elements": [
+                {
+                  "bounds": {
+                    "height": 1749.9375,
+                    "width": 1528.0,
+                    "x": -16.0,
+                    "y": -16.0
+                  },
+                  "href": null,
+                  "id": null,
+                  "index": 329,
+                  "name": null,
+                  "role": null,
+                  "value": null
+                },
+                {
+                  "bounds": {
+                    "height": 1749.9375,
+                    "width": 1528.0,
+                    "x": -16.0,
+                    "y": -16.0
+                  },
+                  "href": null,
+                  "id": null,
+                  "index": 330,
+                  "name": null,
+                  "role": null,
+                  "value": null
+                },
+                {
+                  "bounds": {
+                    "height": 28.0,
+                    "width": 28.0,
+                    "x": 1098.5,
+                    "y": 383.0390625
+                  },
+                  "href": null,
+                  "id": null,
+                  "index": 769,
+                  "name": "Compute input button",
+                  "role": "button",
+                  "value": null
+                },
+                {
+                  "bounds": {
+                    "height": 38.078125,
+                    "width": 722.0,
+                    "x": 370.5,
+                    "y": 378.0
+                  },
+                  "href": null,
+                  "id": null,
+                  "index": 827,
+                  "name": "WolframAlpha input field",
+                  "role": "textbox",
+                  "value": null
+                },
+                {
+                  "bounds": null,
+                  "href": null,
+                  "id": null,
+                  "index": 1065,
+                  "name": "a variable",
+                  "role": "button",
+                  "value": null
+                },
+                {
+                  "bounds": {
+                    "height": 1045.0,
+                    "width": 811.0,
+                    "x": 342.5,
+                    "y": 473.078125
+                  },
+                  "href": null,
+                  "id": null,
+                  "index": 1173,
+                  "name": null,
+                  "role": null,
+                  "value": null
+                },
+                {
+                  "bounds": {
+                    "height": 1045.0,
+                    "width": 811.0,
+                    "x": 342.5,
+                    "y": 473.078125
+                  },
+                  "href": null,
+                  "id": null,
+                  "index": 1175,
+                  "name": null,
+                  "role": null,
+                  "value": null
+                },
+                {
+                  "id": "document",
+                  "index": 0,
+                  "text": "[827]<textarea aria-label=\"WolframAlpha input field\" role=\"textbox\" data-browser-scrollable=\"true\">WolframAlpha input field</textarea>\n[769]<button aria-describedby=\"tooltip8\" aria-label=\"Compute input button\" type=\"submit\" role=\"button\">Compute input button</button>\n[1065]<button type=\"button\" role=\"button\" name=\"a variable\">a variable</button>\n[1173]<div data-browser-scrollable=\"true\"></div>\n[1175]<div data-browser-scrollable=\"true\"></div>\n[329]<div data-browser-scrollable=\"true\"></div>\n[330]<div data-browser-scrollable=\"true\"></div>\n"
+                }
+              ],
+              "text_preview": "[827]<textarea aria-label=\"WolframAlpha input field\" role=\"textbox\" data-browser-scrollable=\"true\">WolframAlpha input field</textarea>\n[769]<button aria-describedby=\"tooltip8\" aria-label=\"Compute input button\" type=\"submit\" role=\"button\">Co...",
+              "truncated": true
+            },
+            "form": {
+              "ambiguous_fields": [],
+              "field_count": 1,
+              "fields": [
+                {
+                  "active_descendant": null,
+                  "checked": null,
+                  "controls": null,
+                  "disabled": false,
+                  "element_id": "page-2-element-18",
+                  "expanded": null,
+                  "id": null,
+                  "index": 827,
+                  "name": "WolframAlpha input field",
+                  "required": false,
+                  "role": "textbox",
+                  "selected": null,
+                  "value": null
+                }
+              ],
+              "matched_field_count": 1,
+              "pending_fields": [
+                {
+                  "action": "input",
+                  "expected": "(1+0.1*i)^8 + (1-0.2*i)^8",
+                  "index_stability": "unknown",
+                  "observed": null,
+                  "property": "value",
+                  "requested_index": 18,
+                  "status": "not_observed",
+                  "target": null,
+                  "target_resolution": "missing"
+                }
+              ],
+              "reusable_fields": [],
+              "submit_indexes": [
+                769
+              ],
+              "truncated": true,
+              "verification_status": "unverified"
+            },
+            "host_state": "ready",
+            "last_effect": {
+              "action": "input",
+              "after_fingerprint": 16979909677622984638,
+              "before_fingerprint": 10930807009373928822,
+              "control_transition": "unknown",
+              "desired_value": "(1+0.1*i)^8 + (1-0.2*i)^8",
+              "field_checks": [
+                {
+                  "action": "input",
+                  "expected": "(1+0.1*i)^8 + (1-0.2*i)^8",
+                  "index_stability": "unknown",
+                  "observed": null,
+                  "property": "value",
+                  "requested_index": 18,
+                  "status": "not_observed",
+                  "target": null,
+                  "target_resolution": "missing"
+                }
+              ],
+              "next_step": "observe_target_state",
+              "retryable": false,
+              "status": "not_observed",
+              "verification_required": true
+            },
+            "obstruction": {
+              "cleared": null,
+              "close_controls": [],
+              "consent_controls": {
+                "accept": [],
+                "reject": []
+              },
+              "executed_by": "the_next_counted_browser_v2_run; the_host_never_clicks_during_observation",
+              "kind": "none",
+              "recommended_action": "none",
+              "target": null,
+              "verification": "the_next_observation_must_show_the_obstruction_gone"
+            },
+            "page": {
+              "document_id": null,
+              "generation": 6,
+              "load_state": null,
+              "navigation_generation": 1,
+              "observation_id": 2,
+              "page_epoch": 2,
+              "session_id": "session-000001a273fe2b83-0000000000000001",
+              "snapshot_kind": "full_or_unspecified",
+              "target_id": null,
+              "title": "(1+0.1*i)^8 + (1-0.2*i)^8 - Wolfram|Alpha",
+              "url": "https://www.wolframalpha.com/input?i=%281%2B0.1*i%29%5E8+%2B+%281-0.2*i%29%5E8"
+            },
+            "pagination": [],
+            "recovery": {
+              "category": "form_uncommitted",
+              "requires_verification": true
+            },
+            "submission": {
+              "constraints_verified": false,
+              "next_required": "read_the_pending_field_back_from_a_fresh_observation_before_submitting",
+              "stage": "value_entered_uncommitted",
+              "stages": [
+                "target_located",
+                "value_entered",
+                "candidate_confirmed",
+                "value_readback",
+                "submitted",
+                "results_ready",
+                "constraints_verified"
+              ],
+              "status": "uncommitted"
+            },
+            "surface": "form",
+            "tables": [],
+            "target_state": {
+              "field_status": "unverified",
+              "next": "verify_only_pending_fields_without_replaying_unknown_effects",
+              "pending_field_count": 1,
+              "result_status": "not_applicable",
+              "reuse_returned_facts": true,
+              "reuse_verified_fields": [],
+              "submission_status": "uncommitted"
+            },
+            "version": "browser-page-state/v1"
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": true,
+              "fact_checks": [],
+              "original_task": "Calculate (1+0.1*i)^8 + (1−0.2*i)^8  where i is a complex number.",
+              "requirements": [
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "computed value",
+                    "group": "g1",
+                    "id": "c1",
+                    "object": "result of the expression (1+0.1*i)^8 + (1−0.2*i)^8",
+                    "operator": "present",
+                    "quantity": 1,
+                    "source": "Calculate (1+0.1*i)^8 + (1−0.2*i)^8  where i is a complex number.",
+                    "value": null
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                }
+              ],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [
+              {
+                "literal_observed": false,
+                "reason": "literal_presence_does_not_prove_task_constraint",
+                "status": "unverified",
+                "value": "1+0.1*i)^8"
+              },
+              {
+                "literal_observed": false,
+                "reason": "literal_presence_does_not_prove_task_constraint",
+                "status": "unverified",
+                "value": "1−0.2*i)^8"
+              }
+            ],
+            "constraints_verified": false,
+            "contract_complete": false,
+            "contract_issues": [
+              "The clause 'where i is a complex number' is ambiguous: it is unspecified whether 'i' denotes the imaginary unit (sqrt(-1)) or an arbitrary complex number."
+            ],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": 6,
+            "invalid_calls": 0,
+            "last_effect_status": "not_observed",
+            "navigations_used": 1,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": 2,
+            "page_evidence_count": 2,
+            "page_url": "https://www.wolframalpha.com/input?i=%281%2B0.1*i%29%5E8+%2B+%281-0.2*i%29%5E8",
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 4,
+            "recovery": {
+              "category": "form_uncommitted",
+              "max_same_state_retries": 1,
+              "next": "Observe the original target field, confirm committed value and submit state; do not repeat typing into a different field.",
+              "remaining_operations": 98
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 98,
+            "round_trips_used": 2,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": {
+                "pagination": [],
+                "scroll_targets": [
+                  {
+                    "element_id": "page-2-element-6",
+                    "index": 329,
+                    "name": null,
+                    "role": null
+                  },
+                  {
+                    "element_id": "page-2-element-7",
+                    "index": 330,
+                    "name": null,
+                    "role": null
+                  },
+                  {
+                    "element_id": "page-2-element-18",
+                    "index": 827,
+                    "name": "WolframAlpha input field",
+                    "role": "textbox"
+                  },
+                  {
+                    "element_id": "page-2-element-55",
+                    "index": 1173,
+                    "name": null,
+                    "role": null
+                  }
+                ]
+              },
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": "unknown",
+              "result_scope_generation": 0,
+              "result_status": "not_applicable",
+              "sort_evidence": [],
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 2
+            },
+            "sequence": 2,
+            "stale_recovery_count": 0,
+            "status": "in_progress",
+            "submission_stage": "value_entered_uncommitted",
+            "submission_status": "uncommitted",
+            "surface": "form",
+            "task_evidence_hint": null,
+            "verification_usage": {
+              "completion_tokens": 1298,
+              "missing_usage": 0,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "971dc8f5-cf45-41b6-8cae-2b13e54968bf",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "fcbffc7e-160d-4c20-b0c8-7968c1ebdfc5",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 903,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "continuation": {
+            "base_observation_id": 2,
+            "delta_fallback_reason": "navigation_changed",
+            "generation": 6,
+            "kind": "observe_delta",
+            "next_arguments": {
+              "delta_from_observation_id": 2,
+              "mode": "interactive",
+              "projection": "semantic_v1",
+              "session_id": "session-000001a273fe2b83-0000000000000001"
+            },
+            "next_tool": "browser_observe",
+            "snapshot_kind": "full",
+            "source": "post_observe"
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "diagnostic_reasons": [
+              "preview_truncated",
+              "stale_document"
+            ],
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "document_generation": 1,
+            "host_features": {
+              "control_guidance": true,
+              "cookie_policy": "user_decision",
+              "evidence_recovery": true,
+              "popup_guidance": true
+            },
+            "page_epoch": 2,
+            "recovery": {
+              "elapsed_ms": 0,
+              "error": null,
+              "gap": null,
+              "host_read_requests": 0,
+              "outcome": "not_required",
+              "plan": null,
+              "returned_bytes": 0,
+              "scope": "one_bounded_read_only_plan_per_observation",
+              "skipped_reason": null,
+              "stabilized": false
+            },
+            "scroll_guidance": {
+              "advisory": true,
+              "allowed": false,
+              "blocked_reason": "form_pending",
+              "next": "resolve_the_blocking_state_before_scrolling",
+              "progress": null,
+              "requires": "a_named_missing_target_or_a_known_content_direction; distance_below_the_fold_is_not_a_reason",
+              "targets": [
+                {
+                  "element_id": "page-2-element-6",
+                  "index": 329,
+                  "name": null,
+                  "role": null
+                },
+                {
+                  "element_id": "page-2-element-7",
+                  "index": 330,
+                  "name": null,
+                  "role": null
+                },
+                {
+                  "element_id": "page-2-element-18",
+                  "index": 827,
+                  "name": "WolframAlpha input field",
+                  "role": "textbox"
+                },
+                {
+                  "element_id": "page-2-element-55",
+                  "index": 1173,
+                  "name": null,
+                  "role": null
+                }
+              ]
+            },
+            "semantic_coverage": "sufficient",
+            "semantic_reason": "semantic_content_sufficient",
+            "state": "ready",
+            "submission": {
+              "constraints_verified": false,
+              "next_required": "read_the_pending_field_back_from_a_fresh_observation_before_submitting",
+              "stage": "value_entered_uncommitted",
+              "stages": [
+                "target_located",
+                "value_entered",
+                "candidate_confirmed",
+                "value_readback",
+                "submitted",
+                "results_ready",
+                "constraints_verified"
+              ],
+              "status": "uncommitted"
+            },
+            "targeted_dom_fallback_used": false
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-2",
+          "result": {
+            "capability_id": "run",
+            "output": {
+              "batch": {
+                "final_focus_target_id": "2891938BDAEB60F990072CFB7514FD3B",
+                "final_url": "https://www.wolframalpha.com/input?i=%281%2B0.1*i%29%5E8+%2B+%281-0.2*i%29%5E8",
+                "finished_at_ms": 1797242382415,
+                "initial_focus_target_id": "2891938BDAEB60F990072CFB7514FD3B",
+                "initial_url": "https://www.wolframalpha.com/",
+                "results": [
+                  {
+                    "action_index": 0,
+                    "action_name": "input",
+                    "duration_ms": 7,
+                    "effect": "local_page",
+                    "finished_at_ms": 1797242377730,
+                    "page_generation": 4,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "Entered `(1+0.1*i)^8 + (1-0.2*i)^8`",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797242377723
+                  },
+                  {
+                    "action_index": 1,
+                    "action_name": "click",
+                    "duration_ms": 174,
+                    "effect": "unknown",
+                    "finished_at_ms": 1797242378158,
+                    "page_generation": 4,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "Clicked element",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797242377984
+                  },
+                  {
+                    "action_index": 2,
+                    "action_name": "wait",
+                    "duration_ms": 4001,
+                    "effect": "none",
+                    "finished_at_ms": 1797242382413,
+                    "page_generation": 5,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "Waited 5 seconds",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797242378412
+                  }
+                ],
+                "started_at_ms": 1797242377723,
+                "stopped_at": 2,
+                "stopped_reason": "url_changed"
+              },
+              "post_observe": {
+                "delivery": {
+                  "full_mode_flag": "--full-observe-output",
+                  "mode": "compact",
+                  "omitted_duplicated_state_fields": [
+                    "llm_representation",
+                    "markdown",
+                    "selector_map",
+                    "nodes",
+                    "ax_nodes",
+                    "screenshot",
+                    "tabs",
+                    "url",
+                    "title",
+                    "page_info",
+                    "browser_errors"
+                  ],
+                  "projection_version": "browser-use-model-observation/v1alpha3"
+                },
+                "generation": 6,
+                "model": {
+                  "base_observation_id": 1,
+                  "budget": {
+                    "estimated_tokens": 1781,
+                    "estimated_total_bytes": 7123,
+                    "max_characters": 8000,
+                    "max_tokens": 1800,
+                    "omitted": {
+                      "attributes": 202,
+                      "budget_nodes": 160,
+                      "decorative_svg_nodes": 60,
+                      "non_content_nodes": 195,
+                      "selector_details": 105,
+                      "visual_regions": 43
+                    },
+                    "reserved_transport_bytes": 4096,
+                    "serialized_bytes": 3027,
+                    "truncated": true
+                  },
+                  "capture": {
+                    "accessibility": "success",
+                    "dom": "success",
+                    "incomplete": false,
+                    "navigation_or_tree_changed": false,
+                    "screenshot": "skipped",
+                    "stale_action_guard": "latest_observation_and_generation_required; navigation_invalidates_element_ids"
+                  },
+                  "delta_fallback_reason": "navigation_changed",
+                  "generation": 6,
+                  "mode": "interactive",
+                  "observation_id": 2,
+                  "projection_version": "browser-use-model-observation/v1alpha3",
+                  "selectors": [
+                    {
+                      "bounds": {
+                        "height": 1749.9375,
+                        "width": 1528.0,
+                        "x": -16.0,
+                        "y": -16.0
+                      },
+                      "element_id": "page-2-element-6",
+                      "index": 329,
+                      "node_id": "observation-2-node-329",
+                      "tag_name": "div"
+                    },
+                    {
+                      "bounds": {
+                        "height": 1749.9375,
+                        "width": 1528.0,
+                        "x": -16.0,
+                        "y": -16.0
+                      },
+                      "element_id": "page-2-element-7",
+                      "index": 330,
+                      "node_id": "observation-2-node-330",
+                      "tag_name": "div"
+                    },
+                    {
+                      "attributes": {
+                        "type": "submit"
+                      },
+                      "bounds": {
+                        "height": 28.0,
+                        "width": 28.0,
+                        "x": 1098.5,
+                        "y": 383.0390625
+                      },
+                      "element_id": "page-2-element-15",
+                      "index": 769,
+                      "name": "Compute input button",
+                      "node_id": "observation-2-node-769",
+                      "role": "button",
+                      "tag_name": "button"
+                    },
+                    {
+                      "bounds": {
+                        "height": 38.078125,
+                        "width": 722.0,
+                        "x": 370.5,
+                        "y": 378.0
+                      },
+                      "element_id": "page-2-element-18",
+                      "index": 827,
+                      "name": "WolframAlpha input field",
+                      "node_id": "observation-2-node-827",
+                      "role": "textbox",
+                      "tag_name": "textarea"
+                    },
+                    {
+                      "attributes": {
+                        "type": "button"
+                      },
+                      "element_id": "page-2-element-38",
+                      "index": 1065,
+                      "name": "a variable",
+                      "node_id": "observation-2-node-1065",
+                      "role": "button",
+                      "tag_name": "button"
+                    },
+                    {
+                      "bounds": {
+                        "height": 1045.0,
+                        "width": 811.0,
+                        "x": 342.5,
+                        "y": 473.078125
+                      },
+                      "element_id": "page-2-element-55",
+                      "index": 1173,
+                      "node_id": "observation-2-node-1173",
+                      "tag_name": "div"
+                    },
+                    {
+                      "bounds": {
+                        "height": 1045.0,
+                        "width": 811.0,
+                        "x": 342.5,
+                        "y": 473.078125
+                      },
+                      "element_id": "page-2-element-56",
+                      "index": 1175,
+                      "node_id": "observation-2-node-1175",
+                      "tag_name": "div"
+                    }
+                  ],
+                  "snapshot_kind": "full",
+                  "text": "[827]<textarea aria-label=\"WolframAlpha input field\" role=\"textbox\" data-browser-scrollable=\"true\">WolframAlpha input field</textarea>\n[769]<button aria-describedby=\"tooltip8\" aria-label=\"Compute input button\" type=\"submit\" role=\"button\">Compute input button</button>\n[1065]<button type=\"button\" role=\"button\" name=\"a variable\">a variable</button>\n[1173]<div data-browser-scrollable=\"true\"></div>\n[1175]<div data-browser-scrollable=\"true\"></div>\n[329]<div data-browser-scrollable=\"true\"></div>\n[330]<div data-browser-scrollable=\"true\"></div>\n",
+                  "title": "(1+0.1*i)^8 + (1-0.2*i)^8 - Wolfram|Alpha",
+                  "url": "https://www.wolframalpha.com/input?i=%281%2B0.1*i%29%5E8+%2B+%281-0.2*i%29%5E8",
+                  "visual_regions": [
+                    {
+                      "bounds": {
+                        "height": 20.0,
+                        "width": 20.0,
+                        "x": 1221.953125,
+                        "y": 12.5
+                      },
+                      "frame_id": "2891938BDAEB60F990072CFB7514FD3B",
+                      "kind": "svg",
+                      "reason": "vector_drawing_data_was_pruned",
+                      "target_id": "2891938BDAEB60F990072CFB7514FD3B"
+                    }
+                  ]
+                },
+                "observation_id": 2,
+                "state": {
+                  "budget": {
+                    "delivered_characters": 103125,
+                    "estimated_tokens": 25782,
+                    "max_ax_nodes": 600,
+                    "max_characters": 120000,
+                    "max_nodes": 800,
+                    "max_tokens": 30000,
+                    "truncation_reason": null
+                  },
+                  "capture_versions": {
+                    "after": {
+                      "cache_generation": 5,
+                      "dom_tree_version": 76,
+                      "frame_tree_version": 12,
+                      "lifecycle_event_count": 36,
+                      "navigation_version": 2,
+                      "session_count": 1,
+                      "target_count": 2
+                    },
+                    "before": {
+                      "cache_generation": 5,
+                      "dom_tree_version": 76,
+                      "frame_tree_version": 12,
+                      "lifecycle_event_count": 36,
+                      "navigation_version": 2,
+                      "session_count": 1,
+                      "target_count": 2
+                    }
+                  },
+                  "captured_at_ms": 1797242383245,
+                  "compatibility_version": "browser-use-dom/v1alpha3",
+                  "generation": 6,
+                  "navigation_or_tree_changed_during_capture": false,
+                  "observation_incomplete": false,
+                  "truncated": false
+                }
+              },
+              "post_observe_error": null,
+              "post_wait": {
+                "elapsed_ms": 800
+              },
+              "post_wait_error": null
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "full_observation_count": 1,
+            "model_estimated_tokens": 1781,
+            "model_projection_bytes": 3027,
+            "omitted_attributes": 202,
+            "omitted_budget_nodes": 160,
+            "omitted_decorative_svg_nodes": 60,
+            "omitted_non_content_nodes": 195,
+            "omitted_selector_details": 105,
+            "omitted_visual_regions": 43,
+            "raw_result_bytes": 764697,
+            "request_bytes": 851,
+            "result_bytes": 764697,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 5529.631792
+          },
+          "session_id": "session-000001a273fe2b83-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": 6587,
+            "mcp_wall_ms": 5532.606167,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 641,
+              "mcp_arguments": 430,
+              "service_request": 851,
+              "structured_before_telemetry": 7057
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 2.9142080000000004,
+            "server_retry_count": 0,
+            "service_ms": 5529.63425,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_run_2_ef0e70f6",
+      "type": "tool_end"
+    },
+    {
+      "text": " ",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 2.15,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 21529
+    },
+    {
+      "text": "已提交，URL 已变为结果页。现在读取结果区域文本：",
+      "type": "assistant_delta"
+    },
+    {
+      "arguments": "{\"batch\": {\"actions\":[{\"search_page\":{\"pattern\":\"result\",\"max_results\":5}}]}, \"post_observe\": false, \"session_id\": \"session-000001a273fe2b83-0000000000000001\"}",
+      "name": "browser_v2_run",
+      "tool_call_id": "browser_v2_run_3_56e9c099",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_run",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_run_3_56e9c099",
+            "calls": {
+              "attempted": 3,
+              "dispatched": 3,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 3
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "4e9ba779-aba7-4aa5-9365-8f87b79053ef",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "c18e072f-92bf-483b-8f03-b189fb9460a9",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "e601d553-c958-41bf-b2d0-bf7bad8d5ece",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "f048d78e-d7f7-41d7-9e7d-eb08fcd55068",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_run_3_56e9c099",
+                "characters": 333,
+                "complete": true,
+                "delivered_characters": 333,
+                "document_id": null,
+                "evidence_id": "page_text-c516dfc49fff7a7e",
+                "observation_id": null,
+                "pointer": null,
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a273fe2b83-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "[\n  \" your homework\\nGo Pro Now\\n(1+0.1*i)^8 + (1-0.2*i)^8\\nNatural Language\\nMath Input\\nAssuming i is the imaginary unit\\n|\\nUse i as\\na variable\\ninstead\\nInput:\\nResult:\\nMore digits\\nAlternate complex forms:\\nRadians\\nPosition in the complex plane:\\nPolar coordinates:\\nRadians\\nDownload Page\\nPOWERED BY THE WOLFRAM LANGUAGE\"\n]",
+                "truncation": {
+                  "reason": null,
+                  "truncated": false
+                },
+                "url": null
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 86921
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": true,
+              "fact_checks": [],
+              "original_task": "Calculate (1+0.1*i)^8 + (1−0.2*i)^8  where i is a complex number.",
+              "requirements": [
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "computed value",
+                    "group": "g1",
+                    "id": "c1",
+                    "object": "result of the expression (1+0.1*i)^8 + (1−0.2*i)^8",
+                    "operator": "present",
+                    "quantity": 1,
+                    "source": "Calculate (1+0.1*i)^8 + (1−0.2*i)^8  where i is a complex number.",
+                    "value": null
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                }
+              ],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [
+              {
+                "literal_observed": false,
+                "reason": "literal_presence_does_not_prove_task_constraint",
+                "status": "unverified",
+                "value": "1+0.1*i)^8"
+              },
+              {
+                "literal_observed": false,
+                "reason": "literal_presence_does_not_prove_task_constraint",
+                "status": "unverified",
+                "value": "1−0.2*i)^8"
+              }
+            ],
+            "constraints_verified": false,
+            "contract_complete": false,
+            "contract_issues": [
+              "The clause 'where i is a complex number' is ambiguous: it is unspecified whether 'i' denotes the imaginary unit (sqrt(-1)) or an arbitrary complex number."
+            ],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": 6,
+            "invalid_calls": 0,
+            "last_effect_status": "not_observed",
+            "navigations_used": 1,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": 2,
+            "page_evidence_count": 3,
+            "page_url": "https://www.wolframalpha.com/input?i=%281%2B0.1*i%29%5E8+%2B+%281-0.2*i%29%5E8",
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 5,
+            "recovery": {
+              "category": "form_uncommitted",
+              "max_same_state_retries": 1,
+              "next": "Observe the original target field, confirm committed value and submit state; do not repeat typing into a different field.",
+              "remaining_operations": 97
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 97,
+            "round_trips_used": 3,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": {
+                "pagination": [],
+                "scroll_targets": [
+                  {
+                    "element_id": "page-2-element-6",
+                    "index": 329,
+                    "name": null,
+                    "role": null
+                  },
+                  {
+                    "element_id": "page-2-element-7",
+                    "index": 330,
+                    "name": null,
+                    "role": null
+                  },
+                  {
+                    "element_id": "page-2-element-18",
+                    "index": 827,
+                    "name": "WolframAlpha input field",
+                    "role": "textbox"
+                  },
+                  {
+                    "element_id": "page-2-element-55",
+                    "index": 1173,
+                    "name": null,
+                    "role": null
+                  }
+                ]
+              },
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": "unknown",
+              "result_scope_generation": 0,
+              "result_status": "not_applicable",
+              "sort_evidence": [],
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 2
+            },
+            "sequence": 3,
+            "stale_recovery_count": 0,
+            "status": "ready",
+            "submission_stage": "value_entered_uncommitted",
+            "submission_status": "uncommitted",
+            "surface": "form",
+            "task_evidence_hint": null,
+            "verification_usage": {
+              "completion_tokens": 1298,
+              "missing_usage": 0,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "971dc8f5-cf45-41b6-8cae-2b13e54968bf",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "fcbffc7e-160d-4c20-b0c8-7968c1ebdfc5",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 903,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "next_action": "use_returned_bounded_results_without_repeating_the_same_read",
+            "read_result_compacted": false,
+            "read_result_delivered_characters": 333,
+            "read_result_ready": true,
+            "text_reads": []
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-3",
+          "result": {
+            "capability_id": "run",
+            "output": {
+              "batch": {
+                "final_focus_target_id": "2891938BDAEB60F990072CFB7514FD3B",
+                "final_url": "https://www.wolframalpha.com/input?i=%281%2B0.1*i%29%5E8+%2B+%281-0.2*i%29%5E8",
+                "finished_at_ms": 1797242395692,
+                "initial_focus_target_id": "2891938BDAEB60F990072CFB7514FD3B",
+                "initial_url": "https://www.wolframalpha.com/input?i=%281%2B0.1*i%29%5E8+%2B+%281-0.2*i%29%5E8",
+                "results": [
+                  {
+                    "action_index": 0,
+                    "action_name": "search_page",
+                    "duration_ms": 0,
+                    "effect": "none",
+                    "finished_at_ms": 1797242395691,
+                    "page_generation": 6,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "[\n  \" your homework\\nGo Pro Now\\n(1+0.1*i)^8 + (1-0.2*i)^8\\nNatural Language\\nMath Input\\nAssuming i is the imaginary unit\\n|\\nUse i as\\na variable\\ninstead\\nInput:\\nResult:\\nMore digits\\nAlternate complex forms:\\nRadians\\nPosition in the complex plane:\\nPolar coordinates:\\nRadians\\nDownload Page\\nPOWERED BY THE WOLFRAM LANGUAGE\"\n]",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797242395691
+                  }
+                ],
+                "started_at_ms": 1797242395690,
+                "stopped_at": null,
+                "stopped_reason": "completed"
+              },
+              "post_observe": null,
+              "post_observe_error": null,
+              "post_wait": null,
+              "post_wait_error": null
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "raw_result_bytes": 1529,
+            "request_bytes": 531,
+            "result_bytes": 1529,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 2.655458
+          },
+          "session_id": "session-000001a273fe2b83-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": 12436,
+            "mcp_wall_ms": 2.736709,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 266,
+              "mcp_arguments": 154,
+              "service_request": 531,
+              "structured_before_telemetry": 1880
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 0.0305,
+            "server_retry_count": 0,
+            "service_ms": 2.6585419999999997,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_run_3_56e9c099",
+      "type": "tool_end"
+    },
+    {
+      "text": " ",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 2.39,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 23932
+    },
+    {
+      "text": "页面已出结果但文本值在图片/公式里。读取页面正文获取数值：",
+      "type": "assistant_delta"
+    },
+    {
+      "arguments": "{\"batch\": {\"actions\":[{\"page_markdown\":{}}]}, \"session_id\": \"session-000001a273fe2b83-0000000000000001\"}",
+      "name": "browser_v2_run",
+      "tool_call_id": "browser_v2_run_4_b4fc4546",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_run",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_run_4_b4fc4546",
+            "calls": {
+              "attempted": 4,
+              "dispatched": 4,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 4
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "4e9ba779-aba7-4aa5-9365-8f87b79053ef",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "c18e072f-92bf-483b-8f03-b189fb9460a9",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "e601d553-c958-41bf-b2d0-bf7bad8d5ece",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "f048d78e-d7f7-41d7-9e7d-eb08fcd55068",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "037a836a-c997-471f-85cd-8e0af1a8010d",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_run_4_b4fc4546",
+                "characters": 2855,
+                "complete": true,
+                "delivered_characters": 2855,
+                "document_id": null,
+                "evidence_id": "page_text-f24509b6f399661b",
+                "observation_id": null,
+                "pointer": null,
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a273fe2b83-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "UPGRADE TO PRO\nAPPS\nSign in\n[Step by step solutions marketing image Step-by-Step Solutions with Pro Get a step ahead with your homework Go Pro Now](/pro/pricing/students)\n![Step by step solutions marketing image]\nStep-by-Step Solutions with\nPro\nGet a step ahead with your homework\nGo\nPro\nNow\n[WolframAlpha logo](/)\n(1+0.1*i)^8 + (1-0.2*i)^8\nNatural Language\nMath Input\nAssuming i is the imaginary unit\n|\nUse i as\na variable\ninstead\n## Input:\nInput:\n![(1 + 0.1 i)^8 + (1 - 0.2 i)^8]\n![i is the imaginary unit]\n## Result:\nResult:\nMore digits\n![0.717183... - 0.425258... i]\n## Alternate complex forms:\nAlternate complex forms:\n![0.717183 - 0.425258 i]\n![i is the imaginary unit]\nRadians\n![0.833784 (cos(-0.535225) + i sin(-0.535225))]\n![0.833784 e^(-0.535225 i)]\n## Position in the complex plane:\nPosition in the complex plane:\n![Position in the complex plane]\n## Polar coordinates:\nPolar coordinates:\nRadians\n![r = 0.833784 (radius), θ = -0.535225 (angle)]\nDownload Page\n[POWERED BY THE WOLFRAM LANGUAGE](https://www.wolfram.com/language/index.php.en)\nPOWERED BY THE\nWOLFRAM LANGUAGE\n[Have a question about using Wolfram|Alpha? Contact Pro Premium Expert Support »](/pro-premium-expert-support)\nHave a question about using Wolfram|Alpha?\nContact Pro Premium Expert Support »\n[Give us your feedback »](/feedback)\nGive us your feedback »\n[Take a tour](https://www.wolframalpha.com/tour/)\n![Take a tour]\n[Get help with that first step (and all the others). Example to determine if numbers are coprime. Step-by-step solutions with Wolfram|Alpha Pro. Go Pro.](https://www.wolframalpha.com/pro/step-by-step-math-solver?adref=642)\n![Get help with that first step (and all the others). Example to determine if numbers are coprime. Step-by-step solutions with Wolfram|Alpha Pro. Go Pro.]\n[Pro](/pro)\nPro\n[Mobile Apps](https://products.wolframalpha.com/mobile)\nMobile Apps\n[Products](https://products.wolframalpha.com)\nProducts\n[Business](https://products.wolframalpha.com/enterprise)\nBusiness\n[API & Developer Solutions](https://products.wolframalpha.com/api)\nAPI & Developer Solutions\n[LLM Solutions](https://www.wolfram.com/resources/tools-for-AIs/)\nLLM Solutions\n[Resources & Tools](/resources)\nResources & Tools\n[Tour](/tour)\nTour\n[About](/about)\nAbout\n[Contact](/contact-us)\nContact\n[Connect](/social)\nConnect\n©\n2026\nWolfram\n[Terms](/termsofuse)\nTerms\n[Privacy](https://www.wolfram.com/legal/privacy/wolfram)\nPrivacy\n[wolfram.com](https://www.wolfram.com)\nwolfram.com\n[Wolfram Language](https://www.wolfram.com/language)\nWolfram Language\n[Mathematica](https://www.wolfram.com/mathematica)\nMathematica\n[Wolfram Demonstrations](https://demonstrations.wolfram.com)\nWolfram Demonstrations\n[Wolfram for Education](https://www.wolfram.com/education)\nWolfram for Education\n[MathWorld](https://mathworld.wolfram.com)\nMathWorld\n(1+0.1*i)^8 + (1-0.2*i)^8 - Wolfram|Alpha\n",
+                "truncation": {
+                  "reason": null,
+                  "truncated": false
+                },
+                "url": null
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 86921
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": true,
+              "fact_checks": [],
+              "original_task": "Calculate (1+0.1*i)^8 + (1−0.2*i)^8  where i is a complex number.",
+              "requirements": [
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "computed value",
+                    "group": "g1",
+                    "id": "c1",
+                    "object": "result of the expression (1+0.1*i)^8 + (1−0.2*i)^8",
+                    "operator": "present",
+                    "quantity": 1,
+                    "source": "Calculate (1+0.1*i)^8 + (1−0.2*i)^8  where i is a complex number.",
+                    "value": null
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                }
+              ],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [
+              {
+                "literal_observed": false,
+                "reason": "literal_presence_does_not_prove_task_constraint",
+                "status": "unverified",
+                "value": "1+0.1*i)^8"
+              },
+              {
+                "literal_observed": false,
+                "reason": "literal_presence_does_not_prove_task_constraint",
+                "status": "unverified",
+                "value": "1−0.2*i)^8"
+              }
+            ],
+            "constraints_verified": false,
+            "contract_complete": false,
+            "contract_issues": [
+              "The clause 'where i is a complex number' is ambiguous: it is unspecified whether 'i' denotes the imaginary unit (sqrt(-1)) or an arbitrary complex number."
+            ],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": 6,
+            "invalid_calls": 0,
+            "last_effect_status": "not_observed",
+            "navigations_used": 1,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": 2,
+            "page_evidence_count": 4,
+            "page_url": "https://www.wolframalpha.com/input?i=%281%2B0.1*i%29%5E8+%2B+%281-0.2*i%29%5E8",
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 6,
+            "recovery": {
+              "category": "form_uncommitted",
+              "max_same_state_retries": 1,
+              "next": "Observe the original target field, confirm committed value and submit state; do not repeat typing into a different field.",
+              "remaining_operations": 96
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 96,
+            "round_trips_used": 4,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": {
+                "pagination": [],
+                "scroll_targets": [
+                  {
+                    "element_id": "page-2-element-6",
+                    "index": 329,
+                    "name": null,
+                    "role": null
+                  },
+                  {
+                    "element_id": "page-2-element-7",
+                    "index": 330,
+                    "name": null,
+                    "role": null
+                  },
+                  {
+                    "element_id": "page-2-element-18",
+                    "index": 827,
+                    "name": "WolframAlpha input field",
+                    "role": "textbox"
+                  },
+                  {
+                    "element_id": "page-2-element-55",
+                    "index": 1173,
+                    "name": null,
+                    "role": null
+                  }
+                ]
+              },
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": "unknown",
+              "result_scope_generation": 0,
+              "result_status": "not_applicable",
+              "sort_evidence": [],
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 2
+            },
+            "sequence": 4,
+            "stale_recovery_count": 0,
+            "status": "ready",
+            "submission_stage": "value_entered_uncommitted",
+            "submission_status": "uncommitted",
+            "surface": "form",
+            "task_evidence_hint": null,
+            "verification_usage": {
+              "completion_tokens": 1298,
+              "missing_usage": 0,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "971dc8f5-cf45-41b6-8cae-2b13e54968bf",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "fcbffc7e-160d-4c20-b0c8-7968c1ebdfc5",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 903,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "next_action": "use_returned_content; if_conditions_remain_unanswered_read_the_named_missing_section; avoid_identical_exports",
+            "read_result_compacted": false,
+            "read_result_delivered_characters": 2855,
+            "read_result_ready": true,
+            "text_reads": [
+              {
+                "action": "page_markdown",
+                "body_completeness": "unknown",
+                "delivered_characters": 2855,
+                "next": "use_delivered_facts; read_a_named_section_only_for_unanswered_conditions",
+                "source_characters": 2855,
+                "status": "available"
+              }
+            ]
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-4",
+          "result": {
+            "capability_id": "run",
+            "output": {
+              "batch": {
+                "final_focus_target_id": "2891938BDAEB60F990072CFB7514FD3B",
+                "final_url": "https://www.wolframalpha.com/input?i=%281%2B0.1*i%29%5E8+%2B+%281-0.2*i%29%5E8",
+                "finished_at_ms": 1797242400441,
+                "initial_focus_target_id": "2891938BDAEB60F990072CFB7514FD3B",
+                "initial_url": "https://www.wolframalpha.com/input?i=%281%2B0.1*i%29%5E8+%2B+%281-0.2*i%29%5E8",
+                "results": [
+                  {
+                    "action_index": 0,
+                    "action_name": "page_markdown",
+                    "duration_ms": 28,
+                    "effect": "none",
+                    "finished_at_ms": 1797242400440,
+                    "page_generation": 7,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "UPGRADE TO PRO\nAPPS\nSign in\n[Step by step solutions marketing image Step-by-Step Solutions with Pro Get a step ahead with your homework Go Pro Now](/pro/pricing/students)\n![Step by step solutions marketing image]\nStep-by-Step Solutions with\nPro\nGet a step ahead with your homework\nGo\nPro\nNow\n[WolframAlpha logo](/)\n(1+0.1*i)^8 + (1-0.2*i)^8\nNatural Language\nMath Input\nAssuming i is the imaginary unit\n|\nUse i as\na variable\ninstead\n## Input:\nInput:\n![(1 + 0.1 i)^8 + (1 - 0.2 i)^8]\n![i is the imaginary unit]\n## Result:\nResult:\nMore digits\n![0.717183... - 0.425258... i]\n## Alternate complex forms:\nAlternate complex forms:\n![0.717183 - 0.425258 i]\n![i is the imaginary unit]\nRadians\n![0.833784 (cos(-0.535225) + i sin(-0.535225))]\n![0.833784 e^(-0.535225 i)]\n## Position in the complex plane:\nPosition in the complex plane:\n![Position in the complex plane]\n## Polar coordinates:\nPolar coordinates:\nRadians\n![r = 0.833784 (radius), θ = -0.535225 (angle)]\nDownload Page\n[POWERED BY THE WOLFRAM LANGUAGE](https://www.wolfram.com/language/index.php.en)\nPOWERED BY THE\nWOLFRAM LANGUAGE\n[Have a question about using Wolfram|Alpha? Contact Pro Premium Expert Support »](/pro-premium-expert-support)\nHave a question about using Wolfram|Alpha?\nContact Pro Premium Expert Support »\n[Give us your feedback »](/feedback)\nGive us your feedback »\n[Take a tour](https://www.wolframalpha.com/tour/)\n![Take a tour]\n[Get help with that first step (and all the others). Example to determine if numbers are coprime. Step-by-step solutions with Wolfram|Alpha Pro. Go Pro.](https://www.wolframalpha.com/pro/step-by-step-math-solver?adref=642)\n![Get help with that first step (and all the others). Example to determine if numbers are coprime. Step-by-step solutions with Wolfram|Alpha Pro. Go Pro.]\n[Pro](/pro)\nPro\n[Mobile Apps](https://products.wolframalpha.com/mobile)\nMobile Apps\n[Products](https://products.wolframalpha.com)\nProducts\n[Business](https://products.wolframalpha.com/enterprise)\nBusiness\n[API & Developer Solutions](https://products.wolframalpha.com/api)\nAPI & Developer Solutions\n[LLM Solutions](https://www.wolfram.com/resources/tools-for-AIs/)\nLLM Solutions\n[Resources & Tools](/resources)\nResources & Tools\n[Tour](/tour)\nTour\n[About](/about)\nAbout\n[Contact](/contact-us)\nContact\n[Connect](/social)\nConnect\n©\n2026\nWolfram\n[Terms](/termsofuse)\nTerms\n[Privacy](https://www.wolfram.com/legal/privacy/wolfram)\nPrivacy\n[wolfram.com](https://www.wolfram.com)\nwolfram.com\n[Wolfram Language](https://www.wolfram.com/language)\nWolfram Language\n[Mathematica](https://www.wolfram.com/mathematica)\nMathematica\n[Wolfram Demonstrations](https://demonstrations.wolfram.com)\nWolfram Demonstrations\n[Wolfram for Education](https://www.wolfram.com/education)\nWolfram for Education\n[MathWorld](https://mathworld.wolfram.com)\nMathWorld\n(1+0.1*i)^8 + (1-0.2*i)^8 - Wolfram|Alpha\n",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797242400412
+                  }
+                ],
+                "started_at_ms": 1797242400411,
+                "stopped_at": null,
+                "stopped_reason": "completed"
+              },
+              "post_observe": null,
+              "post_observe_error": null,
+              "post_wait": null,
+              "post_wait_error": null
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "raw_result_bytes": 4134,
+            "request_bytes": 443,
+            "result_bytes": 4134,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 30.929125
+          },
+          "session_id": "session-000001a273fe2b83-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": 4718,
+            "mcp_wall_ms": 31.002374999999997,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 266,
+              "mcp_arguments": 101,
+              "service_request": 443,
+              "structured_before_telemetry": 4486
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 0.032833,
+            "server_retry_count": 0,
+            "service_ms": 30.93225,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_run_4_b4fc4546",
+      "type": "tool_end"
+    },
+    {
+      "text": " ",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 2.73,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 27339
+    },
+    {
+      "text": "The",
+      "type": "thinking"
+    },
+    {
+      "text": " review",
+      "type": "thinking"
+    },
+    {
+      "text": " mentions",
+      "type": "thinking"
+    },
+    {
+      "text": " form_un",
+      "type": "thinking"
+    },
+    {
+      "text": "committed, but I",
+      "type": "thinking"
+    },
+    {
+      "text": " already",
+      "type": "thinking"
+    },
+    {
+      "text": " have the result from",
+      "type": "thinking"
+    },
+    {
+      "text": " page_mark",
+      "type": "thinking"
+    },
+    {
+      "text": "down:",
+      "type": "thinking"
+    },
+    {
+      "text": " Result",
+      "type": "thinking"
+    },
+    {
+      "text": ": 0.717183... -",
+      "type": "thinking"
+    },
+    {
+      "text": " 0.425258...",
+      "type": "thinking"
+    },
+    {
+      "text": " i. The result is",
+      "type": "thinking"
+    },
+    {
+      "text": " grounded",
+      "type": "thinking"
+    },
+    {
+      "text": " in page",
+      "type": "thinking"
+    },
+    {
+      "text": " text. The task is",
+      "type": "thinking"
+    },
+    {
+      "text": " complete. No",
+      "type": "thinking"
+    },
+    {
+      "text": " need to spend",
+      "type": "thinking"
+    },
+    {
+      "text": " more calls —",
+      "type": "thinking"
+    },
+    {
+      "text": " I have",
+      "type": "thinking"
+    },
+    {
+      "text": " the",
+      "type": "thinking"
+    },
+    {
+      "text": " answer.\n\nThe exact",
+      "type": "thinking"
+    },
+    {
+      "text": " digits",
+      "type": "thinking"
+    },
+    {
+      "text": " are",
+      "type": "thinking"
+    },
+    {
+      "text": " truncated (\"",
+      "type": "thinking"
+    },
+    {
+      "text": "0.717183... -",
+      "type": "thinking"
+    },
+    {
+      "text": " 0.425258... i\").",
+      "type": "thinking"
+    },
+    {
+      "text": " The \"More digits\"",
+      "type": "thinking"
+    },
+    {
+      "text": " option exists",
+      "type": "thinking"
+    },
+    {
+      "text": ". The answer",
+      "type": "thinking"
+    },
+    {
+      "text": " ",
+      "type": "thinking"
+    },
+    {
+      "text": "0.717183 - 0.",
+      "type": "thinking"
+    },
+    {
+      "text": "425258 i is sufficient per",
+      "type": "thinking"
+    },
+    {
+      "text": " alternate",
+      "type": "thinking"
+    },
+    {
+      "text": " complex forms which",
+      "type": "thinking"
+    },
+    {
+      "text": " showed \"0.717",
+      "type": "thinking"
+    },
+    {
+      "text": "183 - 0.425258 i",
+      "type": "thinking"
+    },
+    {
+      "text": "\" without ellipsis",
+      "type": "thinking"
+    },
+    {
+      "text": ". That's",
+      "type": "thinking"
+    },
+    {
+      "text": " fine.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 2.77,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 27731
+    },
+    {
+      "text": "[浏览器操作仍有未验证状态或证据缺口，以下结果不代表任务已完成。]\n\n结果已从 Wolfram|Alpha 结果页正文中确认（URL: `wolframalpha.com/input?i=%281%2B0.1*i%29%5E8+%2B+%281-0.2*i%29%5E8`）：\n\n- 输入：`(1 + 0.1 i)^8 + (1 - 0.2 i)^8`，��面注明 \"Assuming i is the imaginary unit\"\n- Result：`0.717183... - 0.425258... i`\n- Alternate complex forms 中明确给出：`0.717183 - 0.425258 i`\n\n**答案：(1+0.1i)⁸ + (1−0.2i)⁸ ≈ 0.717183 − 0.425258 i**（极坐标形式：r ≈ 0.833784，θ ≈ −0.535225 弧度）。",
+      "type": "assistant_delta"
+    },
+    {
+      "answer": "页面已加载，输入框在 index 18，计算按钮在 47。输入表达式并提交：已提交，URL 已变为结果页。现在读取结果区域文本：页面已出结果但文本值在图片/公式里。读取页面正文获取数值：[浏览器操作仍有未验证状态或证据缺口，以下结果不代表任务已完成。]\n\n结果已从 Wolfram|Alpha 结果页正文中确认（URL: `wolframalpha.com/input?i=%281%2B0.1*i%29%5E8+%2B+%281-0.2*i%29%5E8`）：\n\n- 输入：`(1 + 0.1 i)^8 + (1 - 0.2 i)^8`，��面注明 \"Assuming i is the imaginary unit\"\n- Result：`0.717183... - 0.425258... i`\n- Alternate complex forms 中明确给出：`0.717183 - 0.425258 i`\n\n**答案：(1+0.1i)⁸ + (1−0.2i)⁸ ≈ 0.717183 − 0.425258 i**（极坐标形式：r ≈ 0.833784，θ ≈ −0.535225 弧度）。",
+      "cancelled": false,
+      "type": "done"
+    }
+  ],
+  "session_id": "webvoyager-ef7c54b31e244eba6b014dd3d54301d4"
+}
