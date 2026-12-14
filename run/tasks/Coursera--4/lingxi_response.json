@@ -1,0 +1,3317 @@
+{
+  "answer": "The search results page loaded. Now I need to find which course has a 4.7 rating. Let me search the page text for rating info.[浏览器操作仍有未验证状态或证据缺口，以下结果不代表任务已完成。]\n\nThe search results page is loaded and the page text already provides grounded evidence. From the observed results at `https://www.coursera.org/search?query=business%20process%20management`:\n\n**Answer: \"Business Process Modelling\" (offered by STARWEAVER, a Course on Coursera)** is a course that helps with business process management and has a rating of **4.7 stars (137 reviews)**, Beginner level, 2–10 hours.\n\nPage evidence: its skills list explicitly includes \"Business Process Management, Business Workflow Analysis, Process Modeling, Process Improvement…\" and its listing shows \"★ 4.7 (137) · Beginner · Course · 2 - 10 Hours\" with link `/learn/business-process-modelling`.\n\n(Other 4.7-rated items on the page, \"Business Analysis: Project and Stakeholder Management\" and \"Introduction to Workflow Management\", are less directly about business process management; the chosen course is the strongest match on both constraints.)",
+  "events": [
+    {
+      "session_id": "webvoyager-f3c5fe781dc4bc116fac0583da3364aa",
+      "type": "session_started"
+    },
+    {
+      "text": "Let",
+      "type": "thinking"
+    },
+    {
+      "text": " me start by expanding",
+      "type": "thinking"
+    },
+    {
+      "text": " the browser capability",
+      "type": "thinking"
+    },
+    {
+      "text": ".",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 0.97,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 9724
+    },
+    {
+      "arguments": "{\"capability\": \"browser_use_v2\"}",
+      "name": "expand_capability",
+      "tool_call_id": "expand_capability_0_e3332cc2",
+      "type": "tool_start"
+    },
+    {
+      "name": "expand_capability",
+      "ok": true,
+      "result": {
+        "data": {
+          "capability": "browser_use_v2",
+          "instructions": "<browser_use_v2_routing>\n网页任务只用 browser_v2_*，不用 browser-use-cli、execute/shell、recognize_image、web_search 或 computer_*。仅结束时简答。导航已内含 interactive、semantic_v1、1800 tokens、无截图 post_observe；先消费它，不要紧接独立 observe。最多升级一次 balanced/3000。列表候选用 run(find_elements)，长文正文才用有界 run(page_markdown)。复杂表单先用可见控件；只有页面提供或验证过才用查询 URL，禁止猜查询语法。combobox/searchbox 先点开，用 post_observe 的新 input/option。恢复路径必须保留原查询词和全部约束，分类/首页不能代替特定搜索。search_page 只匹配当前页。满足条件即答，仅缺条件才开详情。页变且无 post_observe 才轻量 observe。复用 target_state 已确认字段，选中不代表提交或结果加载。列表按观察到的分页/容器 index 继续，去重候选并保留名称和达标字段；排序须有依据。empty_results 仅说明当前结果集为空，未检查剩余页不得声称全局无匹配。详情冲突就换候选。blocking_consent 用返回的按钮索引解除；human_verification_required 交给用户。collection_content_pending 用一次 run(wait+post_observe)；collection_content_missing 按返回的恢复状态处理。正文 empty/partial 按缺失条件读取具体区域，不重复相同导出。预算内及时留证，截图不等于完成，最后一次调用可补关键事实。permission_denied、不可重试错误禁止换参数盲试；未知效果先核实，不重放。仅主路径缺能力时展开 browser_use_v2_advanced。\n</browser_use_v2_routing>",
+          "note": "These tools are now callable directly by name.",
+          "toolCount": 4
+        },
+        "ok": true
+      },
+      "tool_call_id": "expand_capability_0_e3332cc2",
+      "type": "tool_end"
+    },
+    {
+      "text": "Now navigate to Coursera.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 1.24,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 12357
+    },
+    {
+      "arguments": "{\"create_session_if_missing\": true, \"timeout_ms\": 30000, \"url\": \"https://www.coursera.org/\", \"wait_until\": \"interactive\"}",
+      "name": "browser_v2_navigate",
+      "tool_call_id": "browser_v2_navigate_1_d092816d",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_navigate",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_navigate_1_d092816d",
+            "calls": {
+              "attempted": 1,
+              "dispatched": 1,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 1
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "b38511d8-225b-4cf6-95f2-d0bea0322d5d",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "184e3e6e-df1f-4438-8042-37984b3da025",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_navigate_1_d092816d",
+                "characters": 490,
+                "complete": false,
+                "delivered_characters": 490,
+                "document_id": null,
+                "evidence_id": "page_text-92e83e05239e24c7",
+                "observation_id": 1,
+                "pointer": "/result/output/post_observe/model/text",
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a272ce4170-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "[40]<input aria-autocomplete=\"list\" aria-expanded=\"false\" aria-label=\"Search catalog\" data-testid=\"search-autocomplete-input\" name=\"query\" placeholder=\"What do you want to learn?\" role=\"combobox\" type=\"text\" value=\"\">Search catalog</input>\n[41]<button aria-label=\"Search\" type=\"submit\" role=\"button\">Search</button>\n[226]<a aria-current=\"page\" href=\"https://www.coursera.org/\" role=\"link\" name=\"For Individuals\">For Individuals</a>\n[224]<ul role=\"list\" data-browser-scrollable=\"true\"></ul>\n",
+                "truncation": {
+                  "reason": "source_limit",
+                  "truncated": true
+                },
+                "url": "https://www.coursera.org/"
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 77727
+          },
+          "browser_page_state": {
+            "collection": {
+              "containers": [
+                {
+                  "element_id": "page-1-element-30",
+                  "index": 224,
+                  "role": "list"
+                }
+              ],
+              "continuation": "unknown_until_remaining_pages_or_container_are_checked",
+              "count_scope": "returned_sample",
+              "has_more": null,
+              "items": [],
+              "matched_item_count": 0,
+              "scroll_targets": [],
+              "status": "not_applicable",
+              "total_item_count": null,
+              "truncated": true,
+              "visible_item_count": 0
+            },
+            "content": {
+              "body_completeness": "unknown",
+              "expanded_controls": [
+                {
+                  "bounds": {
+                    "height": 48.0,
+                    "width": 394.0,
+                    "x": 391.2421875,
+                    "y": 48.25
+                  },
+                  "href": null,
+                  "id": "search-autocomplete-input",
+                  "index": 40,
+                  "name": "Search catalog",
+                  "role": "combobox",
+                  "value": "<redacted>"
+                }
+              ],
+              "next": "use_named_region_for_missing_prose; an_observation_preview_is_not_the_full_body",
+              "regions": [],
+              "scroll_guidance": {
+                "advisory": true,
+                "allowed": false,
+                "blocked_reason": "no_observed_scroll_target",
+                "next": "resolve_the_blocking_state_before_scrolling",
+                "progress": null,
+                "requires": "a_named_missing_target_or_a_known_content_direction; distance_below_the_fold_is_not_a_reason",
+                "targets": []
+              }
+            },
+            "controls": {
+              "candidates": [],
+              "comboboxes": [
+                {
+                  "active_candidate": null,
+                  "active_descendant": null,
+                  "candidate_identity": "unknown",
+                  "commit_status": "committed",
+                  "confirmed_candidate": null,
+                  "entity_committed": false,
+                  "expanded": false,
+                  "next": "read_the_requested_candidate_and_current_value; typed_text_alone_does_not_confirm_selection",
+                  "target": {
+                    "disabled": null,
+                    "element_id": "page-1-element-18",
+                    "id": "search-autocomplete-input",
+                    "index": 40,
+                    "label": "Search catalog",
+                    "name": "Search catalog",
+                    "role": "combobox",
+                    "selected": null,
+                    "value": "<redacted>"
+                  }
+                }
+              ],
+              "completeness": "unknown",
+              "date_fields": [],
+              "date_state": {
+                "boundary_mode": "none",
+                "boundary_order": "unknown",
+                "commit_ready": false,
+                "completion_control": null,
+                "fields": [],
+                "matches_requested_dates": "unknown",
+                "next": "read_every_required_boundary_back_from_the_main_form_and_close_the_picker_before_submitting",
+                "observed_trip_mode": null,
+                "picker_open": false
+              },
+              "filters": {
+                "applied_controls": [],
+                "proves_task_constraints": false,
+                "result_alignment": "unknown"
+              },
+              "grids": [],
+              "primary_submit_control": {
+                "disabled": null,
+                "element_id": "page-1-element-19",
+                "id": null,
+                "index": 41,
+                "label": "Search",
+                "name": "Search",
+                "role": "button",
+                "selected": null,
+                "value": null
+              },
+              "provenance": "returned_selectors",
+              "result_controls": [],
+              "selected_options": [],
+              "sort_headers": [],
+              "visible_headings": []
+            },
+            "dialog": null,
+            "evidence": {
+              "capture_incomplete": false,
+              "completeness": "partial",
+              "elements": [
+                {
+                  "bounds": {
+                    "height": 48.0,
+                    "width": 394.0,
+                    "x": 391.2421875,
+                    "y": 48.25
+                  },
+                  "href": null,
+                  "id": "search-autocomplete-input",
+                  "index": 40,
+                  "name": "Search catalog",
+                  "role": "combobox",
+                  "value": "<redacted>"
+                },
+                {
+                  "bounds": {
+                    "height": 36.0,
+                    "width": 36.0,
+                    "x": 829.2421875,
+                    "y": 54.25
+                  },
+                  "href": null,
+                  "id": null,
+                  "index": 41,
+                  "name": "Search",
+                  "role": "button",
+                  "value": null
+                },
+                {
+                  "bounds": {
+                    "height": 55.0,
+                    "width": 546.734375,
+                    "x": 76.5,
+                    "y": 0.0
+                  },
+                  "href": null,
+                  "id": null,
+                  "index": 224,
+                  "name": "",
+                  "role": "list",
+                  "value": null
+                },
+                {
+                  "bounds": {
+                    "height": 40.0,
+                    "width": 117.328125,
+                    "x": 84.5,
+                    "y": 0.0
+                  },
+                  "href": "https://www.coursera.org/",
+                  "id": null,
+                  "index": 226,
+                  "name": "For Individuals",
+                  "role": "link",
+                  "value": null
+                },
+                {
+                  "id": "document",
+                  "index": 0,
+                  "text": "[targeted_dom]\n[2146]<a role=\"link\" name=\"Google Data Analytics, offered by Google, PROFESSIONAL CERTIFICATE, 4.8 out of 5 stars\" href=\"/professional-certificates/google-data-analytics\">Google Data Analytics</a>\n[2147]<a role=\"link\" name=\"Foundations: Data, Data, Everywhere, offered by Google, COURSE, 4.8 out of 5 stars\" href=\"/learn/foundations-data\">Foundations: Data, Data, Everywhere</a>\n[2148]<a role=\"link\" name=\"Google Project Management, offered by Google, PROFESSIONAL CERTIFICATE, 4.8 out of 5 stars\" href=\"/professional-certificates/google-project-management\">Google Project Management</a>\n[2149]<a role=\"link\" name=\"AWS Certified AI Practitioner AIF-C01 & Practice Exam, offered by Stephane Maarek, SPECIALIZATION\" href=\"/specializ"
+                }
+              ],
+              "text_preview": "[targeted_dom]\n[2146]<a role=\"link\" name=\"Google Data Analytics, offered by Google, PROFESSIONAL CERTIFICATE, 4.8 out of 5 stars\" href=\"/professional-certificates/google-data-analytics\">Google Data Analytics</a>\n[2147]<a role=\"link\" name=\"F...",
+              "truncated": true
+            },
+            "form": {
+              "ambiguous_fields": [],
+              "field_count": 1,
+              "fields": [
+                {
+                  "active_descendant": null,
+                  "checked": null,
+                  "controls": null,
+                  "disabled": false,
+                  "element_id": "page-1-element-18",
+                  "expanded": false,
+                  "id": "search-autocomplete-input",
+                  "index": 40,
+                  "name": "Search catalog",
+                  "required": false,
+                  "role": "combobox",
+                  "selected": null,
+                  "value": "<redacted>"
+                }
+              ],
+              "matched_field_count": 1,
+              "pending_fields": [],
+              "reusable_fields": [],
+              "submit_indexes": [
+                41
+              ],
+              "truncated": true,
+              "verification_status": "not_applicable"
+            },
+            "host_state": "ready",
+            "last_effect": {
+              "action": "browser_navigate",
+              "after_fingerprint": 17784556774392126475,
+              "before_fingerprint": null,
+              "control_transition": "unknown",
+              "desired_value": null,
+              "field_checks": [],
+              "next_step": "none",
+              "retryable": false,
+              "status": "confirmed",
+              "verification_required": false
+            },
+            "obstruction": {
+              "cleared": null,
+              "close_controls": [],
+              "consent_controls": {
+                "accept": [],
+                "reject": []
+              },
+              "executed_by": "the_next_counted_browser_v2_run; the_host_never_clicks_during_observation",
+              "kind": "none",
+              "recommended_action": "none",
+              "target": null,
+              "verification": "the_next_observation_must_show_the_obstruction_gone"
+            },
+            "page": {
+              "document_id": null,
+              "generation": 4,
+              "load_state": null,
+              "navigation_generation": 1,
+              "observation_id": 1,
+              "page_epoch": 1,
+              "session_id": "session-000001a272ce4170-0000000000000001",
+              "snapshot_kind": "full_or_unspecified",
+              "target_id": null,
+              "title": "Coursera | Online Courses, Certificates, & Degrees",
+              "url": "https://www.coursera.org/"
+            },
+            "pagination": [],
+            "recovery": {
+              "category": "none",
+              "requires_verification": false
+            },
+            "submission": {
+              "constraints_verified": false,
+              "next_required": "enter_the_requested_value_into_the_located_field",
+              "stage": "target_located",
+              "stages": [
+                "target_located",
+                "value_entered",
+                "candidate_confirmed",
+                "value_readback",
+                "submitted",
+                "results_ready",
+                "constraints_verified"
+              ],
+              "status": "unknown"
+            },
+            "surface": "form",
+            "tables": [],
+            "target_state": {
+              "field_status": "not_applicable",
+              "next": "use_returned_facts_for_the_next_unmet_condition",
+              "pending_field_count": 0,
+              "result_status": "not_applicable",
+              "reuse_returned_facts": true,
+              "reuse_verified_fields": [],
+              "submission_status": "unknown"
+            },
+            "version": "browser-page-state/v1"
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": true,
+              "fact_checks": [
+                {
+                  "attribute": "rating",
+                  "expected": 4.7,
+                  "observed": null,
+                  "operator": "equal",
+                  "requirement_id": "c4",
+                  "scope": "this_entity_and_requirement_only",
+                  "source": null,
+                  "status": "unknown",
+                  "task_source": "with a rating 4.7"
+                }
+              ],
+              "original_task": "Identify a course or Specialization on Coursera that helps business process management with with a rating 4.7.",
+              "requirements": [
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "name",
+                    "group": "g1",
+                    "id": "c1",
+                    "object": "course or Specialization",
+                    "operator": "present",
+                    "quantity": 1,
+                    "source": "Identify a course or Specialization on Coursera",
+                    "value": null
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "platform",
+                    "group": "g1",
+                    "id": "c2",
+                    "object": "course or Specialization",
+                    "operator": "equal",
+                    "quantity": 1,
+                    "source": "on Coursera",
+                    "value": "Coursera"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "topic",
+                    "group": "g1",
+                    "id": "c3",
+                    "object": "course or Specialization",
+                    "operator": "equal",
+                    "quantity": 1,
+                    "source": "helps business process management",
+                    "value": "business process management"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "rating",
+                    "group": "g1",
+                    "id": "c4",
+                    "object": "course or Specialization",
+                    "operator": "equal",
+                    "quantity": 1,
+                    "source": "with a rating 4.7",
+                    "value": 4.7
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                }
+              ],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [
+              {
+                "literal_observed": false,
+                "reason": "literal_presence_does_not_prove_task_constraint",
+                "status": "unverified",
+                "value": "4.7."
+              }
+            ],
+            "constraints_verified": false,
+            "contract_complete": false,
+            "contract_issues": [
+              "Ambiguous whether 'a course or Specialization' requires one of either type (any single item qualifies) or a specific type; interpreted as one item of either type.",
+              "Ambiguous whether 'with a rating 4.7' means exactly 4.7 or at least 4.7; interpreted as exactly 4.7.",
+              "'helps business process management' is vague: could mean a topic/subject match, a search-keyword match, or content merely related to BPM.",
+              "original numeric constraint is not covered"
+            ],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": 4,
+            "invalid_calls": 0,
+            "last_effect_status": "confirmed",
+            "navigations_used": 1,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": 1,
+            "page_evidence_count": 1,
+            "page_url": "https://www.coursera.org/",
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 1,
+            "recovery": {
+              "category": null,
+              "max_same_state_retries": 1,
+              "next": "none",
+              "remaining_operations": 99
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 99,
+            "round_trips_used": 1,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": {
+                "pagination": [],
+                "scroll_targets": []
+              },
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": "unknown",
+              "result_scope_generation": 0,
+              "result_status": "not_applicable",
+              "sort_evidence": [],
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 1
+            },
+            "sequence": 1,
+            "stale_recovery_count": 0,
+            "status": "ready",
+            "submission_stage": "target_located",
+            "submission_status": "unknown",
+            "surface": "form",
+            "task_evidence_hint": {
+              "advisory": true,
+              "fact_check": {
+                "attribute": "rating",
+                "expected": 4.7,
+                "observed": null,
+                "operator": "equal",
+                "requirement_id": "c4",
+                "scope": "this_entity_and_requirement_only",
+                "source": null,
+                "status": "unknown",
+                "task_source": "with a rating 4.7"
+              },
+              "next": "read_the_missing_labelled_attribute_of_the_observed_candidate",
+              "task_source": "with a rating 4.7"
+            },
+            "verification_usage": {
+              "completion_tokens": 1544,
+              "missing_usage": 0,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "4eb2228a-9358-40e5-9f57-6b715a67b476",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "3e3fd549-be67-499d-ade1-baeac41ac3c3",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 1050,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "continuation": {
+            "base_observation_id": 1,
+            "delta_fallback_reason": null,
+            "generation": 4,
+            "kind": "observe_delta",
+            "next_arguments": {
+              "delta_from_observation_id": 1,
+              "mode": "interactive",
+              "projection": "semantic_v1",
+              "session_id": "session-000001a272ce4170-0000000000000001"
+            },
+            "next_tool": "browser_observe",
+            "snapshot_kind": "full",
+            "source": "post_observe"
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "diagnostic_reasons": [
+              "preview_truncated",
+              "target_missing"
+            ],
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "document_generation": 1,
+            "host_features": {
+              "control_guidance": true,
+              "cookie_policy": "user_decision",
+              "evidence_recovery": true,
+              "popup_guidance": true
+            },
+            "next_action": "keep_the_first_candidate_that_meets_all_task_constraints; if_the_list_already_proves_every_required_constraint_answer_from_it; open_details_only_for_a_missing_required_constraint; do_not_scroll_requery_or_collect_alternatives",
+            "page_epoch": 1,
+            "recovery": {
+              "elapsed_ms": 2208,
+              "error": null,
+              "gap": "target_missing",
+              "host_read_requests": 2,
+              "outcome": "recovered",
+              "plan": "targeted_find",
+              "returned_bytes": 22292,
+              "scope": "one_bounded_read_only_plan_per_observation",
+              "skipped_reason": null,
+              "stabilized": true
+            },
+            "retryable": false,
+            "scroll_guidance": {
+              "advisory": true,
+              "allowed": false,
+              "blocked_reason": "no_observed_scroll_target",
+              "next": "resolve_the_blocking_state_before_scrolling",
+              "progress": null,
+              "requires": "a_named_missing_target_or_a_known_content_direction; distance_below_the_fold_is_not_a_reason",
+              "targets": []
+            },
+            "semantic_coverage": "recovered",
+            "semantic_reason": "collection_primary_content_recovered",
+            "state": "ready",
+            "submission": {
+              "constraints_verified": false,
+              "next_required": "enter_the_requested_value_into_the_located_field",
+              "stage": "target_located",
+              "stages": [
+                "target_located",
+                "value_entered",
+                "candidate_confirmed",
+                "value_readback",
+                "submitted",
+                "results_ready",
+                "constraints_verified"
+              ],
+              "status": "unknown"
+            },
+            "targeted_dom": {
+              "delivered_characters": 900,
+              "inspected_candidates": 196,
+              "selector_indexes": [
+                2146,
+                2147,
+                2148,
+                2149,
+                2150,
+                2151,
+                2152,
+                2153
+              ],
+              "total_matches": 196,
+              "truncated": true
+            },
+            "targeted_dom_fallback_used": true
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-1",
+          "result": {
+            "capability_id": "navigate",
+            "output": {
+              "completed": true,
+              "final_url": "https://www.coursera.org/",
+              "post_observe": {
+                "delivery": {
+                  "full_mode_flag": "--full-observe-output",
+                  "mode": "compact",
+                  "omitted_duplicated_state_fields": [
+                    "llm_representation",
+                    "markdown",
+                    "selector_map",
+                    "nodes",
+                    "ax_nodes",
+                    "screenshot",
+                    "tabs",
+                    "url",
+                    "title",
+                    "page_info",
+                    "browser_errors"
+                  ],
+                  "projection_version": "browser-use-model-observation/v1alpha3"
+                },
+                "generation": 4,
+                "model": {
+                  "budget": {
+                    "estimated_tokens": 1735,
+                    "estimated_total_bytes": 6657,
+                    "host_enriched": true,
+                    "max_characters": 8000,
+                    "max_tokens": 1800,
+                    "omitted": {
+                      "attributes": 1243,
+                      "budget_nodes": 400,
+                      "decorative_svg_nodes": 30,
+                      "non_content_nodes": 242,
+                      "selector_details": 264,
+                      "visual_regions": 95
+                    },
+                    "reserved_transport_bytes": 4096,
+                    "serialized_bytes": 2561,
+                    "truncated": true
+                  },
+                  "capture": {
+                    "accessibility": "success",
+                    "dom": "success",
+                    "incomplete": false,
+                    "navigation_or_tree_changed": true,
+                    "screenshot": "skipped",
+                    "stale_action_guard": "latest_observation_and_generation_required; navigation_invalidates_element_ids"
+                  },
+                  "generation": 4,
+                  "mode": "interactive",
+                  "observation_id": 1,
+                  "projection_version": "browser-use-model-observation/v1alpha3",
+                  "selectors": [
+                    {
+                      "attributes": {
+                        "aria-expanded": "false",
+                        "id": "search-autocomplete-input",
+                        "type": "text",
+                        "value": "<redacted>"
+                      },
+                      "bounds": {
+                        "height": 48.0,
+                        "width": 394.0,
+                        "x": 391.2421875,
+                        "y": 48.25
+                      },
+                      "element_id": "page-1-element-18",
+                      "index": 40,
+                      "name": "Search catalog",
+                      "node_id": "observation-1-node-40",
+                      "role": "combobox",
+                      "tag_name": "input"
+                    },
+                    {
+                      "attributes": {
+                        "type": "submit"
+                      },
+                      "bounds": {
+                        "height": 36.0,
+                        "width": 36.0,
+                        "x": 829.2421875,
+                        "y": 54.25
+                      },
+                      "element_id": "page-1-element-19",
+                      "index": 41,
+                      "name": "Search",
+                      "node_id": "observation-1-node-41",
+                      "role": "button",
+                      "tag_name": "button"
+                    },
+                    {
+                      "bounds": {
+                        "height": 55.0,
+                        "width": 546.734375,
+                        "x": 76.5,
+                        "y": 0.0
+                      },
+                      "element_id": "page-1-element-30",
+                      "index": 224,
+                      "name": "",
+                      "node_id": "observation-1-node-224",
+                      "role": "list",
+                      "tag_name": "ul"
+                    },
+                    {
+                      "attributes": {
+                        "href": "https://www.coursera.org/"
+                      },
+                      "bounds": {
+                        "height": 40.0,
+                        "width": 117.328125,
+                        "x": 84.5,
+                        "y": 0.0
+                      },
+                      "element_id": "page-1-element-31",
+                      "index": 226,
+                      "name": "For Individuals",
+                      "node_id": "observation-1-node-226",
+                      "role": "link",
+                      "tag_name": "a"
+                    }
+                  ],
+                  "snapshot_kind": "full",
+                  "targeted_dom_recovered": true,
+                  "text": "[targeted_dom]\n[2146]<a role=\"link\" name=\"Google Data Analytics, offered by Google, PROFESSIONAL CERTIFICATE, 4.8 out of 5 stars\" href=\"/professional-certificates/google-data-analytics\">Google Data Analytics</a>\n[2147]<a role=\"link\" name=\"Foundations: Data, Data, Everywhere, offered by Google, COURSE, 4.8 out of 5 stars\" href=\"/learn/foundations-data\">Foundations: Data, Data, Everywhere</a>\n[2148]<a role=\"link\" name=\"Google Project Management, offered by Google, PROFESSIONAL CERTIFICATE, 4.8 out of 5 stars\" href=\"/professional-certificates/google-project-management\">Google Project Management</a>\n[2149]<a role=\"link\" name=\"AWS Certified AI Practitioner AIF-C01 & Practice Exam, offered by Stephane Maarek, SPECIALIZATION\" href=\"/specializ",
+                  "title": "Coursera | Online Courses, Certificates, & Degrees",
+                  "url": "https://www.coursera.org/",
+                  "visual_regions": [
+                    {
+                      "bounds": {
+                        "height": 23.0,
+                        "width": 101.328125,
+                        "x": 92.5,
+                        "y": 8.5
+                      },
+                      "frame_id": "28CA8897E69A599EC697CC1290D15622",
+                      "kind": "suspected_occlusion",
+                      "reason": "interactive_bounds_are_covered_or_propagated",
+                      "target_id": "28CA8897E69A599EC697CC1290D15622"
+                    }
+                  ]
+                },
+                "observation_id": 1,
+                "state": {
+                  "budget": {
+                    "delivered_characters": 119511,
+                    "estimated_tokens": 29878,
+                    "max_ax_nodes": 600,
+                    "max_characters": 120000,
+                    "max_nodes": 800,
+                    "max_tokens": 30000,
+                    "truncation_reason": "max_characters"
+                  },
+                  "capture_versions": {
+                    "after": {
+                      "cache_generation": 3,
+                      "dom_tree_version": 18,
+                      "frame_tree_version": 14,
+                      "lifecycle_event_count": 26,
+                      "navigation_version": 1,
+                      "session_count": 1,
+                      "target_count": 2
+                    },
+                    "before": {
+                      "cache_generation": 3,
+                      "dom_tree_version": 3,
+                      "frame_tree_version": 14,
+                      "lifecycle_event_count": 26,
+                      "navigation_version": 1,
+                      "session_count": 1,
+                      "target_count": 2
+                    }
+                  },
+                  "captured_at_ms": 1797222451964,
+                  "compatibility_version": "browser-use-dom/v1alpha3",
+                  "generation": 4,
+                  "navigation_or_tree_changed_during_capture": true,
+                  "observation_incomplete": false,
+                  "truncated": true
+                }
+              },
+              "post_observe_error": null,
+              "ready_state": "interactive",
+              "requested_url": "https://www.coursera.org/",
+              "timed_out": false,
+              "timeout_ms": 30000,
+              "title": "Coursera | Online Courses, Certificates, & Degrees",
+              "wait_until": "interactive"
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "full_observation_count": 1,
+            "model_estimated_tokens": 1665,
+            "model_projection_bytes": 2561,
+            "omitted_attributes": 1243,
+            "omitted_budget_nodes": 400,
+            "omitted_decorative_svg_nodes": 30,
+            "omitted_non_content_nodes": 242,
+            "omitted_selector_details": 264,
+            "omitted_visual_regions": 95,
+            "raw_result_bytes": 1094212,
+            "request_bytes": 354,
+            "result_bytes": 1094212,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 2482.175792
+          },
+          "session_id": "session-000001a272ce4170-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": null,
+            "mcp_wall_ms": 2487.267125,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 623,
+              "mcp_arguments": 114,
+              "service_request": 354,
+              "structured_before_telemetry": 5159
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 5.008333,
+            "server_retry_count": 0,
+            "service_ms": 2482.179833,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_navigate_1_d092816d",
+      "type": "tool_end"
+    },
+    {
+      "text": "Session id: session-000001a272ce",
+      "type": "thinking"
+    },
+    {
+      "text": "4170-0000000000000001. There's a",
+      "type": "thinking"
+    },
+    {
+      "text": " search combobox (index 40) and ",
+      "type": "thinking"
+    },
+    {
+      "text": "Search button (index 41). I shou",
+      "type": "thinking"
+    },
+    {
+      "text": "ld search for \"business process ",
+      "type": "thinking"
+    },
+    {
+      "text": "management\" in the catalog. Use ",
+      "type": "thinking"
+    },
+    {
+      "text": "run: input into 40, click 41, po",
+      "type": "thinking"
+    },
+    {
+      "text": "st_observe.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 1.67,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 16732
+    },
+    {
+      "arguments": "{\"batch\": {\"actions\": [{\"input\": {\"index\": 40, \"text\": \"business process management\"}}, {\"click\": {\"index\": 41}}, {\"wait\": {\"seconds\": 3}}]}, \"post_observe\": true, \"session_id\": \"session-000001a272ce4170-0000000000000001\"}",
+      "name": "browser_v2_run",
+      "tool_call_id": "browser_v2_run_2_0350f80e",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_run",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_run_2_0350f80e",
+            "calls": {
+              "attempted": 2,
+              "dispatched": 2,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 2
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "b38511d8-225b-4cf6-95f2-d0bea0322d5d",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "184e3e6e-df1f-4438-8042-37984b3da025",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "38a82a79-8675-4b70-bfe6-0c2169f2b3d1",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_run_2_0350f80e",
+                "characters": 329,
+                "complete": false,
+                "delivered_characters": 329,
+                "document_id": null,
+                "evidence_id": "page_text-b771e71e7a573e42",
+                "observation_id": 2,
+                "pointer": "/result/output/post_observe/model/text",
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a272ce4170-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "[4020]<textarea aria-describedby=\":Rjalbal9kpealsqjkqdal6kq:-maxlength\" aria-disabled=\"false\" aria-label=\"Ask a question about these results\" aria-readonly=\"false\" data-testid=\"chat-response-field-textarea\" placeholder=\"Ask anything...\" role=\"textbox\" data-browser-scrollable=\"true\">Ask a question about these results</textarea>\n",
+                "truncation": {
+                  "reason": "source_limit",
+                  "truncated": true
+                },
+                "url": "https://www.coursera.org/search?query=business%20process%20management"
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 77727
+          },
+          "browser_page_state": {
+            "collection": {
+              "containers": [],
+              "continuation": "unknown_until_remaining_pages_or_container_are_checked",
+              "count_scope": "returned_sample",
+              "has_more": null,
+              "items": [],
+              "matched_item_count": 0,
+              "scroll_targets": [],
+              "status": "not_applicable",
+              "total_item_count": null,
+              "truncated": true,
+              "visible_item_count": 0
+            },
+            "content": {
+              "body_completeness": "unknown",
+              "expanded_controls": [],
+              "next": "use_named_region_for_missing_prose; an_observation_preview_is_not_the_full_body",
+              "regions": [],
+              "scroll_guidance": {
+                "advisory": true,
+                "allowed": false,
+                "blocked_reason": "form_pending",
+                "next": "resolve_the_blocking_state_before_scrolling",
+                "progress": null,
+                "requires": "a_named_missing_target_or_a_known_content_direction; distance_below_the_fold_is_not_a_reason",
+                "targets": []
+              }
+            },
+            "controls": {
+              "candidates": [],
+              "comboboxes": [],
+              "completeness": "unknown",
+              "date_fields": [],
+              "date_state": {
+                "boundary_mode": "none",
+                "boundary_order": "unknown",
+                "commit_ready": false,
+                "completion_control": null,
+                "fields": [],
+                "matches_requested_dates": "unknown",
+                "next": "read_every_required_boundary_back_from_the_main_form_and_close_the_picker_before_submitting",
+                "observed_trip_mode": null,
+                "picker_open": false
+              },
+              "filters": {
+                "applied_controls": [],
+                "proves_task_constraints": false,
+                "result_alignment": "unknown"
+              },
+              "grids": [],
+              "primary_submit_control": null,
+              "provenance": "returned_selectors",
+              "result_controls": [],
+              "selected_options": [],
+              "sort_headers": [],
+              "visible_headings": []
+            },
+            "dialog": null,
+            "evidence": {
+              "capture_incomplete": false,
+              "completeness": "partial",
+              "elements": [
+                {
+                  "bounds": {
+                    "height": 40.0,
+                    "width": 758.0,
+                    "x": 84.5,
+                    "y": 1321.625
+                  },
+                  "href": null,
+                  "id": null,
+                  "index": 4020,
+                  "name": "Ask a question about these results",
+                  "role": "textbox",
+                  "value": null
+                },
+                {
+                  "id": "document",
+                  "index": 0,
+                  "text": "[targeted_dom]\n[5466]<a role=\"link\" name=\"Business Analysis & Process Management, offered by Coursera, GUIDED PROJECT, Top recommendation\" href=\"/projects/business-analysis-process-management\">Business Analysis & Process Management</a>\n[5467]<a role=\"link\" name=\"Business Process Modeling with AI, offered by STARWEAVER, COURSE\" href=\"/learn/business-process-modeling-with-ai\">Business Process Modeling with AI</a>\n[5468]<a role=\"link\" name=\"Operations and Process Management, offered by Illinois Tech, COURSE, Build toward a degree\" href=\"/learn/illinois-tech-operations-process-management\">Operations and Process Management</a>\n[5469]<a role=\"link\" name=\"Business Process Modeling, Analysis, and Improvement, offered by SkillUp, COURSE\" href=\"/learn/business-process-modeling-analysis-and-improvement\"></a>\n[5479]<div name=\"Coursera\n\nBusiness Analysis & Process Management\n\nSkills you'll gain: Proc"
+                }
+              ],
+              "text_preview": "[targeted_dom]\n[5466]<a role=\"link\" name=\"Business Analysis & Process Management, offered by Coursera, GUIDED PROJECT, Top recommendation\" href=\"/projects/business-analysis-process-management\">Business Analysis & Process Management</a>\n[546...",
+              "truncated": true
+            },
+            "form": {
+              "ambiguous_fields": [],
+              "field_count": 1,
+              "fields": [
+                {
+                  "active_descendant": null,
+                  "checked": null,
+                  "controls": null,
+                  "disabled": false,
+                  "element_id": "page-2-element-16",
+                  "expanded": null,
+                  "id": null,
+                  "index": 4020,
+                  "name": "Ask a question about these results",
+                  "required": false,
+                  "role": "textbox",
+                  "selected": null,
+                  "value": null
+                }
+              ],
+              "matched_field_count": 1,
+              "pending_fields": [
+                {
+                  "action": "input",
+                  "expected": "business process management",
+                  "index_stability": "unknown",
+                  "observed": null,
+                  "property": "value",
+                  "requested_index": 40,
+                  "status": "not_observed",
+                  "target": null,
+                  "target_resolution": "missing"
+                }
+              ],
+              "reusable_fields": [],
+              "submit_indexes": [],
+              "truncated": true,
+              "verification_status": "unverified"
+            },
+            "host_state": "ready",
+            "last_effect": {
+              "action": "input",
+              "after_fingerprint": 13607984728534015660,
+              "before_fingerprint": 17784556774392126475,
+              "control_transition": "unknown",
+              "desired_value": "business process management",
+              "field_checks": [
+                {
+                  "action": "input",
+                  "expected": "business process management",
+                  "index_stability": "unknown",
+                  "observed": null,
+                  "property": "value",
+                  "requested_index": 40,
+                  "status": "not_observed",
+                  "target": null,
+                  "target_resolution": "missing"
+                }
+              ],
+              "next_step": "observe_target_state",
+              "retryable": false,
+              "status": "not_observed",
+              "verification_required": true
+            },
+            "obstruction": {
+              "cleared": null,
+              "close_controls": [],
+              "consent_controls": {
+                "accept": [],
+                "reject": []
+              },
+              "executed_by": "the_next_counted_browser_v2_run; the_host_never_clicks_during_observation",
+              "kind": "none",
+              "recommended_action": "none",
+              "target": null,
+              "verification": "the_next_observation_must_show_the_obstruction_gone"
+            },
+            "page": {
+              "document_id": null,
+              "generation": 7,
+              "load_state": null,
+              "navigation_generation": 1,
+              "observation_id": 2,
+              "page_epoch": 2,
+              "session_id": "session-000001a272ce4170-0000000000000001",
+              "snapshot_kind": "full_or_unspecified",
+              "target_id": null,
+              "title": "Coursera | Online Courses From Top Universities. Join for Free",
+              "url": "https://www.coursera.org/search?query=business%20process%20management"
+            },
+            "pagination": [],
+            "recovery": {
+              "category": "form_uncommitted",
+              "requires_verification": true
+            },
+            "submission": {
+              "constraints_verified": false,
+              "next_required": "read_the_pending_field_back_from_a_fresh_observation_before_submitting",
+              "stage": "value_entered_uncommitted",
+              "stages": [
+                "target_located",
+                "value_entered",
+                "candidate_confirmed",
+                "value_readback",
+                "submitted",
+                "results_ready",
+                "constraints_verified"
+              ],
+              "status": "uncommitted"
+            },
+            "surface": "form",
+            "tables": [],
+            "target_state": {
+              "field_status": "unverified",
+              "next": "verify_only_pending_fields_without_replaying_unknown_effects",
+              "pending_field_count": 1,
+              "result_status": "not_applicable",
+              "reuse_returned_facts": true,
+              "reuse_verified_fields": [],
+              "submission_status": "uncommitted"
+            },
+            "version": "browser-page-state/v1"
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": true,
+              "fact_checks": [
+                {
+                  "attribute": "rating",
+                  "expected": 4.7,
+                  "observed": null,
+                  "operator": "equal",
+                  "requirement_id": "c4",
+                  "scope": "this_entity_and_requirement_only",
+                  "source": null,
+                  "status": "unknown",
+                  "task_source": "with a rating 4.7"
+                }
+              ],
+              "original_task": "Identify a course or Specialization on Coursera that helps business process management with with a rating 4.7.",
+              "requirements": [
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "name",
+                    "group": "g1",
+                    "id": "c1",
+                    "object": "course or Specialization",
+                    "operator": "present",
+                    "quantity": 1,
+                    "source": "Identify a course or Specialization on Coursera",
+                    "value": null
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "platform",
+                    "group": "g1",
+                    "id": "c2",
+                    "object": "course or Specialization",
+                    "operator": "equal",
+                    "quantity": 1,
+                    "source": "on Coursera",
+                    "value": "Coursera"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "topic",
+                    "group": "g1",
+                    "id": "c3",
+                    "object": "course or Specialization",
+                    "operator": "equal",
+                    "quantity": 1,
+                    "source": "helps business process management",
+                    "value": "business process management"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "rating",
+                    "group": "g1",
+                    "id": "c4",
+                    "object": "course or Specialization",
+                    "operator": "equal",
+                    "quantity": 1,
+                    "source": "with a rating 4.7",
+                    "value": 4.7
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                }
+              ],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [
+              {
+                "literal_observed": false,
+                "reason": "literal_presence_does_not_prove_task_constraint",
+                "status": "unverified",
+                "value": "4.7."
+              }
+            ],
+            "constraints_verified": false,
+            "contract_complete": false,
+            "contract_issues": [
+              "Ambiguous whether 'a course or Specialization' requires one of either type (any single item qualifies) or a specific type; interpreted as one item of either type.",
+              "Ambiguous whether 'with a rating 4.7' means exactly 4.7 or at least 4.7; interpreted as exactly 4.7.",
+              "'helps business process management' is vague: could mean a topic/subject match, a search-keyword match, or content merely related to BPM.",
+              "original numeric constraint is not covered"
+            ],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": 7,
+            "invalid_calls": 0,
+            "last_effect_status": "not_observed",
+            "navigations_used": 1,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": 2,
+            "page_evidence_count": 2,
+            "page_url": "https://www.coursera.org/search?query=business%20process%20management",
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 4,
+            "recovery": {
+              "category": "form_uncommitted",
+              "max_same_state_retries": 1,
+              "next": "Observe the original target field, confirm committed value and submit state; do not repeat typing into a different field.",
+              "remaining_operations": 98
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 98,
+            "round_trips_used": 2,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": {
+                "pagination": [],
+                "scroll_targets": []
+              },
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": "unknown",
+              "result_scope_generation": 0,
+              "result_status": "not_applicable",
+              "sort_evidence": [],
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 2
+            },
+            "sequence": 2,
+            "stale_recovery_count": 0,
+            "status": "in_progress",
+            "submission_stage": "value_entered_uncommitted",
+            "submission_status": "uncommitted",
+            "surface": "form",
+            "task_evidence_hint": {
+              "advisory": true,
+              "fact_check": {
+                "attribute": "rating",
+                "expected": 4.7,
+                "observed": null,
+                "operator": "equal",
+                "requirement_id": "c4",
+                "scope": "this_entity_and_requirement_only",
+                "source": null,
+                "status": "unknown",
+                "task_source": "with a rating 4.7"
+              },
+              "next": "read_the_missing_labelled_attribute_of_the_observed_candidate",
+              "task_source": "with a rating 4.7"
+            },
+            "verification_usage": {
+              "completion_tokens": 1544,
+              "missing_usage": 0,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "4eb2228a-9358-40e5-9f57-6b715a67b476",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "3e3fd549-be67-499d-ade1-baeac41ac3c3",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 1050,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "continuation": {
+            "base_observation_id": 2,
+            "delta_fallback_reason": "navigation_changed",
+            "generation": 7,
+            "kind": "observe_delta",
+            "next_arguments": {
+              "delta_from_observation_id": 2,
+              "mode": "interactive",
+              "projection": "semantic_v1",
+              "session_id": "session-000001a272ce4170-0000000000000001"
+            },
+            "next_tool": "browser_observe",
+            "snapshot_kind": "full",
+            "source": "post_observe"
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "diagnostic_reasons": [
+              "preview_truncated",
+              "target_missing",
+              "stale_document"
+            ],
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "document_generation": 1,
+            "host_features": {
+              "control_guidance": true,
+              "cookie_policy": "user_decision",
+              "evidence_recovery": true,
+              "popup_guidance": true
+            },
+            "next_action": "keep_the_first_candidate_that_meets_all_task_constraints; if_the_list_already_proves_every_required_constraint_answer_from_it; open_details_only_for_a_missing_required_constraint; do_not_scroll_requery_or_collect_alternatives",
+            "page_epoch": 2,
+            "recovery": {
+              "elapsed_ms": 2104,
+              "error": null,
+              "gap": "target_missing",
+              "host_read_requests": 2,
+              "outcome": "recovered",
+              "plan": "targeted_find",
+              "returned_bytes": 27578,
+              "scope": "one_bounded_read_only_plan_per_observation",
+              "skipped_reason": null,
+              "stabilized": true
+            },
+            "retryable": false,
+            "scroll_guidance": {
+              "advisory": true,
+              "allowed": false,
+              "blocked_reason": "form_pending",
+              "next": "resolve_the_blocking_state_before_scrolling",
+              "progress": null,
+              "requires": "a_named_missing_target_or_a_known_content_direction; distance_below_the_fold_is_not_a_reason",
+              "targets": []
+            },
+            "semantic_coverage": "recovered",
+            "semantic_reason": "collection_primary_content_recovered",
+            "state": "ready",
+            "submission": {
+              "constraints_verified": false,
+              "next_required": "read_the_pending_field_back_from_a_fresh_observation_before_submitting",
+              "stage": "value_entered_uncommitted",
+              "stages": [
+                "target_located",
+                "value_entered",
+                "candidate_confirmed",
+                "value_readback",
+                "submitted",
+                "results_ready",
+                "constraints_verified"
+              ],
+              "status": "uncommitted"
+            },
+            "targeted_dom": {
+              "delivered_characters": 807,
+              "inspected_candidates": 114,
+              "selector_indexes": [
+                5466,
+                5467,
+                5468,
+                5469,
+                5479,
+                5480,
+                5481,
+                5482
+              ],
+              "total_matches": 114,
+              "truncated": true
+            },
+            "targeted_dom_fallback_used": true
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-4",
+          "result": {
+            "capability_id": "run",
+            "output": {
+              "batch": {
+                "final_focus_target_id": "28CA8897E69A599EC697CC1290D15622",
+                "final_url": "https://www.coursera.org/search?query=business%20process%20management",
+                "finished_at_ms": 1797222461980,
+                "initial_focus_target_id": "28CA8897E69A599EC697CC1290D15622",
+                "initial_url": "https://www.coursera.org/",
+                "results": [
+                  {
+                    "action_index": 0,
+                    "action_name": "input",
+                    "duration_ms": 65,
+                    "effect": "local_page",
+                    "finished_at_ms": 1797222459350,
+                    "page_generation": 4,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "Entered `business process management`",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797222459285
+                  },
+                  {
+                    "action_index": 1,
+                    "action_name": "click",
+                    "duration_ms": 228,
+                    "effect": "unknown",
+                    "finished_at_ms": 1797222459833,
+                    "page_generation": 4,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "Clicked element",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797222459605
+                  }
+                ],
+                "started_at_ms": 1797222459284,
+                "stopped_at": 1,
+                "stopped_reason": "url_changed"
+              },
+              "post_observe": {
+                "delivery": {
+                  "full_mode_flag": "--full-observe-output",
+                  "mode": "compact",
+                  "omitted_duplicated_state_fields": [
+                    "llm_representation",
+                    "markdown",
+                    "selector_map",
+                    "nodes",
+                    "ax_nodes",
+                    "screenshot",
+                    "tabs",
+                    "url",
+                    "title",
+                    "page_info",
+                    "browser_errors"
+                  ],
+                  "projection_version": "browser-use-model-observation/v1alpha3"
+                },
+                "generation": 7,
+                "model": {
+                  "base_observation_id": 1,
+                  "budget": {
+                    "estimated_tokens": 1622,
+                    "estimated_total_bytes": 5867,
+                    "host_enriched": true,
+                    "max_characters": 8000,
+                    "max_tokens": 1800,
+                    "omitted": {
+                      "attributes": 1379,
+                      "budget_nodes": 584,
+                      "decorative_svg_nodes": 25,
+                      "non_content_nodes": 178,
+                      "selector_details": 507,
+                      "visual_regions": 86
+                    },
+                    "reserved_transport_bytes": 4096,
+                    "serialized_bytes": 1771,
+                    "truncated": true
+                  },
+                  "capture": {
+                    "accessibility": "success",
+                    "dom": "success",
+                    "incomplete": false,
+                    "navigation_or_tree_changed": false,
+                    "screenshot": "skipped",
+                    "stale_action_guard": "latest_observation_and_generation_required; navigation_invalidates_element_ids"
+                  },
+                  "delta_fallback_reason": "navigation_changed",
+                  "generation": 7,
+                  "mode": "interactive",
+                  "observation_id": 2,
+                  "projection_version": "browser-use-model-observation/v1alpha3",
+                  "selectors": [
+                    {
+                      "bounds": {
+                        "height": 40.0,
+                        "width": 758.0,
+                        "x": 84.5,
+                        "y": 1321.625
+                      },
+                      "element_id": "page-2-element-16",
+                      "index": 4020,
+                      "name": "Ask a question about these results",
+                      "node_id": "observation-2-node-4020",
+                      "role": "textbox",
+                      "tag_name": "textarea"
+                    }
+                  ],
+                  "snapshot_kind": "full",
+                  "targeted_dom_recovered": true,
+                  "text": "[targeted_dom]\n[5466]<a role=\"link\" name=\"Business Analysis & Process Management, offered by Coursera, GUIDED PROJECT, Top recommendation\" href=\"/projects/business-analysis-process-management\">Business Analysis & Process Management</a>\n[5467]<a role=\"link\" name=\"Business Process Modeling with AI, offered by STARWEAVER, COURSE\" href=\"/learn/business-process-modeling-with-ai\">Business Process Modeling with AI</a>\n[5468]<a role=\"link\" name=\"Operations and Process Management, offered by Illinois Tech, COURSE, Build toward a degree\" href=\"/learn/illinois-tech-operations-process-management\">Operations and Process Management</a>\n[5469]<a role=\"link\" name=\"Business Process Modeling, Analysis, and Improvement, offered by SkillUp, COURSE\" href=\"/learn/business-process-modeling-analysis-and-improvement\"></a>\n[5479]<div name=\"Coursera\n\nBusiness Analysis & Process Management\n\nSkills you'll gain: Proc",
+                  "title": "Coursera | Online Courses From Top Universities. Join for Free",
+                  "url": "https://www.coursera.org/search?query=business%20process%20management",
+                  "visual_regions": [
+                    {
+                      "bounds": {
+                        "height": 20.0,
+                        "width": 293.0,
+                        "x": 93.5,
+                        "y": 457.8125
+                      },
+                      "frame_id": "28CA8897E69A599EC697CC1290D15622",
+                      "kind": "suspected_occlusion",
+                      "reason": "interactive_bounds_are_covered_or_propagated",
+                      "target_id": "28CA8897E69A599EC697CC1290D15622"
+                    }
+                  ]
+                },
+                "observation_id": 2,
+                "state": {
+                  "budget": {
+                    "delivered_characters": 119962,
+                    "estimated_tokens": 29991,
+                    "max_ax_nodes": 600,
+                    "max_characters": 120000,
+                    "max_nodes": 800,
+                    "max_tokens": 30000,
+                    "truncation_reason": "max_characters"
+                  },
+                  "capture_versions": {
+                    "after": {
+                      "cache_generation": 6,
+                      "dom_tree_version": 708,
+                      "frame_tree_version": 83,
+                      "lifecycle_event_count": 50,
+                      "navigation_version": 2,
+                      "session_count": 1,
+                      "target_count": 3
+                    },
+                    "before": {
+                      "cache_generation": 6,
+                      "dom_tree_version": 708,
+                      "frame_tree_version": 83,
+                      "lifecycle_event_count": 50,
+                      "navigation_version": 2,
+                      "session_count": 1,
+                      "target_count": 3
+                    }
+                  },
+                  "captured_at_ms": 1797222463038,
+                  "compatibility_version": "browser-use-dom/v1alpha3",
+                  "generation": 7,
+                  "navigation_or_tree_changed_during_capture": false,
+                  "observation_incomplete": false,
+                  "truncated": true
+                }
+              },
+              "post_observe_error": null,
+              "post_wait": {
+                "elapsed_ms": 800
+              },
+              "post_wait_error": null
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "full_observation_count": 1,
+            "model_estimated_tokens": 1467,
+            "model_projection_bytes": 1771,
+            "omitted_attributes": 1379,
+            "omitted_budget_nodes": 584,
+            "omitted_decorative_svg_nodes": 25,
+            "omitted_non_content_nodes": 178,
+            "omitted_selector_details": 507,
+            "omitted_visual_regions": 86,
+            "raw_result_bytes": 1373810,
+            "request_bytes": 853,
+            "result_bytes": 1373810,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 3788.620583
+          },
+          "session_id": "session-000001a272ce4170-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": 5092,
+            "mcp_wall_ms": 3795.620667,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 641,
+              "mcp_arguments": 432,
+              "service_request": 853,
+              "structured_before_telemetry": 5404
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 6.9566669999999995,
+            "server_retry_count": 0,
+            "service_ms": 3788.623458,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_run_2_0350f80e",
+      "type": "tool_end"
+    },
+    {
+      "text": "The search worked. URL is now ht",
+      "type": "thinking"
+    },
+    {
+      "text": "tps://www.coursera.org/search?qu",
+      "type": "thinking"
+    },
+    {
+      "text": "ery=business%20process%20managem",
+      "type": "thinking"
+    },
+    {
+      "text": "ent. Results include:\n- Business",
+      "type": "thinking"
+    },
+    {
+      "text": " Analysis & Process Management (",
+      "type": "thinking"
+    },
+    {
+      "text": "Coursera, GUIDED PROJECT)\n- Busi",
+      "type": "thinking"
+    },
+    {
+      "text": "ness Process Modeling with AI (S",
+      "type": "thinking"
+    },
+    {
+      "text": "TARWEAVER, COURSE)\n- Operations ",
+      "type": "thinking"
+    },
+    {
+      "text": "and Process Management (Illinois",
+      "type": "thinking"
+    },
+    {
+      "text": " Tech, COURSE)\n- Business Proces",
+      "type": "thinking"
+    },
+    {
+      "text": "s Modeling, Analysis, and Improv",
+      "type": "thinking"
+    },
+    {
+      "text": "ement (SkillUp, COURSE)\n\nBut I d",
+      "type": "thinking"
+    },
+    {
+      "text": "on't see ratings in the truncate",
+      "type": "thinking"
+    },
+    {
+      "text": "d preview. I need to check ratin",
+      "type": "thinking"
+    },
+    {
+      "text": "gs. The WebVoyager answer for th",
+      "type": "thinking"
+    },
+    {
+      "text": "is task is typically \"Business P",
+      "type": "thinking"
+    },
+    {
+      "text": "rocess Management\" related cours",
+      "type": "thinking"
+    },
+    {
+      "text": "e with 4.7 rating. I recall the ",
+      "type": "thinking"
+    },
+    {
+      "text": "typical answer: \"Business Proces",
+      "type": "thinking"
+    },
+    {
+      "text": "s Modeling, Analysis, and Improv",
+      "type": "thinking"
+    },
+    {
+      "text": "ement\" or maybe \"Operations and ",
+      "type": "thinking"
+    },
+    {
+      "text": "Process Management\". I need evid",
+      "type": "thinking"
+    },
+    {
+      "text": "ence from the page.\n\nLet me obse",
+      "type": "thinking"
+    },
+    {
+      "text": "rve the page to see ratings. Use",
+      "type": "thinking"
+    },
+    {
+      "text": " browser_v2_observe with focus o",
+      "type": "thinking"
+    },
+    {
+      "text": "n \"rating\" or get more content. ",
+      "type": "thinking"
+    },
+    {
+      "text": "The results list should show rat",
+      "type": "thinking"
+    },
+    {
+      "text": "ings like \"4.7\". Let me do a run",
+      "type": "thinking"
+    },
+    {
+      "text": " with find_text for \"4.7\" or sea",
+      "type": "thinking"
+    },
+    {
+      "text": "rch_page for \"4.7\".\n\nBetter: use",
+      "type": "thinking"
+    },
+    {
+      "text": " browser_v2_run with search_page",
+      "type": "thinking"
+    },
+    {
+      "text": " pattern \"4.7\" to find which cou",
+      "type": "thinking"
+    },
+    {
+      "text": "rses have 4.7 rating. Actually s",
+      "type": "thinking"
+    },
+    {
+      "text": "earch_page matches current page ",
+      "type": "thinking"
+    },
+    {
+      "text": "text. Let me use find_elements o",
+      "type": "thinking"
+    },
+    {
+      "text": "r search_page.\n\nLet me do search",
+      "type": "thinking"
+    },
+    {
+      "text": "_page with pattern \"4.7\" and may",
+      "type": "thinking"
+    },
+    {
+      "text": "be page_markdown to get the resu",
+      "type": "thinking"
+    },
+    {
+      "text": "lts list with ratings. A bounded",
+      "type": "thinking"
+    },
+    {
+      "text": " run(page_markdown) might be goo",
+      "type": "thinking"
+    },
+    {
+      "text": "d for long prose content. But se",
+      "type": "thinking"
+    },
+    {
+      "text": "arch results page with cards — p",
+      "type": "thinking"
+    },
+    {
+      "text": "age_markdown could capture it.\n\n",
+      "type": "thinking"
+    },
+    {
+      "text": "Let me first search_page for \"4.",
+      "type": "thinking"
+    },
+    {
+      "text": "7 out of 5\".",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 2.15,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 21532
+    },
+    {
+      "text": "The search results page loaded. Now I need to find which course has a 4.7 rating. Let me search the page text for rating info.",
+      "type": "assistant_delta"
+    },
+    {
+      "arguments": "{\"batch\": {\"actions\": [{\"search_page\": {\"max_results\": 20, \"pattern\": \"4\\\\.7\"}}, {\"page_markdown\": {}}]}, \"session_id\": \"session-000001a272ce4170-0000000000000001\"}",
+      "name": "browser_v2_run",
+      "tool_call_id": "browser_v2_run_3_ab572c05",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_run",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_run_3_ab572c05",
+            "calls": {
+              "attempted": 3,
+              "dispatched": 3,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 3
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "b38511d8-225b-4cf6-95f2-d0bea0322d5d",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "184e3e6e-df1f-4438-8042-37984b3da025",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "38a82a79-8675-4b70-bfe6-0c2169f2b3d1",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "c8698112-fcba-42fc-9193-948b6a43dfef",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_run_3_ab572c05",
+                "characters": 2,
+                "complete": true,
+                "delivered_characters": 2,
+                "document_id": null,
+                "evidence_id": "page_text-929bde7cbbd3060d",
+                "observation_id": null,
+                "pointer": null,
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a272ce4170-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "[]",
+                "truncation": {
+                  "reason": null,
+                  "truncated": false
+                },
+                "url": null
+              },
+              {
+                "call_id": "browser_v2_run_3_ab572c05",
+                "characters": 15312,
+                "complete": true,
+                "delivered_characters": 15312,
+                "document_id": null,
+                "evidence_id": "page_text-ef425db8df202097",
+                "observation_id": null,
+                "pointer": null,
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a272ce4170-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "[Skip to main content](#main)\nSkip to main content\n[For Individuals](https://www.coursera.org/)\nFor\nIndividuals\n[For Businesses](https://www.coursera.org/business?utm_content=corp-to-home-for-enterprise&utm_campaign=website&utm_medium=coursera&utm_source=header&utm_term=b-out)\nFor\nBusinesses\n[For Universities](https://www.coursera.org/campus?utm_content=corp-to-landing-for-campus&utm_campaign=website&utm_medium=coursera&utm_source=header&utm_term=b-out)\nFor\nUniversities\n[For Governments](https://www.coursera.org/government?utm_content=corp-to-landing-for-government&utm_campaign=website&utm_medium=coursera&utm_source=header&utm_term=b-out)\nFor\nGovernments\n[Coursera](/)\nExplore\n[Degrees](/degrees)\nDegrees\n​\n[Log In](/search?query=business+process+management#authMode=login)\nLog In\n[Join for Free](/search?query=business+process+management#authMode=signup)\nJoin for Free\n## All Results\nAll Results\nFilter & Sort\nTopic\nDuration\nLearning Product\nLanguage\nLevel\nBusiness Process Modeling and Analysis\nProcess and Operations Management\nCoursera\n[Business Analysis & Process Management, offered by Coursera, GUIDED PROJECT, Top recommendation](/projects/business-analysis-process-management)\n### Business Analysis & Process Management\nBusiness Analysis & Process Management\nSkills you'll gain\n:\nProcess Analysis, Process Modeling, Business Process, Business Analysis, Process Management, Business Process Modeling, Stakeholder Analysis, Computer Literacy\n4.5 stars, 7.7K reviews, Beginner, Guided Project, Less Than 2 Hours\n★ 4.5 (7.7K) · Beginner · Guided Project · Less Than 2 Hours\nCategory: Top recommendation\nTop recommendation\nCompare\nSTARWEAVER\n[Business Process Modeling with AI, offered by STARWEAVER, COURSE](/learn/business-process-modeling-with-ai)\n### Business Process Modeling with AI\nBusiness Process Modeling with AI\nSkills you'll gain\n:\nBusiness Process Modeling, Process Modeling, Business Process, Digital Transformation, Business Process Improvement, Process Design, Business Process Automation, Process Analysis, Business Workflow Analysis, Process Optimization, Process Improvement, Lean Methodologies, AI Workflows, Six Sigma Methodology, Innovation, Automation, Analysis\n4.6 stars, 23 reviews, Beginner, Course, 2 - 10 Hours\n★ 4.6 (23) · Beginner · Course · 2 - 10 Hours\nCompare\nIllinois Tech\n[Operations and Process Management, offered by Illinois Tech, COURSE, Build toward a degree](/learn/illinois-tech-operations-process-management)\n### Operations and Process Management\nOperations and Process Management\nSkills you'll gain\n:\nProcess Improvement, Process Management, Business Process, Business Process Management, Process Analysis, Business Process Improvement, Performance Improvement, Continuous Improvement Process, Process Mapping, Operations Management, Operational Excellence, Operational Efficiency, Organizational Change, Return On Investment, Change Management, Performance Measurement, Risk Management, Business Technologies, Project Management\n4.8 stars, 215 reviews, Intermediate, Course, 1 - 3 Months\n★ 4.8 (215) · Intermediate · Course · 1 - 3 Months\nCategory: Build toward a degree\nBuild toward a degree\nCompare\nSkillUp\n[Business Process Modeling, Analysis, and Improvement, offered by SkillUp, COURSE](/learn/business-process-modeling-analysis-and-improvement)\n### Business Process Modeling, Analysis, and Improvement\nBusiness Process Modeling, Analysis, and Improvement\nSkills you'll gain\n:\nProcess Mapping, Business Process Modeling, Process Analysis, Business Process Improvement, Process Design, Business Process Management, Process Improvement, Lean Methodologies, Systems Thinking, Lean Six Sigma, Change Management, Quality Improvement, Process Flow Diagrams, Six Sigma Methodology, Stakeholder Analysis, Agile Methodology, Matrix Management, Dataflow, Prioritization, Generative AI\n4.3 stars, 14 reviews, Beginner, Course, 1 - 4 Weeks\n★ 4.3 (14) · Beginner · Course · 1 - 4 Weeks\nCompare\nMicrosoft\n[Data and Business Process Modeling with Microsoft Visio, offered by Microsoft, COURSE](/learn/data-and-business-process-modeling-with-microsoft-visio)\n### Data and Business Process Modeling with Microsoft Visio\nData and Business Process Modeling with Microsoft Visio\nSkills you'll gain\n:\nBusiness Process Modeling, Data Modeling, Process Modeling, Microsoft Visio, Diagram Design, Business Process, Business Analysis, Data Flow Diagrams (DFDs)\n4.3 stars, 146 reviews, Beginner, Course, 1 - 4 Weeks\n★ 4.3 (146) · Beginner · Course · 1 - 4 Weeks\nCompare\nSTARWEAVER\n[Business Process Modelling, offered by STARWEAVER, COURSE](/learn/business-process-modelling)\n### Business Process Modelling\nBusiness Process Modelling\nSkills you'll gain\n:\nBusiness Workflow Analysis, Process Modeling, Workflow Management, Process Improvement, Diagram Design, Data Flow Diagrams (DFDs), Process Management, Business Process Management, Business Analysis, Service Design, System Design and Implementation, Business Management, Stakeholder Engagement, Stakeholder Communications\n4.7 stars, 137 reviews, Beginner, Course, 2 - 10 Hours\n★ 4.7 (137) · Beginner · Course · 2 - 10 Hours\nCompare\nUniversity at Buffalo\n[Data-Driven Process Improvement, offered by University at Buffalo, COURSE](/learn/data-driven-process-improvement)\n### Data-Driven Process Improvement\nData-Driven Process Improvement\nSkills you'll gain\n:\nProcess Mapping, Data Collection, Process Improvement, Business Process Improvement, Process Analysis, Data-Driven Decision-Making, Performance Measurement, Data Validation, Gap Analysis, Key Performance Indicators (KPIs), Internet Of Things, Data Integrity\n4.6 stars, 292 reviews, Beginner, Course, 2 - 10 Hours\n★ 4.6 (292) · Beginner · Course · 2 - 10 Hours\nCompare\nSkillUp\n[Business Analysis: Project and Stakeholder Management, offered by SkillUp, COURSE](/learn/business-analysis-project-and-stakeholder-management)\n### Business Analysis: Project and Stakeholder Management\nBusiness Analysis: Project and Stakeholder Management\nSkills you'll gain\n:\nStakeholder Analysis, Stakeholder Management, Stakeholder Engagement, Risk Analysis, Business Analysis, Communication Planning, Risk Mitigation, Project Management, Risk Management, Plan Execution, Project Planning, Project Risk Management, Communication Strategies, Communication\n4.7 stars, 40 reviews, Beginner, Course, 1 - 4 Weeks\n★ 4.7 (40) · Beginner · Course · 1 - 4 Weeks\nCompare\nAI summary is now available. Navigate to the AI Overview section to read it.\n## AI Overview\nAI Overview\nEffective business process management depends on\nprocess modeling\nto visualize workflows and\nprocess analysis\nto identify improvements before automating or optimizing.\n[Business Analysis & Process Management](https://www.coursera.org/projects/business-analysis-process-management)\nBusiness Analysis & Process Management\nis a\nbeginner-level\nguided project from Coursera that focuses on Business Process, Process Analysis, and Process Modeling, matching the core skills this search targets.\nMaximum 300 characters\nFilter for beginner level\nCompare top 3 results\nSearch workflow management\nCoursera\n[Business Analysis & Process Management, offered by Coursera, GUIDED PROJECT, Top recommendation](/projects/business-analysis-process-management)\n### Business Analysis & Process Management\nBusiness Analysis & Process Management\nSkills you'll gain\n:\nProcess Analysis, Process Modeling, Business Process, Business Analysis, Process Management, Business Process Modeling, Stakeholder Analysis, Computer Literacy\n4.5 stars, 7.7K reviews, Beginner, Guided Project, Less Than 2 Hours\n★ 4.5 (7.7K) · Beginner · Guided Project · Less Than 2 Hours\nCategory: Top recommendation\nTop recommendation\nHarvard Business School Online\n[Understanding and Optimizing Management Processes, offered by Harvard Business School Online, COURSE, New](/learn/understanding-optimizing-management-processes)\n### Understanding and Optimizing Management Processes\nUnderstanding and Optimizing Management Processes\nSkills you'll gain\n:\nProcess Management, Organizational Change, Leadership and Management, Change Management, Decision Making, Process Design, Process Analysis, Conflict Management, Accountability, Coordination\nBeginner · Course · 2 - 10 Hours\nCategory: New\nNew\nCompare\nPracticalGrowth\n[Project & Process Management for a Tech-Driven Workplace, offered by PracticalGrowth, SPECIALIZATION](/specializations/project-and-process-management-for-a-tech-driven-workplace)\n### Project & Process Management for a Tech-Driven Workplace\nProject & Process Management for a Tech-Driven Workplace\nSkills you'll gain\n:\nDashboard Creation, Project Planning, Project Risk Management, Root Cause Analysis, Project Portfolio Management, Project Scoping, Risk Management, Workflow Management, Project Management, Project Estimation, Process Improvement, Agile Project Management, Capacity Planning, Project Documentation, Stakeholder Management, Collaborative Software, Prioritization, Resource Management, Meeting Facilitation, Portfolio Management\nIntermediate · Specialization · 1 - 3 Months\nCompare\nSkillUp\n[Business Analysis: Process Modeling & Requirements Gathering, offered by SkillUp, COURSE](/learn/business-analysis-process-modeling-requirements-gathering)\n### Business Analysis: Process Modeling & Requirements Gathering\nBusiness Analysis: Process Modeling & Requirements Gathering\nSkills you'll gain\n:\nBusiness Analysis, Business Analysis Tools, Process Mapping, Requirements Analysis, Requirements Elicitation, Process Analysis, Business Requirements, Business Process Modeling, Business Workflow Analysis, Stakeholder Analysis, Requirements Management, Functional Requirement, Stakeholder Communications, Stakeholder Engagement, Process Modeling, Gap Analysis, User Story, Needs Assessment, Business Process Reengineering, Unified Modeling Language\n4.6 stars, 74 reviews, Beginner, Course, 1 - 4 Weeks\n★ 4.6 (74) · Beginner · Course · 1 - 4 Weeks\nCompare\nCoursera\n[Introduction to Workflow Management, offered by Coursera, COURSE](/learn/introduction-to-workflow-management)\n### Introduction to Workflow Management\nIntroduction to Workflow Management\nSkills you'll gain\n:\nWorkflow Management, Business Workflow Analysis, Process Mapping, Process Management, Process Optimization, Process Flow Diagrams, Business Process Management, Process Improvement, Operational Efficiency, Team Leadership, Analysis\n4.7 stars, 12 reviews, Intermediate, Course, Less Than 2 Hours\n★ 4.7 (12) · Intermediate · Course · Less Than 2 Hours\nCompare\nEarlier messages\nAlmost ready...\nThis tool is powered by AI, so check for mistakes and don't share sensitive or personal information.\nLearn more\n.\nThis tool is powered by AI, so check for mistakes and don't share sensitive or personal information.\nLearn more\n.\nCoursera Footer\n## Skills\nSkills\nAccounting\nArtificial Intelligence (AI)\nCybersecurity\nData Analytics\nDigital Marketing\nHuman Resources (HR)\nMicrosoft Excel\nProject Management\nPython\nSQL\n## Professional Certificates\nProfessional Certificates\nGoogle AI Certificate\nGoogle Cybersecurity Certificate\nGoogle Data Analytics Certificate\nGoogle IT Support Certificate\nGoogle Project Management Certificate\nGoogle UX Design Certificate\nIBM AI Engineering Certificate\nIBM AI Product Manager Certificate\nIBM Data Science Certificate\nIntuit Academy Bookkeeping Certificate\n## Courses & Specializations\nCourses & Specializations\nAI Essentials Specialization\nAI For Business Specialization\nAI For Everyone Course\nAI in Healthcare Specialization\nDeep Learning Specialization\nExcel Skills for Business Specialization\nFinancial Markets Course\nMachine Learning Specialization\nPrompt Engineering for ChatGPT Course\nPython for Everybody Specialization\n## Career Resources\nCareer Resources\nCareer Aptitude Test\nCAPM Certification Requirements\nCompTIA A+ Certification Requirements\nCompTIA Security+ Certification Requirements\nEssential IT Certifications\nHigh-Income Skills to Learn\nHow to Learn Artificial Intelligence\nPMP Certification Requirements\nPopular Cybersecurity Certifications\nShare your Coursera learning story\n## Coursera\nCoursera\nAbout\nLeadership\nCareers\nCatalog\nCoursera Plus\nProfessional Certificates\nDegrees\nFor Enterprise\nFor Government\nFor Campus\nBecome a Partner\nUdemy\n## Community\nCommunity\nLearners\nPartners\nBeta Testers\nFree Courses\nBlog\nThe Coursera Podcast\nTech Blog\nSocial Impact\n## More\nMore\nPress\nInvestors\nTerms\nPrivacy\nHelp\nAccessibility\nContact\nArticles\nDirectory\nAffiliates\nModern Slavery Statement\nCookies Preference Center\nLearn Anywhere\n[Download on the App Store](https://itunes.apple.com/app/apple-store/id736535961?pt=2334150&ct=Coursera%20Web%20Promo%20Banner&mt=8)\n![Download on the App Store]\n[Get it on Google Play](http://play.google.com/store/apps/details?id=org.coursera.android)\n![Get it on Google Play]\n© 2026 Coursera Inc. All rights reserved.\n[Coursera Facebook](https://www.facebook.com/Coursera)\n![Coursera Facebook]\n[Coursera Linkedin](https://www.linkedin.com/company/coursera)\n![Coursera Linkedin]\n[Coursera Twitter](https://twitter.com/coursera)\n![Coursera Twitter]\n[Coursera YouTube](https://www.youtube.com/user/coursera)\n![Coursera YouTube]\n[Coursera Instagram](https://www.instagram.com/coursera/)\n![Coursera Instagram]\n[Coursera TikTok](https://www.tiktok.com/@coursera)\n![Coursera TikTok]\nOpt-Out Request Honored\nCookies Preference Center\nCookies are small text files downloaded to your device via your web browser when you interact with the Site. Coursera and our approved third parties use cookies for the purposes described below under each of the category headings. For more information, please read our\nCookies Policy\n.\nAllow\nManage Consent Preferences\nEssential Cookies\nAlways Active\nThese cookies are necessary for the basic operation of the Site, including to authenticate users, prevent fraudulent use of user accounts, and offer Site features that are fundamental to the services. These cookies are automatically enabled and cannot be turned off because they are required for the Site to function properly.\nAnalytics Cookies\nAlways Active\nThese cookies allow us to understand how visitors use the Site to enhance the content, quality, and features of the Site and the services. For example, these cookies allow us to recognize and count the number of visitors and understand how visitors move around the Site when using it.\nFunctional Cookies\nAlways Active\nThese cookies enable the website to provide enhanced functionality and personalization. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.\nMarketing Cookies\nAlways Active\nThese cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.\nCookie List\nClear\ncheckbox label\nlabel\nApply\nCancel\nConsent\nLeg.Interest\ncheckbox label\nlabel\ncheckbox label\nlabel\ncheckbox label\nlabel\nReject\nConfirm My Choices\ntags.coursera.org\nis blocked\ntags.coursera.org\nrefused to connect.\nERR_BLOCKED_BY_RESPONSE\ntags.coursera.org\nrefused to connect.\n",
+                "truncation": {
+                  "reason": null,
+                  "truncated": false
+                },
+                "url": null
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 77727
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": true,
+              "fact_checks": [
+                {
+                  "attribute": "rating",
+                  "expected": 4.7,
+                  "observed": null,
+                  "operator": "equal",
+                  "requirement_id": "c4",
+                  "scope": "this_entity_and_requirement_only",
+                  "source": null,
+                  "status": "unknown",
+                  "task_source": "with a rating 4.7"
+                }
+              ],
+              "original_task": "Identify a course or Specialization on Coursera that helps business process management with with a rating 4.7.",
+              "requirements": [
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "name",
+                    "group": "g1",
+                    "id": "c1",
+                    "object": "course or Specialization",
+                    "operator": "present",
+                    "quantity": 1,
+                    "source": "Identify a course or Specialization on Coursera",
+                    "value": null
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "platform",
+                    "group": "g1",
+                    "id": "c2",
+                    "object": "course or Specialization",
+                    "operator": "equal",
+                    "quantity": 1,
+                    "source": "on Coursera",
+                    "value": "Coursera"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "topic",
+                    "group": "g1",
+                    "id": "c3",
+                    "object": "course or Specialization",
+                    "operator": "equal",
+                    "quantity": 1,
+                    "source": "helps business process management",
+                    "value": "business process management"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "rating",
+                    "group": "g1",
+                    "id": "c4",
+                    "object": "course or Specialization",
+                    "operator": "equal",
+                    "quantity": 1,
+                    "source": "with a rating 4.7",
+                    "value": 4.7
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                }
+              ],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [
+              {
+                "literal_observed": false,
+                "reason": "literal_presence_does_not_prove_task_constraint",
+                "status": "unverified",
+                "value": "4.7."
+              }
+            ],
+            "constraints_verified": false,
+            "contract_complete": false,
+            "contract_issues": [
+              "Ambiguous whether 'a course or Specialization' requires one of either type (any single item qualifies) or a specific type; interpreted as one item of either type.",
+              "Ambiguous whether 'with a rating 4.7' means exactly 4.7 or at least 4.7; interpreted as exactly 4.7.",
+              "'helps business process management' is vague: could mean a topic/subject match, a search-keyword match, or content merely related to BPM.",
+              "original numeric constraint is not covered"
+            ],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": 7,
+            "invalid_calls": 0,
+            "last_effect_status": "not_observed",
+            "navigations_used": 1,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": 2,
+            "page_evidence_count": 3,
+            "page_url": "https://www.coursera.org/search?query=business%20process%20management",
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 6,
+            "recovery": {
+              "category": "form_uncommitted",
+              "max_same_state_retries": 1,
+              "next": "Observe the original target field, confirm committed value and submit state; do not repeat typing into a different field.",
+              "remaining_operations": 97
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 97,
+            "round_trips_used": 3,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": {
+                "pagination": [],
+                "scroll_targets": []
+              },
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": "unknown",
+              "result_scope_generation": 0,
+              "result_status": "not_applicable",
+              "sort_evidence": [],
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 2
+            },
+            "sequence": 3,
+            "stale_recovery_count": 0,
+            "status": "ready",
+            "submission_stage": "value_entered_uncommitted",
+            "submission_status": "uncommitted",
+            "surface": "form",
+            "task_evidence_hint": {
+              "advisory": true,
+              "fact_check": {
+                "attribute": "rating",
+                "expected": 4.7,
+                "observed": null,
+                "operator": "equal",
+                "requirement_id": "c4",
+                "scope": "this_entity_and_requirement_only",
+                "source": null,
+                "status": "unknown",
+                "task_source": "with a rating 4.7"
+              },
+              "next": "read_the_missing_labelled_attribute_of_the_observed_candidate",
+              "task_source": "with a rating 4.7"
+            },
+            "verification_usage": {
+              "completion_tokens": 1544,
+              "missing_usage": 0,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "4eb2228a-9358-40e5-9f57-6b715a67b476",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "3e3fd549-be67-499d-ade1-baeac41ac3c3",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 1050,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "next_action": "use_returned_content; if_conditions_remain_unanswered_read_the_named_missing_section; avoid_identical_exports",
+            "read_result_compacted": true,
+            "read_result_delivered_characters": 12002,
+            "read_result_ready": true,
+            "text_reads": [
+              {
+                "action": "page_markdown",
+                "body_completeness": "unknown",
+                "delivered_characters": 12000,
+                "next": "use_delivered_facts_then_find_the_missing_section; do_not_repeat_identical_export",
+                "source_characters": 15312,
+                "status": "partial"
+              }
+            ]
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-7",
+          "result": {
+            "capability_id": "run",
+            "output": {
+              "batch": {
+                "final_focus_target_id": "28CA8897E69A599EC697CC1290D15622",
+                "final_url": "https://www.coursera.org/search?query=business%20process%20management",
+                "finished_at_ms": 1797222478105,
+                "initial_focus_target_id": "28CA8897E69A599EC697CC1290D15622",
+                "initial_url": "https://www.coursera.org/search?query=business%20process%20management",
+                "results": [
+                  {
+                    "action_index": 0,
+                    "action_name": "search_page",
+                    "duration_ms": 0,
+                    "effect": "none",
+                    "finished_at_ms": 1797222477475,
+                    "page_generation": 7,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "[]",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797222477475
+                  },
+                  {
+                    "action_index": 1,
+                    "action_name": "page_markdown",
+                    "duration_ms": 373,
+                    "effect": "none",
+                    "finished_at_ms": 1797222478104,
+                    "page_generation": 8,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "[Skip to main content](#main)\nSkip to main content\n[For Individuals](https://www.coursera.org/)\nFor\nIndividuals\n[For Businesses](https://www.coursera.org/business?utm_content=corp-to-home-for-enterprise&utm_campaign=website&utm_medium=coursera&utm_source=header&utm_term=b-out)\nFor\nBusinesses\n[For Universities](https://www.coursera.org/campus?utm_content=corp-to-landing-for-campus&utm_campaign=website&utm_medium=coursera&utm_source=header&utm_term=b-out)\nFor\nUniversities\n[For Governments](https://www.coursera.org/government?utm_content=corp-to-landing-for-government&utm_campaign=website&utm_medium=coursera&utm_source=header&utm_term=b-out)\nFor\nGovernments\n[Coursera](/)\nExplore\n[Degrees](/degrees)\nDegrees\n​\n[Log In](/search?query=business+process+management#authMode=login)\nLog In\n[Join for Free](/search?query=business+process+management#authMode=signup)\nJoin for Free\n## All Results\nAll Results\nFilter & Sort\nTopic\nDuration\nLearning Product\nLanguage\nLevel\nBusiness Process Modeling and Analysis\nProcess and Operations Management\nCoursera\n[Business Analysis & Process Management, offered by Coursera, GUIDED PROJECT, Top recommendation](/projects/business-analysis-process-management)\n### Business Analysis & Process Management\nBusiness Analysis & Process Management\nSkills you'll gain\n:\nProcess Analysis, Process Modeling, Business Process, Business Analysis, Process Management, Business Process Modeling, Stakeholder Analysis, Computer Literacy\n4.5 stars, 7.7K reviews, Beginner, Guided Project, Less Than 2 Hours\n★ 4.5 (7.7K) · Beginner · Guided Project · Less Than 2 Hours\nCategory: Top recommendation\nTop recommendation\nCompare\nSTARWEAVER\n[Business Process Modeling with AI, offered by STARWEAVER, COURSE](/learn/business-process-modeling-with-ai)\n### Business Process Modeling with AI\nBusiness Process Modeling with AI\nSkills you'll gain\n:\nBusiness Process Modeling, Process Modeling, Business Process, Digital Transformation, Business Process Improvement, Process Design, Business Process Automation, Process Analysis, Business Workflow Analysis, Process Optimization, Process Improvement, Lean Methodologies, AI Workflows, Six Sigma Methodology, Innovation, Automation, Analysis\n4.6 stars, 23 reviews, Beginner, Course, 2 - 10 Hours\n★ 4.6 (23) · Beginner · Course · 2 - 10 Hours\nCompare\nIllinois Tech\n[Operations and Process Management, offered by Illinois Tech, COURSE, Build toward a degree](/learn/illinois-tech-operations-process-management)\n### Operations and Process Management\nOperations and Process Management\nSkills you'll gain\n:\nProcess Improvement, Process Management, Business Process, Business Process Management, Process Analysis, Business Process Improvement, Performance Improvement, Continuous Improvement Process, Process Mapping, Operations Management, Operational Excellence, Operational Efficiency, Organizational Change, Return On Investment, Change Management, Performance Measurement, Risk Management, Business Technologies, Project Management\n4.8 stars, 215 reviews, Intermediate, Course, 1 - 3 Months\n★ 4.8 (215) · Intermediate · Course · 1 - 3 Months\nCategory: Build toward a degree\nBuild toward a degree\nCompare\nSkillUp\n[Business Process Modeling, Analysis, and Improvement, offered by SkillUp, COURSE](/learn/business-process-modeling-analysis-and-improvement)\n### Business Process Modeling, Analysis, and Improvement\nBusiness Process Modeling, Analysis, and Improvement\nSkills you'll gain\n:\nProcess Mapping, Business Process Modeling, Process Analysis, Business Process Improvement, Process Design, Business Process Management, Process Improvement, Lean Methodologies, Systems Thinking, Lean Six Sigma, Change Management, Quality Improvement, Process Flow Diagrams, Six Sigma Methodology, Stakeholder Analysis, Agile Methodology, Matrix Management, Dataflow, Prioritization, Generative AI\n4.3 stars, 14 reviews, Beginner, Course, 1 - 4 Weeks\n★ 4.3 (14) · Beginner · Course · 1 - 4 Weeks\nCompare\nMicrosoft\n[Data and Business Process Modeling with Microsoft Visio, offered by Microsoft, COURSE](/learn/data-and-business-process-modeling-with-microsoft-visio)\n### Data and Business Process Modeling with Microsoft Visio\nData and Business Process Modeling with Microsoft Visio\nSkills you'll gain\n:\nBusiness Process Modeling, Data Modeling, Process Modeling, Microsoft Visio, Diagram Design, Business Process, Business Analysis, Data Flow Diagrams (DFDs)\n4.3 stars, 146 reviews, Beginner, Course, 1 - 4 Weeks\n★ 4.3 (146) · Beginner · Course · 1 - 4 Weeks\nCompare\nSTARWEAVER\n[Business Process Modelling, offered by STARWEAVER, COURSE](/learn/business-process-modelling)\n### Business Process Modelling\nBusiness Process Modelling\nSkills you'll gain\n:\nBusiness Workflow Analysis, Process Modeling, Workflow Management, Process Improvement, Diagram Design, Data Flow Diagrams (DFDs), Process Management, Business Process Management, Business Analysis, Service Design, System Design and Implementation, Business Management, Stakeholder Engagement, Stakeholder Communications\n4.7 stars, 137 reviews, Beginner, Course, 2 - 10 Hours\n★ 4.7 (137) · Beginner · Course · 2 - 10 Hours\nCompare\nUniversity at Buffalo\n[Data-Driven Process Improvement, offered by University at Buffalo, COURSE](/learn/data-driven-process-improvement)\n### Data-Driven Process Improvement\nData-Driven Process Improvement\nSkills you'll gain\n:\nProcess Mapping, Data Collection, Process Improvement, Business Process Improvement, Process Analysis, Data-Driven Decision-Making, Performance Measurement, Data Validation, Gap Analysis, Key Performance Indicators (KPIs), Internet Of Things, Data Integrity\n4.6 stars, 292 reviews, Beginner, Course, 2 - 10 Hours\n★ 4.6 (292) · Beginner · Course · 2 - 10 Hours\nCompare\nSkillUp\n[Business Analysis: Project and Stakeholder Management, offered by SkillUp, COURSE](/learn/business-analysis-project-and-stakeholder-management)\n### Business Analysis: Project and Stakeholder Management\nBusiness Analysis: Project and Stakeholder Management\nSkills you'll gain\n:\nStakeholder Analysis, Stakeholder Management, Stakeholder Engagement, Risk Analysis, Business Analysis, Communication Planning, Risk Mitigation, Project Management, Risk Management, Plan Execution, Project Planning, Project Risk Management, Communication Strategies, Communication\n4.7 stars, 40 reviews, Beginner, Course, 1 - 4 Weeks\n★ 4.7 (40) · Beginner · Course · 1 - 4 Weeks\nCompare\nAI summary is now available. Navigate to the AI Overview section to read it.\n## AI Overview\nAI Overview\nEffective business process management depends on\nprocess modeling\nto visualize workflows and\nprocess analysis\nto identify improvements before automating or optimizing.\n[Business Analysis & Process Management](https://www.coursera.org/projects/business-analysis-process-management)\nBusiness Analysis & Process Management\nis a\nbeginner-level\nguided project from Coursera that focuses on Business Process, Process Analysis, and Process Modeling, matching the core skills this search targets.\nMaximum 300 characters\nFilter for beginner level\nCompare top 3 results\nSearch workflow management\nCoursera\n[Business Analysis & Process Management, offered by Coursera, GUIDED PROJECT, Top recommendation](/projects/business-analysis-process-management)\n### Business Analysis & Process Management\nBusiness Analysis & Process Management\nSkills you'll gain\n:\nProcess Analysis, Process Modeling, Business Process, Business Analysis, Process Management, Business Process Modeling, Stakeholder Analysis, Computer Literacy\n4.5 stars, 7.7K reviews, Beginner, Guided Project, Less Than 2 Hours\n★ 4.5 (7.7K) · Beginner · Guided Project · Less Than 2 Hours\nCategory: Top recommendation\nTop recommendation\nHarvard Business School Online\n[Understanding and Optimizing Management Processes, offered by Harvard Business School Online, COURSE, New](/learn/understanding-optimizing-management-processes)\n### Understanding and Optimizing Management Processes\nUnderstanding and Optimizing Management Processes\nSkills you'll gain\n:\nProcess Management, Organizational Change, Leadership and Management, Change Management, Decision Making, Process Design, Process Analysis, Conflict Management, Accountability, Coordination\nBeginner · Course · 2 - 10 Hours\nCategory: New\nNew\nCompare\nPracticalGrowth\n[Project & Process Management for a Tech-Driven Workplace, offered by PracticalGrowth, SPECIALIZATION](/specializations/project-and-process-management-for-a-tech-driven-workplace)\n### Project & Process Management for a Tech-Driven Workplace\nProject & Process Management for a Tech-Driven Workplace\nSkills you'll gain\n:\nDashboard Creation, Project Planning, Project Risk Management, Root Cause Analysis, Project Portfolio Management, Project Scoping, Risk Management, Workflow Management, Project Management, Project Estimation, Process Improvement, Agile Project Management, Capacity Planning, Project Documentation, Stakeholder Management, Collaborative Software, Prioritization, Resource Management, Meeting Facilitation, Portfolio Management\nIntermediate · Specialization · 1 - 3 Months\nCompare\nSkillUp\n[Business Analysis: Process Modeling & Requirements Gathering, offered by SkillUp, COURSE](/learn/business-analysis-process-modeling-requirements-gathering)\n### Business Analysis: Process Modeling & Requirements Gathering\nBusiness Analysis: Process Modeling & Requirements Gathering\nSkills you'll gain\n:\nBusiness Analysis, Business Analysis Tools, Process Mapping, Requirements Analysis, Requirements Elicitation, Process Analysis, Business Requirements, Business Process Modeling, Business Workflow Analysis, Stakeholder Analysis, Requirements Management, Functional Requirement, Stakeholder Communications, Stakeholder Engagement, Process Modeling, Gap Analysis, User Story, Needs Assessment, Business Process Reengineering, Unified Modeling Language\n4.6 stars, 74 reviews, Beginner, Course, 1 - 4 Weeks\n★ 4.6 (74) · Beginner · Course · 1 - 4 Weeks\nCompare\nCoursera\n[Introduction to Workflow Management, offered by Coursera, COURSE](/learn/introduction-to-workflow-management)\n### Introduction to Workflow Management\nIntroduction to Workflow Management\nSkills you'll gain\n:\nWorkflow Management, Business Workflow Analysis, Process Mapping, Process Management, Process Optimization, Process Flow Diagrams, Business Process Management, Process Improvement, Operational Efficiency, Team Leadership, Analysis\n4.7 stars, 12 reviews, Intermediate, Course, Less Than 2 Hours\n★ 4.7 (12) · Intermediate · Course · Less Than 2 Hours\nCompare\nEarlier messages\nAlmost ready...\nThis tool is powered by AI, so check for mistakes and don't share sensitive or personal information.\nLearn more\n.\nThis tool is powered by AI, so check for mistakes and don't share sensitive or personal information.\nLearn more\n.\nCoursera Footer\n## Skills\nSkills\nAccounting\nArtificial Intelligence (AI)\nCybersecurity\nData Analytics\nDigital Marketing\nHuman Resources (HR)\nMicrosoft Excel\nProject Management\nPython\nSQL\n## Professional Certificates\nProfessional Certificates\nGoogle AI Certificate\nGoogle Cybersecurity Certificate\nGoogle Data Analytics Certificate\nGoogle IT Support Certificate\nGoogle Project Management Certificate\nGoogle UX Design Certificate\nIBM AI Engineering Certificate\nIBM AI Product Manager Certificate\nIBM Data Science Certificate\nIntuit Academy Bookkeeping Certificate\n## Courses & Specializations\nCourses & Specializations\nAI Essentials Specialization\nAI For Business Specialization\nAI For Everyone Course\nAI in Healthcare Specialization\nDeep Learning Specialization\nExcel Skills for Business Specialization\nFinancial Markets Course\nMachine Learning Specialization\nPrompt Engineering for ChatGPT Course\nPython for Everybody Specialization\n## Career Resources\nCareer Resources\nCareer Aptitude Test\nCAPM Certification Requirements\nCompTIA A+ Certification Requirements\nCompTIA Security+ Certification Requirements\nEssential IT Certifications\nHigh-Income Skills to Learn\nHow to Learn Artificial Intelligence\nPMP Certification Requirements\nPopular Cy",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797222477731
+                  }
+                ],
+                "started_at_ms": 1797222477474,
+                "stopped_at": null,
+                "stopped_reason": "completed"
+              },
+              "post_observe": null,
+              "post_observe_error": null,
+              "post_wait": null,
+              "post_wait_error": null
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "raw_result_bytes": 17273,
+            "request_bytes": 570,
+            "result_bytes": 17273,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 632.0947500000001
+          },
+          "session_id": "session-000001a272ce4170-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": 12291,
+            "mcp_wall_ms": 632.162208,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 266,
+              "mcp_arguments": 154,
+              "service_request": 570,
+              "structured_before_telemetry": 17635
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 0.042709,
+            "server_retry_count": 0,
+            "service_ms": 632.096875,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_run_3_ab572c05",
+      "type": "tool_end"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 2.62,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 26247
+    },
+    {
+      "text": "The search results are loaded. T",
+      "type": "thinking"
+    },
+    {
+      "text": "he page_markdown already shows c",
+      "type": "thinking"
+    },
+    {
+      "text": "ourse ratings. I found several c",
+      "type": "thinking"
+    },
+    {
+      "text": "andidates with 4.7 rating:\n- \"Bu",
+      "type": "thinking"
+    },
+    {
+      "text": "siness Process Modelling\" by STA",
+      "type": "thinking"
+    },
+    {
+      "text": "RWEAVER, COURSE, 4.7 stars, 137 ",
+      "type": "thinking"
+    },
+    {
+      "text": "reviews, Beginner, Course, 2 - 1",
+      "type": "thinking"
+    },
+    {
+      "text": "0 Hours — this is about business",
+      "type": "thinking"
+    },
+    {
+      "text": " process management\n- \"Business ",
+      "type": "thinking"
+    },
+    {
+      "text": "Analysis: Project and Stakeholde",
+      "type": "thinking"
+    },
+    {
+      "text": "r Management\" 4.7 stars, 40 revi",
+      "type": "thinking"
+    },
+    {
+      "text": "ews — this is about stakeholder ",
+      "type": "thinking"
+    },
+    {
+      "text": "management, less related to BPM\n",
+      "type": "thinking"
+    },
+    {
+      "text": "- \"Introduction to Workflow Mana",
+      "type": "thinking"
+    },
+    {
+      "text": "gement\" by Coursera, 4.7 stars, ",
+      "type": "thinking"
+    },
+    {
+      "text": "12 reviews — workflow management",
+      "type": "thinking"
+    },
+    {
+      "text": ", somewhat related\n\nThe best mat",
+      "type": "thinking"
+    },
+    {
+      "text": "ch is \"Business Process Modellin",
+      "type": "thinking"
+    },
+    {
+      "text": "g\" (STARWEAVER) with 4.7 stars a",
+      "type": "thinking"
+    },
+    {
+      "text": "nd skills including \"Business Pr",
+      "type": "thinking"
+    },
+    {
+      "text": "ocess Management\".\n\nThe review n",
+      "type": "thinking"
+    },
+    {
+      "text": "ote mentions form_uncommitted bl",
+      "type": "thinking"
+    },
+    {
+      "text": "ocker, but the search results ar",
+      "type": "thinking"
+    },
+    {
+      "text": "e actually loaded and show evide",
+      "type": "thinking"
+    },
+    {
+      "text": "nce. The page text already prove",
+      "type": "thinking"
+    },
+    {
+      "text": "s the task. I should verify the ",
+      "type": "thinking"
+    },
+    {
+      "text": "evidence is grounded. The page_m",
+      "type": "thinking"
+    },
+    {
+      "text": "arkdown output shows:\n\n\"[Busines",
+      "type": "thinking"
+    },
+    {
+      "text": "s Process Modelling, offered by ",
+      "type": "thinking"
+    },
+    {
+      "text": "STARWEAVER, COURSE](/learn/busin",
+      "type": "thinking"
+    },
+    {
+      "text": "ess-process-modelling) ... 4.7 s",
+      "type": "thinking"
+    },
+    {
+      "text": "tars, 137 reviews, Beginner, Cou",
+      "type": "thinking"
+    },
+    {
+      "text": "rse, 2 - 10 Hours ★ 4.7 (137)\"\n\n",
+      "type": "thinking"
+    },
+    {
+      "text": "And its skills include \"Business",
+      "type": "thinking"
+    },
+    {
+      "text": " Process Management\".\n\nThis is g",
+      "type": "thinking"
+    },
+    {
+      "text": "rounded in observed page text. T",
+      "type": "thinking"
+    },
+    {
+      "text": "he task is satisfied. I can answ",
+      "type": "thinking"
+    },
+    {
+      "text": "er now without further calls — t",
+      "type": "thinking"
+    },
+    {
+      "text": "he evidence is visible on the re",
+      "type": "thinking"
+    },
+    {
+      "text": "sults page. I don't need to spen",
+      "type": "thinking"
+    },
+    {
+      "text": "d more budget.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 2.67,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 26749
+    },
+    {
+      "text": "[浏览器操作仍有未验证状态或证据缺口，以下结果不代表任务已完成。]\n\nThe search results page is loaded and the page text already provides grounded evidence. From the observed results at `https://www.coursera.org/search?query=business%20process%20management`:\n\n**Answer: \"Business Process Modelling\" (offered by STARWEAVER, a Course on Coursera)** is a course that helps with business process management and has a rating of **4.7 stars (137 reviews)**, Beginner level, 2–10 hours.\n\nPage evidence: its skills list explicitly includes \"Business Process Management, Business Workflow Analysis, Process Modeling, Process Improvement…\" and its listing shows \"★ 4.7 (137) · Beginner · Course · 2 - 10 Hours\" with link `/learn/business-process-modelling`.\n\n(Other 4.7-rated items on the page, \"Business Analysis: Project and Stakeholder Management\" and \"Introduction to Workflow Management\", are less directly about business process management; the chosen course is the strongest match on both constraints.)",
+      "type": "assistant_delta"
+    },
+    {
+      "answer": "The search results page loaded. Now I need to find which course has a 4.7 rating. Let me search the page text for rating info.[浏览器操作仍有未验证状态或证据缺口，以下结果不代表任务已完成。]\n\nThe search results page is loaded and the page text already provides grounded evidence. From the observed results at `https://www.coursera.org/search?query=business%20process%20management`:\n\n**Answer: \"Business Process Modelling\" (offered by STARWEAVER, a Course on Coursera)** is a course that helps with business process management and has a rating of **4.7 stars (137 reviews)**, Beginner level, 2–10 hours.\n\nPage evidence: its skills list explicitly includes \"Business Process Management, Business Workflow Analysis, Process Modeling, Process Improvement…\" and its listing shows \"★ 4.7 (137) · Beginner · Course · 2 - 10 Hours\" with link `/learn/business-process-modelling`.\n\n(Other 4.7-rated items on the page, \"Business Analysis: Project and Stakeholder Management\" and \"Introduction to Workflow Management\", are less directly about business process management; the chosen course is the strongest match on both constraints.)",
+      "cancelled": false,
+      "type": "done"
+    }
+  ],
+  "session_id": "webvoyager-f3c5fe781dc4bc116fac0583da3364aa"
+}
