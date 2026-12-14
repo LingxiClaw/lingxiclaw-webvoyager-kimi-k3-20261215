@@ -1,0 +1,43 @@
+{
+  "request_count": 1,
+  "input_sha256": "0ac45a2ab0a7d96ce9122fb240023a40a9fb770a1ccd885979c09a32592a8ef9",
+  "prompt_sha256": "2868fc7b57e4a25a38ced36bdd47c347784848011eb543e13f7a0715079dde30",
+  "raw_response_path": "judge_raw_response.json",
+  "structured_output_mode": "json_object",
+  "schema_version": 1,
+  "task_id": "GitHub--40",
+  "status": "completed",
+  "provider": "ark",
+  "model": "doubao-seed-2-0-pro-260215",
+  "created_at": "2026-12-14T16:49:58.463835Z",
+  "decision": {
+    "verdict": "failure",
+    "reason": "The task was blocked by GitHub's anti-bot interstitial after entering the test email and clicking the sign up button. The step that would display whether test123@gmail.com is already registered was never reached, so the required information to complete the task could not be obtained.",
+    "evidence": [
+      "Page text from the final navigation confirms the page shows an \"Access is temporarily restricted\" anti-bot interstitial citing unusual activity detected from the network.",
+      "The final screenshot of the page at the expected signup URL displays the same anti-bot restriction page, with no signup form or email existence validation message present.",
+      "Waiting 8 seconds and rechecking the page did not resolve the restriction, with the page content remaining identical to the initial anti-bot message.",
+      "No evidence was collected to confirm or deny if test123@gmail.com is already registered on GitHub."
+    ],
+    "confidence": 1.0
+  },
+  "screenshot_paths": [],
+  "final_state_path": null,
+  "usage": {
+    "completion_tokens": 2577,
+    "prompt_tokens": 4397,
+    "total_tokens": 6974,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 2362,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "exception_type": null,
+  "exception_message": null
+}
