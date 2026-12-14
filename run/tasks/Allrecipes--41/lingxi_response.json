@@ -1,0 +1,2768 @@
+{
+  "answer": "I'm on the Dinners section page. The post-observe text was truncated at the navigation. Let me observe the page content for the recipe listings.The page state is cached from the previous observe. Let me get the page content via page_markdown to see the recipe listings.I have the Dinner Recipes page content. The page shows the \"Dinner Recipes\" section with a \"What's For Dinner?\" recommendations area. The first recommended dinner recipes visible on the page include:\n\nFrom the Dinners section page at allrecipes.com/recipes/17562/dinner/, the recommended dinner recipes/articles shown are:\n\n1. **The 5 Best Easy Beef Taco Recipes We're Making on Repeat** (Quesabirria tacos)\n2. **5 Easy Make-Ahead Dinner Recipes for Busy Weeks** (cheesy potato soup)\n3. **20 Monday Night Dinner Recipes You'll Come Back to Again and Again** (sheet pan tacos)\n\nAdditional recommended dinner recipes in the \"Explore Dinner Recipes\" area include **Dr Pepper Chili** (a 5-star rated beef chili recipe).\n\nThe task is complete — I've verified these dinner recipe recommendations directly from the Allrecipes Dinners section page.",
+  "events": [
+    {
+      "session_id": "webvoyager-a34ed45df9f01a2fad3ff8e9267dbf56",
+      "type": "session_started"
+    },
+    {
+      "text": "Let",
+      "type": "thinking"
+    },
+    {
+      "text": " me start by expanding",
+      "type": "thinking"
+    },
+    {
+      "text": " the browser_use_v",
+      "type": "thinking"
+    },
+    {
+      "text": "2 capability.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 0.97,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 9720
+    },
+    {
+      "arguments": "{\"capability\":\"browser_use_v2\"}",
+      "name": "expand_capability",
+      "tool_call_id": "expand_capability_0_f291c0da",
+      "type": "tool_start"
+    },
+    {
+      "name": "expand_capability",
+      "ok": true,
+      "result": {
+        "data": {
+          "capability": "browser_use_v2",
+          "instructions": "<browser_use_v2_routing>\n网页任务只用 browser_v2_*，不用 browser-use-cli、execute/shell、recognize_image、web_search 或 computer_*。仅结束时简答。导航已内含 interactive、semantic_v1、1800 tokens、无截图 post_observe；先消费它，不要紧接独立 observe。最多升级一次 balanced/3000。列表候选用 run(find_elements)，长文正文才用有界 run(page_markdown)。复杂表单先用可见控件；只有页面提供或验证过才用查询 URL，禁止猜查询语法。combobox/searchbox 先点开，用 post_observe 的新 input/option。恢复路径必须保留原查询词和全部约束，分类/首页不能代替特定搜索。search_page 只匹配当前页。满足条件即答，仅缺条件才开详情。页变且无 post_observe 才轻量 observe。复用 target_state 已确认字段，选中不代表提交或结果加载。列表按观察到的分页/容器 index 继续，去重候选并保留名称和达标字段；排序须有依据。empty_results 仅说明当前结果集为空，未检查剩余页不得声称全局无匹配。详情冲突就换候选。blocking_consent 用返回的按钮索引解除；human_verification_required 交给用户。collection_content_pending 用一次 run(wait+post_observe)；collection_content_missing 按返回的恢复状态处理。正文 empty/partial 按缺失条件读取具体区域，不重复相同导出。预算内及时留证，截图不等于完成，最后一次调用可补关键事实。permission_denied、不可重试错误禁止换参数盲试；未知效果先核实，不重放。仅主路径缺能力时展开 browser_use_v2_advanced。\n</browser_use_v2_routing>",
+          "note": "These tools are now callable directly by name.",
+          "toolCount": 4
+        },
+        "ok": true
+      },
+      "tool_call_id": "expand_capability_0_f291c0da",
+      "type": "tool_end"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 1.23,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 12304
+    },
+    {
+      "arguments": "{\"url\": \"https://www.allrecipes.com/\", \"wait_until\": \"interactive\"}",
+      "name": "browser_v2_navigate",
+      "tool_call_id": "browser_v2_navigate_1_662ae85a",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_navigate",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_navigate_1_662ae85a",
+            "calls": {
+              "attempted": 1,
+              "dispatched": 1,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 1
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "e2ab0499-8b28-4ac4-b0fd-79a4b78e3ae5",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "069260a3-1d8e-4bee-a093-36666d2261d4",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_navigate_1_662ae85a",
+                "characters": 19893,
+                "complete": true,
+                "delivered_characters": 19893,
+                "document_id": null,
+                "evidence_id": "page_text-bf298fae74d2ba62",
+                "observation_id": 1,
+                "pointer": null,
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a274e5e4ec-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "​\n[SKIP TO CONTENT](#main)\nSKIP TO CONTENT\n[Visit Allrecipes' homepage](/)\nAllrecipes\nSearch\nPlease fill out this field.\nSearch the site\nPlease fill out this field.\n[Newsletters](#)\nNewsletters\n[Sweepstakes](/sweepstakes)\nSweepstakes\nHome\nMy Saves\nMy Account\n[Get the MyRecipes app](https://www.myrecipes.com/app?regSource=vm7pic&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRNAVBR_XX_MOD_DSG_FEATR_20260824)\n[Visit Allrecipes' homepage](/)\nAllrecipes\nSearch\nPlease fill out this field.\n[DINNER TONIGHT](https://www.allrecipes.com/recipes/17562/dinner/)\nDINNER TONIGHT\nDinner Tonight\n5-Ingredient Dinners\nOne-Pot Meals\nQuick & Easy\n30-Minute Meals\nFamily Dinners\nSoups, Stews & Chili\nComfort Food\nMain Dishes\nSheet Pan Dinners\nView All\n[RECIPES](https://www.allrecipes.com/recipes-a-z-6735880)\nRECIPES\nRecipes\nBreakfast & Brunch\nLunch\nHealthy\nAppetizers & Snacks\nSalads\nSide Dishes\nSoups\nBread\nDrinks\nDesserts\nBudget\nView All\n[INGREDIENTS](https://www.allrecipes.com/ingredients-a-z-6740416)\nINGREDIENTS\nIngredients\nChicken\nBeef\nPork\nSeafood\nPasta\nFruits\nVegetables\nView All\n[OCCASIONS](https://www.allrecipes.com/recipes/85/holidays-and-events/)\nOCCASIONS\nOccasions\nChristmas Recipes\nNew Year's Recipes\nWinter Recipes\nView All\n[CUISINES](https://www.allrecipes.com/cuisine-a-z-6740455)\nCUISINES\nCuisines\nMexican\nItalian\nChinese\nIndian\nGerman\nGreek\nFilipino\nJapanese\nView All\n[IN THE KITCHEN](https://www.allrecipes.com/kitchen-tips/)\nIN THE KITCHEN\nIn the Kitchen\nTips & Tricks\nOur Favorite Products\nCleaning\nStorage & Organization\nEntertaining\n[NEWS](https://www.allrecipes.com/food-news-trends/)\nNEWS\nNews\nTrends\nRecalls\nCelebrity & Entertainment\nGrocery\nFast Food\nTaste Tests\nView All\n[COMMUNITY](https://www.allrecipes.com/community-6544902)\nCOMMUNITY\nCommunity\nMeet the Allrecipes Allstars\nFeatures\nRecipe Inspiration\n[VIDEO](https://www.allrecipes.com/video)\nVIDEO\n[ABOUT US](https://www.allrecipes.com/about-us-6648102)\nABOUT US\n[GET THE MAGAZINE](#)\nGET THE MAGAZINE\nMagazine\nManage Your Subscription\nGet Help\n[Newsletters](#)\nNewsletters\n[Sweepstakes](/sweepstakes)\nSweepstakes\nHome\nMy Saves\nMy Account\nSave our recipes & more on the MyRecipes app!\n[Download on the App Store](https://www.myrecipes.com/app?regSource=pw5ukz&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRHMBGM_XX_MOD_DSG_FEATR_20260824)\n[Get it on Google Play](https://www.myrecipes.com/app?regSource=pw5ukz&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRHMBGM_XX_MOD_DSG_FEATR_20260824)\nFollow Us\n[Visit Allrecipes's Facebook](https://www.facebook.com/allrecipes)\n[Visit Allrecipes's Instagram](https://www.instagram.com/allrecipes/)\n[Visit Allrecipes's Pinterest](https://www.pinterest.com/allrecipes/)\n[Visit Allrecipes's TikTok](https://www.tiktok.com/@allrecipes)\n[Visit Allrecipes's YouTube](https://www.youtube.com/allrecipes)\n[Visit Allrecipes's Flipboard](https://flipboard.com/@Allrecipes)\n[Visit Allrecipes's Google profile](https://profile.google.com/@allrecipes)\n[DINNER TONIGHT](https://www.allrecipes.com/recipes/17562/dinner/)\nDINNER TONIGHT\n5-Ingredient Dinners\nOne-Pot Meals\nQuick & Easy\n30-Minute Meals\nFamily Dinners\nSoups, Stews & Chili\nComfort Food\nMain Dishes\nSheet Pan Dinners\nView All\n[RECIPES](https://www.allrecipes.com/recipes-a-z-6735880)\nRECIPES\nBreakfast & Brunch\nLunch\nHealthy\nAppetizers & Snacks\nSalads\nSide Dishes\nSoups\nBread\nDrinks\nDesserts\nBudget\nView All\n[INGREDIENTS](https://www.allrecipes.com/ingredients-a-z-6740416)\nINGREDIENTS\nChicken\nBeef\nPork\nSeafood\nPasta\nFruits\nVegetables\nView All\n[OCCASIONS](https://www.allrecipes.com/recipes/85/holidays-and-events/)\nOCCASIONS\nThanksgiving Recipes\nFall Recipes\nChristmas Recipes\nView All\n[CUISINES](https://www.allrecipes.com/cuisine-a-z-6740455)\nCUISINES\nMexican\nItalian\nChinese\nIndian\nGerman\nGreek\nFilipino\nJapanese\nView All\n[IN THE KITCHEN](https://www.allrecipes.com/kitchen-tips/)\nIN THE KITCHEN\nTips & Tricks\nOur Favorite Products\nCleaning\nStorage & Organization\nEntertaining\n[NEWS](https://www.allrecipes.com/food-news-trends/)\nNEWS\nTrends\nRecalls\nCelebrity & Entertainment\nGrocery\nFast Food\nTaste Tests\nView All\n[COMMUNITY](https://www.allrecipes.com/community-6544902)\nCOMMUNITY\nMeet the Allrecipes Allstars\nFeatures\nRecipe Inspiration\n[VIDEO](https://www.allrecipes.com/video)\nVIDEO\n[ABOUT US](/about-us-6648102)\nABOUT US\n[GET THE MAGAZINE](#)\nGET THE MAGAZINE\n[America's #1 Trusted Recipe Resource since 1997](/about-us-6648102)\nAmerica's\n#1 Trusted Recipe Resource\nsince 1997\n[51K Original Recipes](/recipes-a-z-6735880)\n51K\nOriginal Recipes\n[7M+ Ratings & Reviews](/about-us-6648102/#toc-community-guidelines)\n7M+\nRatings & Reviews\n[67M Home Cooks](/about-us-6648102/#toc-the-allrecipes-community)\n67M\nHome Cooks\n[HOLIDAYS AND EVENTS RECIPES 17 Southern Holiday Appetizers Everyone Will Ask You To Bring From New Orleans-inspired pinwheels to classic cheese straws, get the South’s best finger foods in this holiday appetizer collection.](https://www.allrecipes.com/southern-christmas-appetizer-recipes-12132511)\n![Smoked fish dip in a bowl served with assorted crackers.]\n17 Southern Holiday Appetizers Everyone Will Ask You To Bring\n## The Latest\nThe Latest\n[Exterior of an Aldi store with a visible branded logo Aldi Is Releasing Its Most Jaw-Dropping Find Yet—and We’re Stocking up for the Holidays GROCERY 12 MINUTES AGO](https://www.allrecipes.com/new-aldi-specially-selected-keta-salmon-caviar-12361229)\n![Exterior of an Aldi store with a visible branded logo]\nAldi Is Releasing Its Most Jaw-Dropping Find Yet—and We’re Stocking up for the Holidays\n[Blank red soda can with a question mark in front of a yellow burst on a blue lightning bolt background Our Favorite Soda Brand Is Releasing 3 New Canned Mocktails We Can’t Wait To Try GROCERY 1 HOUR AGO](https://www.allrecipes.com/spindrift-new-mocktail-sparkling-waters-12361165)\n![Blank red soda can with a question mark in front of a yellow burst on a blue lightning bolt background]\nOur Favorite Soda Brand Is Releasing 3 New Canned Mocktails We Can’t Wait To Try\n[Nicole McLaughlin in a lime circle over a close-up photo of sugar cookies We Tried 5 Sugar Cookie Mixes—and Only One Can Pass as Homemade TASTE TESTS 2 HOURS AGO](https://www.allrecipes.com/sugar-cookie-mix-taste-test-12364482)\n![Nicole McLaughlin in a lime circle over a close-up photo of sugar cookies]\nWe Tried 5 Sugar Cookie Mixes—and Only One Can Pass as Homemade\n[A tray of assorted snacks including cookies crackers fruits and dips Nabisco Quietly Brought Back a Discontinued Fan-Favorite Snack After 6 Years GROCERY 3 HOURS AGO](https://www.allrecipes.com/nabisco-cheese-nibs-12263276)\n![A tray of assorted snacks including cookies crackers fruits and dips]\nNabisco Quietly Brought Back a Discontinued Fan-Favorite Snack After 6 Years\n[A pot containing a dish of sauted cabbage sausage and vegetables with a wooden spoon Our Most Popular Recipe of 2026 Turns a Budget-Friendly Ingredient Into a Crowd-Pleasing Dinner RECIPE INSPIRATION 4 HOURS AGO](https://www.allrecipes.com/our-most-popular-recipe-2026-12364606)\n![A pot containing a dish of sauted cabbage sausage and vegetables with a wooden spoon]\nOur Most Popular Recipe of 2026 Turns a Budget-Friendly Ingredient Into a Crowd-Pleasing Dinner\n[See More](/food-news-trends/)\nSee More\n[My Recipes Logo](https://www.myrecipes.com/)\nStart Saving These Dishes\nKeep your Allrecipes favorites in MyRecipes for free.\n![Bowl of cowboy soup with vegetables and ground meat served with a side of cornbread]\nCowboy Soup\n90\nRatings\n55 mins\nCOZY SOUP\nSave Recipe\n\"Delicious and easy to make. It was a hit at our family dinner!\"\n—\nKristin\n[View Recipe](https://www.allrecipes.com/cowboy-soup-recipe-8720981)\nView Recipe\nSave Recipe\n![Slice of lasagna on a plate with fork and water glass]\nWorld’s Best Lasagna\n21,055\nRatings\n3 hrs 15 mins\nCROWD PLEASER\nSave Recipe\n\"Better than moms...shhhhh\"\n—\nTerri\n[View Recipe](https://www.allrecipes.com/recipe/23600/worlds-best-lasagna/)\nView Recipe\nSave Recipe\n![A blue plate with two servings of egg casserole, topped with sliced green onions]\nSuper Easy Egg Casserole\n381\nRatings\n35 mins\nBREAKFAST FAVE\nSave Recipe\n\"I added some ground pork and mushrooms. Was very pleased.\"\n—\nConnie\n[View Recipe](https://www.allrecipes.com/recipe/241925/super-easy-egg-casserole/)\nView Recipe\nSave Recipe\n![Skillet dish with chicken topped with melted cheese and herbs surrounded by caramelized onions]\nSkillet French Onion Smothered Chicken\n12\nRatings\n1 hr 5 mins\nDINNER WINNER\nSave Recipe\n\"A delicious recipe that has great comforting flavors.\"\n—\nnicolekrystyn\n[View Recipe](https://www.allrecipes.com/skillet-french-onion-smothered-chicken-recipe-12183400)\nView Recipe\nSave Recipe\n![A serving plate of peanut butter bars with a top chocolate layer]\nPeanut Butter Bars\n3,158\nRatings\n1 hr 25 mins\nDREAMY TREAT\nSave Recipe\n\"I’ve been making these for at least 20 years and this is still the only recipe I’ve used.\"\n—\nLushRoll2387\n[View Recipe](https://www.allrecipes.com/recipe/9999/peanut-butter-bars-i/)\nView Recipe\nSave Recipe\n![Serving of French toast casserole being drizzled with syrup on a plate]\nFrench Toast Casserole\n1,515\nRatings\n1 hr 15 mins\nWEEKEND BREAKFAST\nSave Recipe\n\"I have made this 5 times already! So easy and absolutely delicious!\"\n—\nTamara Price\n[View Recipe](https://www.allrecipes.com/recipe/22389/french-toast-casserole/)\nView Recipe\nSave Recipe\nClick the cards to flip!\n## Trending Now on Allrecipes\nTrending Now on Allrecipes\n[A slice of chocolate magic cake on a plate with a fork topped with powdered sugar RECIPE INSPIRATION Chocolate Magic Cake Is the Easy Holiday Dessert We’ll Be Making All Season Long](https://www.allrecipes.com/chocolate-magic-cake-12267483)\n![A slice of chocolate magic cake on a plate with a fork topped with powdered sugar]\nChocolate Magic Cake Is the Easy Holiday Dessert We’ll Be Making All Season Long\n[A large bowl of ground beef and cabbage with a wooden serving spoon, served with a glass of sparkling water GROUND BEEF RECIPES Our 25 Coziest Ground Beef Dinners To Make This Winter](https://www.allrecipes.com/cozy-winter-ground-beef-dinners-12132418)\n![A large bowl of ground beef and cabbage with a wooden serving spoon, served with a glass of sparkling water]\nOur 25 Coziest Ground Beef Dinners To Make This Winter\n[Oatmeal cookies piled on a plate RECIPE INSPIRATION My Grandma’s 20-Minute Cookie Recipe Is Still the One I Make on Repeat](https://www.allrecipes.com/grandmas-20-minute-cookie-recipe-12275401)\n![Oatmeal cookies piled on a plate]\nMy Grandma’s 20-Minute Cookie Recipe Is Still the One I Make on Repeat\n[A tray of glazed meatballs garnished with herbs on a wooden surface next to a plaid napkin and toothpicks Save Recipe MEATBALL APPETIZER RECIPES Slow Cooker Jezebel Meatballs 3 Ratings](https://www.allrecipes.com/slow-cooker-jezebel-meatballs-recipe-12274745)\n![A tray of glazed meatballs garnished with herbs on a wooden surface next to a plaid napkin and toothpicks]\nSlow Cooker Jezebel Meatballs\n3\nRatings\n[Soups & Stews](https://www.allrecipes.com/recipes/631/everyday-cooking/seasonal/fall/)\n## Soups & Stews\nSoups & Stews\n[Close up view of cheeseburger soup with cheese and green onions in a bowl with a spoonful of soup Save Recipe BEEF SOUP RECIPES Cheeseburger Soup 1,660 Ratings](https://www.allrecipes.com/recipe/13062/cheeseburger-soup-i/)\n![Close up view of cheeseburger soup with cheese and green onions in a bowl with a spoonful of soup]\nCheeseburger Soup\n1,660\nRatings\n[looking at a bowl full of thai coconut soup Save Recipe SOUPS AND STEWS The Best Thai Coconut Soup 1,659 Ratings](https://www.allrecipes.com/recipe/146035/the-best-thai-coconut-soup/)\n![looking at a bowl full of thai coconut soup]\nThe Best Thai Coconut Soup\n1,659\nRatings\n[A pot of beef and cabbage stew with a ladle Save Recipe BEEF Beef and Cabbage Stew 276 Ratings](https://www.allrecipes.com/recipe/229255/beef-and-cabbage-stew/)\n![A pot of beef and cabbage stew with a ladle]\nBeef and Cabbage Stew\n276\nRatings\n[Marry Me Chicken Soup being served out of a Dutch oven. Save Recipe CHICKEN SOUP RECIPES This Marry Me Chicken Soup Is a Bowlful of Pure Love 379 Ratings](https://www.allrecipes.com/marry-me-chicken-soup-recipe-8421914)\n![Marry Me Chicken Soup being served out of a Dutch oven.]\nThis Marry Me Chicken Soup Is a Bowlful of Pure Love\n379\nRatings\n[A bowl of lasagna soup with ricotta cheese and garnished with fresh herbs Save Recipe SOUPS AND STEWS Real Lasagna Soup 67 Ratings](https://www.allrecipes.com/real-lasagna-soup-recipe-7967799)\n![A bowl of lasagna soup with ricotta cheese and garnished with fresh herbs]\nReal Lasagna Soup\n67\nRatings\n[Bowl of creamy soup with bacon, cheese, scallions, and a spoonful lifted from it Save Recipe POTATO SOUP RECIPES Baked Potato Soup 2,379 Ratings](https://www.allrecipes.com/recipe/12997/baked-potato-soup-i/)\n![Bowl of creamy soup with bacon, cheese, scallions, and a spoonful lifted from it]\nBaked Potato Soup\n2,379\nRatings\nWhat would you like to cook?\nSearch the site\nPlease fill out this field.\nPopular Searches\n[Chicken](https://www.allrecipes.com/search?q=Chicken)\nChicken\n[Smoothies](https://www.allrecipes.com/search?q=Smoothies)\nSmoothies\n[Banana Bread](https://www.allrecipes.com/search?q=Banana+Bread)\nBanana Bread\n[Lasagna](https://www.allrecipes.com/search?q=Lasagna)\nLasagna\n[Pancakes](https://www.allrecipes.com/search?q=Pancakes)\nPancakes\n[Meatloaf](https://www.allrecipes.com/search?q=Meatloaf)\nMeatloaf\n[Cookies](https://www.allrecipes.com/search?q=Cookies)\nCookies\n[Chili](https://www.allrecipes.com/search?q=Chili)\nChili\n## HOME OF THE HOME COOK HOME OF THE HOME COOK\nHOME OF THE HOME COOK\nWe know our community (that’s you!) is the key ingredient that sets us apart.\n[LEARN MORE](/about-us-6648102)\nLEARN MORE\n[featured home cook Jack Farrell](https://www.allrecipes.com/cook/23620615)\n![featured home cook Jack Farrell]\n[Eggplant Parmesan Casserole](https://www.allrecipes.com/recipe/235794/eggplant-parmesan-casserole/)\nEggplant Parmesan Casserole\n\"Fantastic! Next time [I'll add] oregano and Italian seasoning, just to tweak to my personal taste. The recipe as written was delicious.\"\n[JACK FARRELL, JOINED 2018](https://www.allrecipes.com/cook/23620615)\nJACK FARRELL, JOINED 2018\n[featured home cook jeanette1978](https://www.allrecipes.com/cook/10778625)\n![featured home cook jeanette1978]\n[Puerto Rican Breakfast Custard](https://www.allrecipes.com/recipe/155379/puerto-rican-breakfast-custard/)\nPuerto Rican Breakfast Custard\n\"Really good and almost exactly what I grew up with in my Puerto Rican household. The light taste of the coconut milk really puts this over the top.\"\n[JEANETTE1978, MARYLAND, JOINED 2013](https://www.allrecipes.com/cook/10778625)\nJEANETTE1978, MARYLAND, JOINED 2013\n[featured home cook Stephanie Noble-Johnson](https://www.allrecipes.com/cook/stepkj)\n![featured home cook Stephanie Noble-Johnson]\n[Monkey Bread from Scratch](https://www.allrecipes.com/recipe/272308/monkey-bread-from-scratch/)\nMonkey Bread from Scratch\n\"This recipe makes a large batch of deliciousness! I like how I am able to make the bread in one day without having to keep the dough in the refrigerator overnight.\"\n[STEPHANIE NOBLE-JOHNSON, GEORGIA, JOINED 2016](https://www.allrecipes.com/cook/stepkj)\nSTEPHANIE NOBLE-JOHNSON, GEORGIA, JOINED 2016\n[Allrecipes Allstar Jennifer Baker](https://www.allrecipes.com/cook/jrbaker)\n![Allrecipes Allstar Jennifer Baker]\n[Bang Bang Salmon](https://www.allrecipes.com/bang-bang-salmon-recipe-8748368)\nBang Bang Salmon\n\"I loved this! It was a hit with the creamy sauce, and the cucumber, avocado salad was amazing.\"\n[JENNIFER BAKER★, NORTH CAROLINA, JOINED 2001](https://www.allrecipes.com/cook/jrbaker)\nJENNIFER BAKER★, NORTH CAROLINA, JOINED 2001\n[featured home cook Jeff Cesta](https://www.allrecipes.com/cook/4294733)\n![featured home cook Jeff Cesta]\n[Easy Apple Crisp with Oat Topping](https://www.allrecipes.com/recipe/229088/apple-crisp-with-oat-topping/)\nEasy Apple Crisp with Oat Topping\n\"Making it for the third time in 3 weeks—it's that good!\n[JEFF CESTA, WASHINGTON, JOINED 2009](https://www.allrecipes.com/cook/4294733)\nJEFF CESTA, WASHINGTON, JOINED 2009\n[Visit Allrecipes's Facebook](https://www.facebook.com/allrecipes)\n[Visit Allrecipes's Instagram](https://www.instagram.com/allrecipes/)\n[Visit Allrecipes's Pinterest](https://www.pinterest.com/allrecipes/)\n[Visit Allrecipes's TikTok](https://www.tiktok.com/@allrecipes)\n[Visit Allrecipes's YouTube](https://www.youtube.com/allrecipes)\n## OUR PEOPLE OUR PEOPLE\nOUR PEOPLE\nTesting, tasting, editing, and tasting again—our food pros are dedicated to showcasing the best of what you, our home cook heroes, are doing in your kitchens.\n[EDITORIAL LEADERSHIP](https://www.allrecipes.com/about-us-6648102#toc-meet-the-leadership-team)\nEDITORIAL LEADERSHIP\n[Rebecca Longshore](https://www.allrecipes.com/about-us-6648102#toc-rebecca-longshore)\n![Rebecca Longshore]\n[Ashley](https://www.allrecipes.com/about-us-6648102#toc-ashley-kappel)\n![Ashley]\n[Diana](https://www.allrecipes.com/about-us-6648102#toc-diana-moutsopoulos)\n![Diana]\n[Ariel](https://www.allrecipes.com/about-us-6648102#toc-ariel-knutson)\n![Ariel]\n[Victoria Heydt](https://www.allrecipes.com/about-us-6648102#toc-victoria-heydt)\n![Victoria Heydt]\n[Eric](https://www.allrecipes.com/about-us-6648102#toc-eric-handelsman)\n![Eric]\n[ON SOCIAL](https://www.allrecipes.com/video)\nON SOCIAL\n[Nicole McLaughlin headshot](https://www.allrecipes.com/author/nicole-mclaughlin/)\n![Nicole McLaughlin headshot]\n[Black-and-white photo of Natalie Gravois in a teal circle](https://www.allrecipes.com/natalie-gravois-11693443)\n![Black-and-white photo of Natalie Gravois in a teal circle]\n[Chef John](https://www.allrecipes.com/author/chef-john/)\n![Chef John]\n[ALLSTARS](https://www.allrecipes.com/allstars-8661275)\nALLSTARS\n[Black-and-white photo of Allstar Janelle in an orange circle](https://www.allrecipes.com/janelle-nichole-11756276)\n![Black-and-white photo of Allstar Janelle in an orange circle]\n[Black-and-white photo of Allstar Alex in an orange circle](https://www.allrecipes.com/alexander-roberts-11756224)\n![Black-and-white photo of Allstar Alex in an orange circle]\n[Black-and-white photo of Allstar Yoly in an orange circle](https://www.allrecipes.com/yolanda-gutierrez-7113606)\n![Black-and-white photo of Allstar Yoly in an orange circle]\n[a whimsical over the top scene of all the holiday cookies and gingerbread](https://www.allrecipes.com/recipes/841/holidays-and-events/christmas/desserts/christmas-cookies/)\n![a whimsical over the top scene of all the holiday cookies and gingerbread]\n[Cookies! Cookies! Cookies!](https://www.allrecipes.com/recipes/841/holidays-and-events/christmas/desserts/christmas-cookies/)\nCookies! Cookies! Cookies!\n[Grinch crinkle cookies with heart sprinkles on a plate Save Recipe CHRISTMAS COOKIE RECIPES Grinch Christmas Cookies 5 Ratings](https://www.allrecipes.com/grinch-christmas-cookies-recipe-12184458)\n![Grinch crinkle cookies with heart sprinkles on a plate]\nGrinch Christmas Cookies\n5\nRatings\n[bird's eye view of a grid of sticky toffee thumbprint cookies Save Recipe THUMBPRINT COOKIE RECIPES Sticky Toffee Pudding Thumbprints](https://www.allrecipes.com/sticky-toffee-pudding-thumbprints-recipe-8781774)\n![bird's eye view of a grid of sticky toffee thumbprint cookies]\nSticky Toffee Pudding Thumbprints\n[Candy cane-shaped cookies with sugar topping on plate. Save Recipe CHRISTMAS COOKIE RECIPES Christmas Candy Cane Cookies 123 Ratings](https://www.allrecipes.com/recipe/24443/candy-cane-cookies-iii/)\n",
+                "truncation": {
+                  "reason": null,
+                  "truncated": false
+                },
+                "url": "https://www.allrecipes.com/"
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 40668
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": true,
+              "fact_checks": [],
+              "original_task": "List 3 recommended dinner recipes in the Allrecipes Dinners section.",
+              "requirements": [
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "name",
+                    "group": "g1",
+                    "id": "c1",
+                    "object": "dinner recipe",
+                    "operator": "present",
+                    "quantity": 3,
+                    "source": "List 3 recommended dinner recipes",
+                    "value": null
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "category",
+                    "group": "g1",
+                    "id": "c2",
+                    "object": "dinner recipe",
+                    "operator": "equal",
+                    "quantity": 3,
+                    "source": "dinner recipes",
+                    "value": "dinner"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "section",
+                    "group": "g1",
+                    "id": "c3",
+                    "object": "dinner recipe",
+                    "operator": "equal",
+                    "quantity": 3,
+                    "source": "in the Allrecipes Dinners section",
+                    "value": "Allrecipes Dinners"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                }
+              ],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [
+              {
+                "literal_observed": false,
+                "reason": "literal_presence_does_not_prove_task_constraint",
+                "status": "unverified",
+                "value": "3"
+              }
+            ],
+            "constraints_verified": false,
+            "contract_complete": false,
+            "contract_issues": [
+              "recommended — ambiguous whether it imposes a verifiable 'recommended' status/filter on the recipes or is merely request phrasing; no enforceable requirement derived"
+            ],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": null,
+            "invalid_calls": 0,
+            "last_effect_status": null,
+            "navigations_used": 1,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": null,
+            "page_evidence_count": 0,
+            "page_url": null,
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 1,
+            "recovery": {
+              "category": null,
+              "max_same_state_retries": 1,
+              "next": "none",
+              "remaining_operations": 99
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 99,
+            "round_trips_used": 1,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": null,
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": null,
+              "result_scope_generation": 0,
+              "result_status": null,
+              "sort_evidence": null,
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 0
+            },
+            "sequence": 1,
+            "stale_recovery_count": 0,
+            "status": "ready",
+            "submission_stage": null,
+            "submission_status": null,
+            "surface": null,
+            "task_evidence_hint": null,
+            "verification_usage": {
+              "completion_tokens": 2227,
+              "missing_usage": 0,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "990de018-7bda-47a8-8534-69d03aeebd6d",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "71e996d5-b0ac-4569-bfcf-e6b4bd9b2bb1",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 918,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "continuation": {
+            "base_observation_id": 1,
+            "delta_fallback_reason": null,
+            "generation": 4,
+            "kind": "observe_delta",
+            "next_arguments": {
+              "delta_from_observation_id": 1,
+              "mode": "interactive",
+              "projection": "semantic_v1",
+              "session_id": "session-000001a274e5e4ec-0000000000000001"
+            },
+            "next_tool": "browser_observe",
+            "snapshot_kind": "full",
+            "source": "post_observe"
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "diagnostic_reasons": [
+              "preview_truncated",
+              "target_missing"
+            ],
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "document_generation": 1,
+            "page_epoch": 1,
+            "recovery": {
+              "elapsed_ms": 585,
+              "error": null,
+              "gap": "target_missing",
+              "host_read_requests": 1,
+              "outcome": "recovered",
+              "plan": "body_text",
+              "returned_bytes": 22393,
+              "scope": "one_bounded_read_only_plan_per_observation",
+              "skipped_reason": null,
+              "stabilized": false
+            },
+            "semantic_coverage": "recovered",
+            "semantic_reason": "page_body_text_recovered",
+            "state": "ready",
+            "targeted_dom_fallback_used": false
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-1",
+          "result": {
+            "capability_id": "navigate",
+            "output": {
+              "completed": true,
+              "final_url": "https://www.allrecipes.com/",
+              "post_observe": {
+                "delivery": {
+                  "full_mode_flag": "--full-observe-output",
+                  "mode": "compact",
+                  "omitted_duplicated_state_fields": [
+                    "llm_representation",
+                    "markdown",
+                    "selector_map",
+                    "nodes",
+                    "ax_nodes",
+                    "screenshot",
+                    "tabs",
+                    "url",
+                    "title",
+                    "page_info",
+                    "browser_errors"
+                  ],
+                  "projection_version": "browser-use-model-observation/v1alpha3"
+                },
+                "generation": 4,
+                "model": {
+                  "body_text_recovered": true,
+                  "budget": {
+                    "estimated_tokens": 1714,
+                    "estimated_total_bytes": 5163,
+                    "host_enriched": true,
+                    "max_characters": 8000,
+                    "max_tokens": 1800,
+                    "omitted": {
+                      "attributes": 361,
+                      "budget_nodes": 288,
+                      "decorative_svg_nodes": 102,
+                      "non_content_nodes": 28,
+                      "selector_details": 74,
+                      "visual_regions": 207
+                    },
+                    "reserved_transport_bytes": 4096,
+                    "serialized_bytes": 1067,
+                    "truncated": true
+                  },
+                  "capture": {
+                    "accessibility": "success",
+                    "dom": "success",
+                    "incomplete": false,
+                    "navigation_or_tree_changed": true,
+                    "screenshot": "skipped",
+                    "stale_action_guard": "latest_observation_and_generation_required; navigation_invalidates_element_ids"
+                  },
+                  "generation": 4,
+                  "mode": "interactive",
+                  "observation_id": 1,
+                  "projection_version": "browser-use-model-observation/v1alpha3",
+                  "snapshot_kind": "full",
+                  "text": "​\n[SKIP TO CONTENT](#main)\nSKIP TO CONTENT\n[Visit Allrecipes' homepage](/)\nAllrecipes\nSearch\nPlease fill out this field.\nSearch the site\nPlease fill out this field.\n[Newsletters](#)\nNewsletters\n[Sweepstakes](/sweepstakes)\nSweepstakes\nHome\nMy Saves\nMy Account\n[Get the MyRecipes app](https://www.myrecipes.com/app?regSource=vm7pic&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRNAVBR_XX_MOD_DSG_FEATR_20260824)\n[Visit Allrecipes' homepage](/)\nAllrecipes\nSearch\nPlease fill out this field.\n[DINNER TONIGHT](https://www.allrecipes.com/recipes/17562/dinner/)\nDINNER TONIGHT\nDinner Tonight\n5-Ingredient Dinners\nOne-Pot Meals\nQuick & Easy\n30-Minute Meals\nFamily Dinners\nSoups, Stews & Chili\nComfort Food\nMain Dishes\nSheet Pan Dinners\nView All\n[RECIPES](https://www.allrecipes.com/recipes-a-z-6735880)\nRECIPES\nRecipes\nBreakfast & Brunch\nLunch\nHealthy\nAppetizers & Snacks\nSalads\nSide Dishes\nSoups\nBread\nDrinks\nDesserts\nBudget\nView All\n[INGREDIENTS](https://www.allrecipes.com/ingredients-a-z-6740416)\nINGREDIENTS\nIngredients\nChicken\nBeef\nPork\nSeafood\nPasta\nFruits\nVegetables\nView All\n[OCCASIONS](https://www.allrecipes.com/recipes/85/holidays-and-events/)\nOCCASIONS\nOccasions\nChristmas Recipes\nNew Year's Recipes\nWinter Recipes\nView All\n[CUISINES](https://www.allrecipes.com/cuisine-a-z-6740455)\nCUISINES\nCuisines\nMexican\nItalian\nChinese\nIndian\nGerman\nGreek\nFilipino\nJapanese\nView All\n[IN THE KITCHEN](https://www.allrecipes.com/kitchen-tips/)\nIN THE KITCHEN\nIn the Kitche",
+                  "title": "Allrecipes | Recipes, How-Tos, Videos and More",
+                  "url": "https://www.allrecipes.com/",
+                  "visual_regions": [
+                    {
+                      "bounds": {
+                        "height": 43.0,
+                        "width": 231.015625,
+                        "x": 616.9921875,
+                        "y": 2630.1875
+                      },
+                      "frame_id": "C347902751E22ACC0F7D6C7A5FA59AA9",
+                      "kind": "suspected_occlusion",
+                      "reason": "interactive_bounds_are_covered_or_propagated",
+                      "target_id": "C347902751E22ACC0F7D6C7A5FA59AA9"
+                    }
+                  ]
+                },
+                "observation_id": 1,
+                "state": {
+                  "budget": {
+                    "delivered_characters": 117510,
+                    "estimated_tokens": 29378,
+                    "max_ax_nodes": 600,
+                    "max_characters": 120000,
+                    "max_nodes": 800,
+                    "max_tokens": 30000,
+                    "truncation_reason": "max_characters"
+                  },
+                  "capture_versions": {
+                    "after": {
+                      "cache_generation": 3,
+                      "dom_tree_version": 48,
+                      "frame_tree_version": 18,
+                      "lifecycle_event_count": 40,
+                      "navigation_version": 1,
+                      "session_count": 1,
+                      "target_count": 2
+                    },
+                    "before": {
+                      "cache_generation": 3,
+                      "dom_tree_version": 3,
+                      "frame_tree_version": 13,
+                      "lifecycle_event_count": 29,
+                      "navigation_version": 1,
+                      "session_count": 1,
+                      "target_count": 2
+                    }
+                  },
+                  "captured_at_ms": 1797257555729,
+                  "compatibility_version": "browser-use-dom/v1alpha3",
+                  "generation": 4,
+                  "navigation_or_tree_changed_during_capture": true,
+                  "observation_incomplete": false,
+                  "truncated": true
+                }
+              },
+              "post_observe_error": null,
+              "ready_state": "interactive",
+              "requested_url": "https://www.allrecipes.com/",
+              "timed_out": false,
+              "timeout_ms": 5000,
+              "title": "Allrecipes | Recipes, How-Tos, Videos and More",
+              "wait_until": "interactive"
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "full_observation_count": 1,
+            "model_estimated_tokens": 1291,
+            "model_projection_bytes": 1067,
+            "omitted_attributes": 361,
+            "omitted_budget_nodes": 288,
+            "omitted_decorative_svg_nodes": 102,
+            "omitted_non_content_nodes": 28,
+            "omitted_selector_details": 74,
+            "omitted_visual_regions": 207,
+            "raw_result_bytes": 793908,
+            "request_bytes": 354,
+            "result_bytes": 793908,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 2667.241666
+          },
+          "session_id": "session-000001a274e5e4ec-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": null,
+            "mcp_wall_ms": 2670.353458,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 623,
+              "mcp_arguments": 64,
+              "service_request": 354,
+              "structured_before_telemetry": 3651
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 3.0734999999999997,
+            "server_retry_count": 0,
+            "service_ms": 2667.245291,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_navigate_1_662ae85a",
+      "type": "tool_end"
+    },
+    {
+      "text": "The homepage loaded. I see \"DINN",
+      "type": "thinking"
+    },
+    {
+      "text": "ER TONIGHT\" navigation link poin",
+      "type": "thinking"
+    },
+    {
+      "text": "ting to https://www.allrecipes.c",
+      "type": "thinking"
+    },
+    {
+      "text": "om/recipes/17562/dinner/. The ta",
+      "type": "thinking"
+    },
+    {
+      "text": "sk asks for the \"Allrecipes Dinn",
+      "type": "thinking"
+    },
+    {
+      "text": "ers section\" - that's likely the",
+      "type": "thinking"
+    },
+    {
+      "text": " dinner page. Let me navigate th",
+      "type": "thinking"
+    },
+    {
+      "text": "ere.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 1.52,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 15203
+    },
+    {
+      "arguments": "{\"url\": \"https://www.allrecipes.com/recipes/17562/dinner/\", \"wait_until\": \"interactive\"}",
+      "name": "browser_v2_navigate",
+      "tool_call_id": "browser_v2_navigate_2_0e95c336",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_navigate",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_navigate_2_0e95c336",
+            "calls": {
+              "attempted": 2,
+              "dispatched": 2,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 2
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "e2ab0499-8b28-4ac4-b0fd-79a4b78e3ae5",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "069260a3-1d8e-4bee-a093-36666d2261d4",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "513b5edd-a72e-4d8d-9333-0ae53fd4aa94",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_navigate_2_0e95c336",
+                "characters": 19913,
+                "complete": true,
+                "delivered_characters": 19913,
+                "document_id": null,
+                "evidence_id": "page_text-b92d714c1efa1bd5",
+                "observation_id": 2,
+                "pointer": null,
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a274e5e4ec-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "​\n[SKIP TO CONTENT](#main)\nSKIP TO CONTENT\n[Visit Allrecipes' homepage](/)\nAllrecipes\nSearch\nPlease fill out this field.\nSearch the site\nPlease fill out this field.\n[Newsletters](#)\nNewsletters\n[Sweepstakes](/sweepstakes)\nSweepstakes\nHome\nMy Saves\nMy Account\n[Get the MyRecipes app](https://www.myrecipes.com/app?regSource=vm7pic&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRNAVBR_XX_MOD_DSG_FEATR_20260824)\n[Visit Allrecipes' homepage](/)\nAllrecipes\nSearch\nPlease fill out this field.\n[DINNER TONIGHT](https://www.allrecipes.com/recipes/17562/dinner/)\nDINNER TONIGHT\nDinner Tonight\n5-Ingredient Dinners\nOne-Pot Meals\nQuick & Easy\n30-Minute Meals\nFamily Dinners\nSoups, Stews & Chili\nComfort Food\nMain Dishes\nSheet Pan Dinners\nView All\n[RECIPES](https://www.allrecipes.com/recipes-a-z-6735880)\nRECIPES\nRecipes\nBreakfast & Brunch\nLunch\nHealthy\nAppetizers & Snacks\nSalads\nSide Dishes\nSoups\nBread\nDrinks\nDesserts\nBudget\nView All\n[INGREDIENTS](https://www.allrecipes.com/ingredients-a-z-6740416)\nINGREDIENTS\nIngredients\nChicken\nBeef\nPork\nSeafood\nPasta\nFruits\nVegetables\nView All\n[OCCASIONS](https://www.allrecipes.com/recipes/85/holidays-and-events/)\nOCCASIONS\nOccasions\nChristmas Recipes\nNew Year's Recipes\nWinter Recipes\nView All\n[CUISINES](https://www.allrecipes.com/cuisine-a-z-6740455)\nCUISINES\nCuisines\nMexican\nItalian\nChinese\nIndian\nGerman\nGreek\nFilipino\nJapanese\nView All\n[IN THE KITCHEN](https://www.allrecipes.com/kitchen-tips/)\nIN THE KITCHEN\nIn the Kitchen\nTips & Tricks\nOur Favorite Products\nCleaning\nStorage & Organization\nEntertaining\n[NEWS](https://www.allrecipes.com/food-news-trends/)\nNEWS\nNews\nTrends\nRecalls\nCelebrity & Entertainment\nGrocery\nFast Food\nTaste Tests\nView All\n[COMMUNITY](https://www.allrecipes.com/community-6544902)\nCOMMUNITY\nCommunity\nMeet the Allrecipes Allstars\nFeatures\nRecipe Inspiration\n[VIDEO](https://www.allrecipes.com/video)\nVIDEO\n[ABOUT US](https://www.allrecipes.com/about-us-6648102)\nABOUT US\n[GET THE MAGAZINE](#)\nGET THE MAGAZINE\nMagazine\nManage Your Subscription\nGet Help\n[Newsletters](#)\nNewsletters\n[Sweepstakes](/sweepstakes)\nSweepstakes\nHome\nMy Saves\nMy Account\nSave our recipes & more on the MyRecipes app!\n[Download on the App Store](https://www.myrecipes.com/app?regSource=pw5ukz&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRHMBGM_XX_MOD_DSG_FEATR_20260824)\n[Get it on Google Play](https://www.myrecipes.com/app?regSource=pw5ukz&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRHMBGM_XX_MOD_DSG_FEATR_20260824)\nFollow Us\n[Visit Allrecipes's Facebook](https://www.facebook.com/allrecipes)\n[Visit Allrecipes's Instagram](https://www.instagram.com/allrecipes/)\n[Visit Allrecipes's Pinterest](https://www.pinterest.com/allrecipes/)\n[Visit Allrecipes's TikTok](https://www.tiktok.com/@allrecipes)\n[Visit Allrecipes's YouTube](https://www.youtube.com/allrecipes)\n[Visit Allrecipes's Flipboard](https://flipboard.com/@Allrecipes)\n[Visit Allrecipes's Google profile](https://profile.google.com/@allrecipes)\n[DINNER TONIGHT](https://www.allrecipes.com/recipes/17562/dinner/)\nDINNER TONIGHT\n5-Ingredient Dinners\nOne-Pot Meals\nQuick & Easy\n30-Minute Meals\nFamily Dinners\nSoups, Stews & Chili\nComfort Food\nMain Dishes\nSheet Pan Dinners\nView All\n[RECIPES](https://www.allrecipes.com/recipes-a-z-6735880)\nRECIPES\nBreakfast & Brunch\nLunch\nHealthy\nAppetizers & Snacks\nSalads\nSide Dishes\nSoups\nBread\nDrinks\nDesserts\nBudget\nView All\n[INGREDIENTS](https://www.allrecipes.com/ingredients-a-z-6740416)\nINGREDIENTS\nChicken\nBeef\nPork\nSeafood\nPasta\nFruits\nVegetables\nView All\n[OCCASIONS](https://www.allrecipes.com/recipes/85/holidays-and-events/)\nOCCASIONS\nThanksgiving Recipes\nFall Recipes\nChristmas Recipes\nView All\n[CUISINES](https://www.allrecipes.com/cuisine-a-z-6740455)\nCUISINES\nMexican\nItalian\nChinese\nIndian\nGerman\nGreek\nFilipino\nJapanese\nView All\n[IN THE KITCHEN](https://www.allrecipes.com/kitchen-tips/)\nIN THE KITCHEN\nTips & Tricks\nOur Favorite Products\nCleaning\nStorage & Organization\nEntertaining\n[NEWS](https://www.allrecipes.com/food-news-trends/)\nNEWS\nTrends\nRecalls\nCelebrity & Entertainment\nGrocery\nFast Food\nTaste Tests\nView All\n[COMMUNITY](https://www.allrecipes.com/community-6544902)\nCOMMUNITY\nMeet the Allrecipes Allstars\nFeatures\nRecipe Inspiration\n[VIDEO](https://www.allrecipes.com/video)\nVIDEO\n[ABOUT US](/about-us-6648102)\nABOUT US\n[GET THE MAGAZINE](#)\nGET THE MAGAZINE\n![a sliced chicken breast on a bed of rice]\n[RECIPES](https://www.allrecipes.com/recipes/)\nRECIPES\n# Dinner Recipes\nDinner Recipes\nWhat's for dinner? Take the work out of searching for an answer to this question with these popular 5-star dinner recipes.\n[QUICK AND EASY DINNERS FOR ONE](https://www.allrecipes.com/recipes/15054/everyday-cooking/cooking-for-one/quick-and-easy/)\nQUICK AND EASY DINNERS FOR ONE\n[COOKING FOR TWO](https://www.allrecipes.com/recipes/476/everyday-cooking/cooking-for-two/)\nCOOKING FOR TWO\n[SHEET PAN DINNERS](https://www.allrecipes.com/recipes/22992/everyday-cooking/sheet-pan-dinners/)\nSHEET PAN DINNERS\n[SLOW COOKER MAIN DISHES](https://www.allrecipes.com/recipes/17253/everyday-cooking/slow-cooker/main-dishes/)\nSLOW COOKER MAIN DISHES\n[VEGETARIAN MAIN DISHES](https://www.allrecipes.com/recipes/265/everyday-cooking/vegetarian/main-dishes/)\nVEGETARIAN MAIN DISHES\n[HEALTHY MAIN DISHES](https://www.allrecipes.com/recipes/1320/healthy-recipes/main-dishes/)\nHEALTHY MAIN DISHES\n[MAIN DISHES](https://www.allrecipes.com/recipes/80/main-dish/)\nMAIN DISHES\n[MEATLOAF](https://www.allrecipes.com/recipes/256/main-dish/meatloaf/)\nMEATLOAF\n[PASTA MAIN DISHES](https://www.allrecipes.com/recipes/17245/main-dish/pasta/)\nPASTA MAIN DISHES\n[PORK CHOPS](https://www.allrecipes.com/recipes/674/main-dish/pork/pork-chops/)\nPORK CHOPS\n[MAIN DISH SALADS](https://www.allrecipes.com/recipes/260/main-dish/salads/)\nMAIN DISH SALADS\n[BEEF STEAKS](https://www.allrecipes.com/recipes/475/meat-and-poultry/beef/steaks/)\nBEEF STEAKS\n[BAKED AND ROASTED CHICKEN](https://www.allrecipes.com/recipes/664/meat-and-poultry/chicken/baked-and-roasted/)\nBAKED AND ROASTED CHICKEN\n[SIDE DISHES](https://www.allrecipes.com/recipes/81/side-dish/)\nSIDE DISHES\n[View All](#)\nView\n## What's For Dinner?\nWhat's For Dinner?\n[Quesabirria tacos on blue platter garnished with onions and cilantro next to a bowl with sauce DINNER The 5 Best Easy Beef Taco Recipes We're Making on Repeat](https://www.allrecipes.com/best-easy-beef-taco-recipes-11802847)\n![Quesabirria tacos on blue platter garnished with onions and cilantro next to a bowl with sauce]\nThe 5 Best Easy Beef Taco Recipes We're Making on Repeat\n[A bowl of cheesy potato soup garnished with green onions and shredded cheese 5 Easy Make-Ahead Dinner Recipes for Busy Weeks](https://www.allrecipes.com/make-ahead-dinner-recipes-for-busy-weeks-11801928)\n![A bowl of cheesy potato soup garnished with green onions and shredded cheese]\n5 Easy Make-Ahead Dinner Recipes for Busy Weeks\n[overhead closeup of tacos baked on a sheet pan 20 Monday Night Dinner Recipes You'll Come Back to Again and Again](https://www.allrecipes.com/monday-night-dinner-recipes-11785445)\n![overhead closeup of tacos baked on a sheet pan]\n20 Monday Night Dinner Recipes You'll Come Back to Again and Again\n[looking down at a few spicy garlic lime chicken breasts with one fully sliced 29 Seriously Delicious Chicken Breast Recipes](https://www.allrecipes.com/gallery/best-chicken-breast-recipes/)\n![looking down at a few spicy garlic lime chicken breasts with one fully sliced]\n29 Seriously Delicious Chicken Breast Recipes\n[Creamy cheesy hashbrown casserole topped with crushed crackers. 14 Casseroles You Didn’t Know You Could Make in a Slow Cooker](https://www.allrecipes.com/slow-cooker-casseroles-12132407)\n![Creamy cheesy hashbrown casserole topped with crushed crackers.]\n14 Casseroles You Didn’t Know You Could Make in a Slow Cooker\n## Explore Dinner Recipes\nExplore Dinner Recipes\n[A bubbleup pizza casserole in a baking dish topped with pepperoni black olives and green pepper with a portion served on a plate CASSEROLE RECIPES 11 Hearty Casseroles You Can Make With 5 Ingredients or Less](https://www.allrecipes.com/hearty-five-ingredient-or-less-casserole-recipes-12296794)\n![A bubbleup pizza casserole in a baking dish topped with pepperoni black olives and green pepper with a portion served on a plate]\n11 Hearty Casseroles You Can Make With 5 Ingredients or Less\n[closeup of a serving of short ribs with carrot chunks and a rich-looking sauce served over mashed potatoes and garnished with fresh thyme COOKING FOR TWO 20 Easy Sunday Suppers for Two](https://www.allrecipes.com/sunday-suppers-for-two-12243771)\n![closeup of a serving of short ribs with carrot chunks and a rich-looking sauce served over mashed potatoes and garnished with fresh thyme]\n20 Easy Sunday Suppers for Two\n[Bowl of chili garnished with green onions shredded cheese and tortilla pieces accompanied by a Dr Pepper can on the side Save Recipe BEEF CHILI RECIPES Dr Pepper Chili 5 Ratings](https://www.allrecipes.com/dr-pepper-chili-recipe-12228799)\n![Bowl of chili garnished with green onions shredded cheese and tortilla pieces accompanied by a Dr Pepper can on the side]\nDr Pepper Chili\n5\nRatings\nWhat would you like to cook?\nSearch the site\nPlease fill out this field.\nPopular Searches\n[Chicken](https://www.allrecipes.com/search?q=Chicken)\nChicken\n[Smoothies](https://www.allrecipes.com/search?q=Smoothies)\nSmoothies\n[Banana Bread](https://www.allrecipes.com/search?q=Banana+Bread)\nBanana Bread\n[Lasagna](https://www.allrecipes.com/search?q=Lasagna)\nLasagna\n[Pancakes](https://www.allrecipes.com/search?q=Pancakes)\nPancakes\n[Meatloaf](https://www.allrecipes.com/search?q=Meatloaf)\nMeatloaf\n[Cookies](https://www.allrecipes.com/search?q=Cookies)\nCookies\n[Chili](https://www.allrecipes.com/search?q=Chili)\nChili\n[Nicole McLaughlin posing with a stack of casserole dishes over a photo of lasagna QUICK AND EASY 5 Dump-and-Bake 9x13 Dinners To Get You Through the Week](https://www.allrecipes.com/9x13-dump-and-go-dinners-12206707)\n![Nicole McLaughlin posing with a stack of casserole dishes over a photo of lasagna]\n5 Dump-and-Bake 9x13 Dinners To Get You Through the Week\n[Nicole McLaughlin posing with a bag of groceries over a photo of chicken spaghetti BUDGET COOKING RECIPES 3 Easy Dinner Recipes To Make With $50 Worth of Groceries](https://www.allrecipes.com/1-bag-groceries-3-dinners-12194957)\n![Nicole McLaughlin posing with a bag of groceries over a photo of chicken spaghetti]\n3 Easy Dinner Recipes To Make With $50 Worth of Groceries\n[Baked Stuffed Mushroom Pasta Bake topped with golden breadcrumbs and parsley in a green baking dish and on a plate MAIN DISHES 20 Cheesy Baked Pasta Dinners for Chilly Fall Nights](https://www.allrecipes.com/baked-fall-pasta-recipes-12178110)\n![Baked Stuffed Mushroom Pasta Bake topped with golden breadcrumbs and parsley in a green baking dish and on a plate]\n20 Cheesy Baked Pasta Dinners for Chilly Fall Nights\n[six can tortilla soup QUICK AND EASY 18 Dump Dinners You’ll Want to Make This Fall](https://www.allrecipes.com/fall-dump-dinner-recipes-12183416)\n![six can tortilla soup]\n18 Dump Dinners You’ll Want to Make This Fall\n[Marry Me Chicken Soup being served out of a Dutch oven. GROCERY 5 Easy Dinner Recipes To Make With a $5 Costco Rotisserie Chicken](https://www.allrecipes.com/easy-costco-rotisserie-chicken-dinners-12132382)\n![Marry Me Chicken Soup being served out of a Dutch oven.]\n5 Easy Dinner Recipes To Make With a $5 Costco Rotisserie Chicken\n[Nicole McLaughlin holding various grocery products in a blue circle over a photo of swim queso chicken QUICK AND EASY MAIN DISHES 5 Shortcut Dinners That Taste Like You Made Everything From Scratch](https://www.allrecipes.com/shortcut-dinners-taste-homemade-12181401)\n![Nicole McLaughlin holding various grocery products in a blue circle over a photo of swim queso chicken]\n5 Shortcut Dinners That Taste Like You Made Everything From Scratch\n[Easy Oven Pulled Pork Save Recipe PULLED PORK Easy Oven Pulled Pork 5 Ratings](https://www.allrecipes.com/recipe/285153/easy-oven-pulled-pork/)\n![Easy Oven Pulled Pork]\nEasy Oven Pulled Pork\n5\nRatings\n[Hearty Ground Beef Chili Save Recipe BEEF CHILI RECIPES Hearty Ground Beef Chili 7 Ratings](https://www.allrecipes.com/recipe/273990/hearty-ground-beef-chili/)\n![Hearty Ground Beef Chili]\nHearty Ground Beef Chili\n7\nRatings\n[Easy and Delicious Chicken and Rice Casserole Save Recipe RICE Easy and Delicious Chicken and Rice Casserole 540 Ratings](https://www.allrecipes.com/recipe/8895/easy-and-delicious-chicken-and-rice-casserole/)\n![Easy and Delicious Chicken and Rice Casserole]\nEasy and Delicious Chicken and Rice Casserole\n540\nRatings\n[Save Recipe CHICKEN BREAST Easy Cola Chicken 56 Ratings](https://www.allrecipes.com/recipe/99593/easy-cola-chicken/)\nEasy Cola Chicken\n56\nRatings\n[top-down view of a pan of paella with chicken, rabbit, saffron rice, and peas, garnished with chopped scallions Save Recipe PAELLA RECIPES Authentic Paella Valenciana 50 Ratings](https://www.allrecipes.com/recipe/73337/authentic-paella-valenciana/)\n![top-down view of a pan of paella with chicken, rabbit, saffron rice, and peas, garnished with chopped scallions]\nAuthentic Paella Valenciana\n50\nRatings\n[A bowl of vegetable soup with pasta on a blue plate with a spoon and bread slices nearby Save Recipe BEEF SOUP RECIPES This Busy Day Soup Only Takes 5 Minutes To Prep 7 Ratings](https://www.allrecipes.com/busy-day-soup-recipe-12128314)\n![A bowl of vegetable soup with pasta on a blue plate with a spoon and bread slices nearby]\nThis Busy Day Soup Only Takes 5 Minutes To Prep\n7\nRatings\n[A skillet spanakopita chicken pot pie with a portion removed revealing the filling Save Recipe CHICKEN POT PIE RECIPES Skillet Spanakopita Chicken Pot Pie 3 Ratings](https://www.allrecipes.com/skillet-spanakopita-chicken-pot-pie-recipe-12155222)\n![A skillet spanakopita chicken pot pie with a portion removed revealing the filling]\nSkillet Spanakopita Chicken Pot Pie\n3\nRatings\n[A plate of chicken noodle soup casserole with a fork featuring ingredients like pasta chicken and vegetables Save Recipe CHICKEN Chicken Noodle Soup Casserole 10 Ratings](https://www.allrecipes.com/chicken-noodle-soup-casserole-recipe-12128036)\n![A plate of chicken noodle soup casserole with a fork featuring ingredients like pasta chicken and vegetables]\nChicken Noodle Soup Casserole\n10\nRatings\n[Skillet of roasted chicken thighs and potatoes garnished with fresh herbs Save Recipe CHICKEN One-Pan Salt and Vinegar Chicken and Potatoes 1 Rating](https://www.allrecipes.com/one-pan-salt-and-vinegar-chicken-and-potatoes-recipe-12137449)\n![Skillet of roasted chicken thighs and potatoes garnished with fresh herbs]\nOne-Pan Salt and Vinegar Chicken and Potatoes\n1\nRating\n[A baked stuffed pepper casserole being served with a wooden spoon Save Recipe GROUND BEEF Stuffed Pepper Casserole 21 Ratings](https://www.allrecipes.com/stuffed-pepper-casserole-recipe-7372944)\n![A baked stuffed pepper casserole being served with a wooden spoon]\nStuffed Pepper Casserole\n21\nRatings\n[Scoop of Chicken Cobbler on a green plate next to a baking dish Save Recipe CHICKEN This TikTok Chicken Cobbler is Seriously Impressive 517 Ratings](https://www.allrecipes.com/chicken-cobbler-recipe-7966464)\n![Scoop of Chicken Cobbler on a green plate next to a baking dish]\nThis TikTok Chicken Cobbler is Seriously Impressive\n517\nRatings\n[overhead view of beef stroganoff and noodles on periwinkle napkin ONE-POT MEAL RECIPES 13 Dump Dinners You Can Make With 5 Ingredients (Or Fewer)](https://www.allrecipes.com/five-ingredient-dump-dinners-12132391)\n![overhead view of beef stroganoff and noodles on periwinkle napkin]\n13 Dump Dinners You Can Make With 5 Ingredients (Or Fewer)\n[A bowl of ham and beans, topped with chopped parsley and served with cornbread Save Recipe GREAT NORTHERN BEANS Ham and Beans 511 Ratings](https://www.allrecipes.com/recipe/21403/ham-and-beans/)\n![A bowl of ham and beans, topped with chopped parsley and served with cornbread]\nHam and Beans\n511\nRatings\n[a bowl of boilermaker tailgate chili, topped with corn chips and cheddar cheese Save Recipe BEEF CHILI RECIPES Boilermaker Tailgate Chili 8,308 Ratings](https://www.allrecipes.com/recipe/78299/boilermaker-tailgate-chili/)\n![a bowl of boilermaker tailgate chili, topped with corn chips and cheddar cheese]\nBoilermaker Tailgate Chili\n8,308\nRatings\n[Baked lobster tails garnished with herbs and lemon slices. Save Recipe LOBSTER Baked Lobster Tails 47 Ratings](https://www.allrecipes.com/recipe/282923/baked-lobster-tails/)\n![Baked lobster tails garnished with herbs and lemon slices.]\nBaked Lobster Tails\n47\nRatings\n[a high angle view of a plate of the best tuna noodle casserole with the casserole dish sitting nearby CASSEROLE RECIPES 22 Cheap Vintage Recipes That Have Stood the Test of Time](https://www.allrecipes.com/cheap-vintage-recipes-12132392)\n![a high angle view of a plate of the best tuna noodle casserole with the casserole dish sitting nearby]\n22 Cheap Vintage Recipes That Have Stood the Test of Time\n[Grilled pork chop with marinade on a plate Save Recipe MARINADE RECIPES Best Pork Chop Marinade 230 Ratings](https://www.allrecipes.com/recipe/234059/best-pork-chop-marinade/)\n![Grilled pork chop with marinade on a plate]\nBest Pork Chop Marinade\n230\nRatings\n[beef and barley soup in a white bowl, with sliced bread on the side Save Recipe BARLEY SOUP RECIPES Slow Cooker Beef Barley Soup 243 Ratings](https://www.allrecipes.com/recipe/16454/slow-cooker-beef-barley-soup/)\n![beef and barley soup in a white bowl, with sliced bread on the side]\nSlow Cooker Beef Barley Soup\n243\nRatings\n[a close up, overhead view of no peek chicken just out of the oven. CASSEROLE RECIPES 7 Cozy Casseroles You Can Make Without Browning the Meat First](https://www.allrecipes.com/casseroles-that-start-with-uncooked-meat-12150037)\n![a close up, overhead view of no peek chicken just out of the oven.]\n7 Cozy Casseroles You Can Make Without Browning the Meat First\n[A bowl with beef tips in gravy served over mashed potatoes garnished with herbs 5 INGREDIENT MAIN DISHES 14 Easy 5-Ingredient Dinners for Sunday Night](https://www.allrecipes.com/5-ingredient-sunday-dinners-12066383)\n![A bowl with beef tips in gravy served over mashed potatoes garnished with herbs]\n14 Easy 5-Ingredient Dinners for Sunday Night\n[looking down at a bowl of cream of mushroom chicken ONE-POT MEAL RECIPES 20 One-Pot Dinners With Leftovers You’ll Actually Want to Eat](https://www.allrecipes.com/one-pot-dinners-best-leftovers-12141259)\n![looking down at a bowl of cream of mushroom chicken]\n20 One-Pot Dinners With Leftovers You’ll Actually Want to Eat\n[Chicken casserole topped with cheese and bacon MAIN DISHES 20 Crowd-Pleasing 9x13 Casseroles To Make This Fall](https://www.allrecipes.com/9x13-fall-casserole-recipes-12132428)\n![Chicken casserole topped with cheese and bacon]\n20 Crowd-Pleasing 9x13 Casseroles To Make This Fall\n[Slow Cooker Chicken and Gravy garnished with fresh herbs and served over white rice on a plate with a fork FALL 20 Hearty 3-Step Dinners To Make All Season Long](https://www.allrecipes.com/three-step-fall-dinner-recipes-12132381)\n![Slow Cooker Chicken and Gravy garnished with fresh herbs and served over white rice on a plate with a fork]\n20 Hearty 3-Step Dinners To Make All Season Long\n[A bowl of acorn squash soup with cream swirl garnish on top accompanied by a golden spoon on the side SOUP RECIPES 13 Creamy Fall Soup Recipes You’ll Want To Make All Season](https://www.allrecipes.com/13-creamy-fall-soup-recipes-12120172)\n",
+                "truncation": {
+                  "reason": null,
+                  "truncated": false
+                },
+                "url": "https://www.allrecipes.com/recipes/17562/dinner/"
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 40668
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": true,
+              "fact_checks": [],
+              "original_task": "List 3 recommended dinner recipes in the Allrecipes Dinners section.",
+              "requirements": [
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "name",
+                    "group": "g1",
+                    "id": "c1",
+                    "object": "dinner recipe",
+                    "operator": "present",
+                    "quantity": 3,
+                    "source": "List 3 recommended dinner recipes",
+                    "value": null
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "category",
+                    "group": "g1",
+                    "id": "c2",
+                    "object": "dinner recipe",
+                    "operator": "equal",
+                    "quantity": 3,
+                    "source": "dinner recipes",
+                    "value": "dinner"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "section",
+                    "group": "g1",
+                    "id": "c3",
+                    "object": "dinner recipe",
+                    "operator": "equal",
+                    "quantity": 3,
+                    "source": "in the Allrecipes Dinners section",
+                    "value": "Allrecipes Dinners"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                }
+              ],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [
+              {
+                "literal_observed": false,
+                "reason": "literal_presence_does_not_prove_task_constraint",
+                "status": "unverified",
+                "value": "3"
+              }
+            ],
+            "constraints_verified": false,
+            "contract_complete": false,
+            "contract_issues": [
+              "recommended — ambiguous whether it imposes a verifiable 'recommended' status/filter on the recipes or is merely request phrasing; no enforceable requirement derived"
+            ],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": null,
+            "invalid_calls": 0,
+            "last_effect_status": null,
+            "navigations_used": 2,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": null,
+            "page_evidence_count": 0,
+            "page_url": null,
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 2,
+            "recovery": {
+              "category": null,
+              "max_same_state_retries": 1,
+              "next": "none",
+              "remaining_operations": 98
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 98,
+            "round_trips_used": 2,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": null,
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": null,
+              "result_scope_generation": 0,
+              "result_status": null,
+              "sort_evidence": null,
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 0
+            },
+            "sequence": 2,
+            "stale_recovery_count": 0,
+            "status": "ready",
+            "submission_stage": null,
+            "submission_status": null,
+            "surface": null,
+            "task_evidence_hint": null,
+            "verification_usage": {
+              "completion_tokens": 2227,
+              "missing_usage": 0,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "990de018-7bda-47a8-8534-69d03aeebd6d",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "71e996d5-b0ac-4569-bfcf-e6b4bd9b2bb1",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 918,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "continuation": {
+            "base_observation_id": 2,
+            "delta_fallback_reason": null,
+            "generation": 18,
+            "kind": "observe_delta",
+            "next_arguments": {
+              "delta_from_observation_id": 2,
+              "mode": "interactive",
+              "projection": "semantic_v1",
+              "session_id": "session-000001a274e5e4ec-0000000000000001"
+            },
+            "next_tool": "browser_observe",
+            "snapshot_kind": "full",
+            "source": "post_observe"
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "diagnostic_reasons": [
+              "preview_truncated",
+              "target_missing"
+            ],
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "document_generation": 2,
+            "page_epoch": 2,
+            "recovery": {
+              "elapsed_ms": 480,
+              "error": null,
+              "gap": "target_missing",
+              "host_read_requests": 1,
+              "outcome": "recovered",
+              "plan": "body_text",
+              "returned_bytes": 22329,
+              "scope": "one_bounded_read_only_plan_per_observation",
+              "skipped_reason": null,
+              "stabilized": false
+            },
+            "semantic_coverage": "recovered",
+            "semantic_reason": "page_body_text_recovered",
+            "state": "ready",
+            "targeted_dom_fallback_used": false
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-3",
+          "result": {
+            "capability_id": "navigate",
+            "output": {
+              "completed": false,
+              "final_url": "https://www.allrecipes.com/recipes/17562/dinner/",
+              "post_observe": {
+                "delivery": {
+                  "full_mode_flag": "--full-observe-output",
+                  "mode": "compact",
+                  "omitted_duplicated_state_fields": [
+                    "llm_representation",
+                    "markdown",
+                    "selector_map",
+                    "nodes",
+                    "ax_nodes",
+                    "screenshot",
+                    "tabs",
+                    "url",
+                    "title",
+                    "page_info",
+                    "browser_errors"
+                  ],
+                  "projection_version": "browser-use-model-observation/v1alpha3"
+                },
+                "generation": 18,
+                "model": {
+                  "body_text_recovered": true,
+                  "budget": {
+                    "estimated_tokens": 1709,
+                    "estimated_total_bytes": 5524,
+                    "host_enriched": true,
+                    "max_characters": 8000,
+                    "max_tokens": 1800,
+                    "omitted": {
+                      "attributes": 346,
+                      "budget_nodes": 276,
+                      "decorative_svg_nodes": 106,
+                      "errors": 11,
+                      "non_content_nodes": 39,
+                      "selector_details": 79,
+                      "visual_regions": 190
+                    },
+                    "reserved_transport_bytes": 4096,
+                    "serialized_bytes": 1428,
+                    "truncated": true
+                  },
+                  "capture": {
+                    "accessibility": "success",
+                    "dom": "success",
+                    "incomplete": false,
+                    "navigation_or_tree_changed": true,
+                    "screenshot": "skipped",
+                    "stale_action_guard": "latest_observation_and_generation_required; navigation_invalidates_element_ids"
+                  },
+                  "errors": [
+                    {
+                      "code": "AX_CAPTURE_FAILED",
+                      "count": 1,
+                      "effect_certainty": "not_attempted",
+                      "first_seen_at_ms": 1797257567459,
+                      "last_seen_at_ms": 1797257567459,
+                      "phase": "capture_accessibility",
+                      "recovery": "fresh_observe_or_visual_fallback",
+                      "retryability": "refresh_observation",
+                      "root_cause": "AX 80B2: target not found: B28DBD7894AB79834E95D0D61A9A80B2"
+                    }
+                  ],
+                  "generation": 18,
+                  "mode": "interactive",
+                  "observation_id": 2,
+                  "projection_version": "browser-use-model-observation/v1alpha3",
+                  "snapshot_kind": "full",
+                  "supersedes_observation_id": 1,
+                  "text": "​\n[SKIP TO CONTENT](#main)\nSKIP TO CONTENT\n[Visit Allrecipes' homepage](/)\nAllrecipes\nSearch\nPlease fill out this field.\nSearch the site\nPlease fill out this field.\n[Newsletters](#)\nNewsletters\n[Sweepstakes](/sweepstakes)\nSweepstakes\nHome\nMy Saves\nMy Account\n[Get the MyRecipes app](https://www.myrecipes.com/app?regSource=vm7pic&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRNAVBR_XX_MOD_DSG_FEATR_20260824)\n[Visit Allrecipes' homepage](/)\nAllrecipes\nSearch\nPlease fill out this field.\n[DINNER TONIGHT](https://www.allrecipes.com/recipes/17562/dinner/)\nDINNER TONIGHT\nDinner Tonight\n5-Ingredient Dinners\nOne-Pot Meals\nQuick & Easy\n30-Minute Meals\nFamily Dinners\nSoups, Stews & Chili\nComfort Food\nMain Dishes\nSheet Pan Dinners\nView All\n[RECIPES](https://www.allrecipes.com/recipes-a-z-6735880)\nRECIPES\nRecipes\nBreakfast & Brunch\nLunch\nHealthy\nAppetizers & Snacks\nSalads\nSide Dishes\nSoups\nBread\nDrinks\nDesserts\nBudget\nView All\n[INGREDIENTS](https://www.allrecipes.com/ingredients-a-z-6740416)\nINGREDIENTS\nIngredients\nChicken\nBeef\nPork\nSeafood\nPasta\nFruits\nVegetables\nView All\n[OCCASIONS](https://www.all",
+                  "title": "Dinner Recipes",
+                  "url": "https://www.allrecipes.com/recipes/17562/dinner/",
+                  "visual_regions": [
+                    {
+                      "bounds": {
+                        "height": 16.0,
+                        "width": 24.0,
+                        "x": 1148.0,
+                        "y": 90.796875
+                      },
+                      "frame_id": "C347902751E22ACC0F7D6C7A5FA59AA9",
+                      "kind": "suspected_occlusion",
+                      "reason": "interactive_bounds_are_covered_or_propagated",
+                      "target_id": "C347902751E22ACC0F7D6C7A5FA59AA9"
+                    }
+                  ]
+                },
+                "observation_id": 2,
+                "state": {
+                  "budget": {
+                    "delivered_characters": 119362,
+                    "estimated_tokens": 29841,
+                    "max_ax_nodes": 600,
+                    "max_characters": 120000,
+                    "max_nodes": 800,
+                    "max_tokens": 30000,
+                    "truncation_reason": "max_characters"
+                  },
+                  "capture_versions": {
+                    "after": {
+                      "cache_generation": 17,
+                      "dom_tree_version": 204,
+                      "frame_tree_version": 82,
+                      "lifecycle_event_count": 61,
+                      "navigation_version": 1,
+                      "session_count": 4,
+                      "target_count": 5
+                    },
+                    "before": {
+                      "cache_generation": 5,
+                      "dom_tree_version": 204,
+                      "frame_tree_version": 82,
+                      "lifecycle_event_count": 61,
+                      "navigation_version": 1,
+                      "session_count": 4,
+                      "target_count": 5
+                    }
+                  },
+                  "captured_at_ms": 1797257567459,
+                  "compatibility_version": "browser-use-dom/v1alpha3",
+                  "generation": 18,
+                  "navigation_or_tree_changed_during_capture": true,
+                  "observation_incomplete": false,
+                  "truncated": true
+                }
+              },
+              "post_observe_error": null,
+              "ready_state": "complete",
+              "requested_url": "https://www.allrecipes.com/recipes/17562/dinner/",
+              "timed_out": true,
+              "timeout_ms": 5000,
+              "title": "Dinner Recipes",
+              "wait_until": "interactive"
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "full_observation_count": 1,
+            "model_error_group_count": 1,
+            "model_estimated_tokens": 1381,
+            "model_projection_bytes": 1428,
+            "omitted_attributes": 346,
+            "omitted_budget_nodes": 276,
+            "omitted_decorative_svg_nodes": 106,
+            "omitted_errors": 11,
+            "omitted_non_content_nodes": 39,
+            "omitted_selector_details": 79,
+            "omitted_visual_regions": 190,
+            "raw_result_bytes": 823163,
+            "request_bytes": 375,
+            "result_bytes": 823163,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 5511.923042
+          },
+          "session_id": "session-000001a274e5e4ec-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": 5630,
+            "mcp_wall_ms": 5515.107583,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 624,
+              "mcp_arguments": 85,
+              "service_request": 375,
+              "structured_before_telemetry": 4074
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 3.164625,
+            "server_retry_count": 0,
+            "service_ms": 5511.925875,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_navigate_2_0e95c336",
+      "type": "tool_end"
+    },
+    {
+      "text": "I'm on the Dinner Recipes page. ",
+      "type": "thinking"
+    },
+    {
+      "text": "The post_observe shows navigatio",
+      "type": "thinking"
+    },
+    {
+      "text": "n menu, but the body text was tr",
+      "type": "thinking"
+    },
+    {
+      "text": "uncated before showing the recip",
+      "type": "thinking"
+    },
+    {
+      "text": "e listings. I need to observe th",
+      "type": "thinking"
+    },
+    {
+      "text": "e page to see the dinner recipe ",
+      "type": "thinking"
+    },
+    {
+      "text": "cards. Let me do an observe with",
+      "type": "thinking"
+    },
+    {
+      "text": " focus on recipe content, or scr",
+      "type": "thinking"
+    },
+    {
+      "text": "oll down. Let me do a delta obse",
+      "type": "thinking"
+    },
+    {
+      "text": "rve.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 1.83,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 18251
+    },
+    {
+      "text": "I'm on the Dinners section page. The post-observe text was truncated at the navigation. Let me observe the page content for the recipe listings.",
+      "type": "assistant_delta"
+    },
+    {
+      "arguments": "{\"session_id\": \"session-000001a274e5e4ec-0000000000000001\"}",
+      "name": "browser_v2_observe",
+      "tool_call_id": "browser_v2_observe_3_5d24d107",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_observe",
+      "ok": true,
+      "result": {
+        "data": {
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_observe_3_5d24d107",
+            "calls": {
+              "attempted": 3,
+              "dispatched": 3,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 3
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "e2ab0499-8b28-4ac4-b0fd-79a4b78e3ae5",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "069260a3-1d8e-4bee-a093-36666d2261d4",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "513b5edd-a72e-4d8d-9333-0ae53fd4aa94",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "c79a852c-923e-4182-accd-fe0c4a39c417",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": true,
+              "fact_checks": [],
+              "original_task": "List 3 recommended dinner recipes in the Allrecipes Dinners section.",
+              "requirements": [
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "name",
+                    "group": "g1",
+                    "id": "c1",
+                    "object": "dinner recipe",
+                    "operator": "present",
+                    "quantity": 3,
+                    "source": "List 3 recommended dinner recipes",
+                    "value": null
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "category",
+                    "group": "g1",
+                    "id": "c2",
+                    "object": "dinner recipe",
+                    "operator": "equal",
+                    "quantity": 3,
+                    "source": "dinner recipes",
+                    "value": "dinner"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "section",
+                    "group": "g1",
+                    "id": "c3",
+                    "object": "dinner recipe",
+                    "operator": "equal",
+                    "quantity": 3,
+                    "source": "in the Allrecipes Dinners section",
+                    "value": "Allrecipes Dinners"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                }
+              ],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [
+              {
+                "literal_observed": false,
+                "reason": "literal_presence_does_not_prove_task_constraint",
+                "status": "unverified",
+                "value": "3"
+              }
+            ],
+            "constraints_verified": false,
+            "contract_complete": false,
+            "contract_issues": [
+              "recommended — ambiguous whether it imposes a verifiable 'recommended' status/filter on the recipes or is merely request phrasing; no enforceable requirement derived"
+            ],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": null,
+            "invalid_calls": 0,
+            "last_effect_status": null,
+            "navigations_used": 2,
+            "no_progress_streak": 0,
+            "observes_used": 1,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": null,
+            "page_evidence_count": 0,
+            "page_url": null,
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 2,
+            "recovery": {
+              "category": null,
+              "max_same_state_retries": 1,
+              "next": "none",
+              "remaining_operations": 97
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 97,
+            "round_trips_used": 3,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": null,
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": null,
+              "result_scope_generation": 0,
+              "result_status": null,
+              "sort_evidence": null,
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 0
+            },
+            "sequence": 3,
+            "stale_recovery_count": 0,
+            "status": "ready",
+            "submission_stage": null,
+            "submission_status": null,
+            "surface": null,
+            "task_evidence_hint": null,
+            "verification_usage": {
+              "completion_tokens": 2227,
+              "missing_usage": 0,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "990de018-7bda-47a8-8534-69d03aeebd6d",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "71e996d5-b0ac-4569-bfcf-e6b4bd9b2bb1",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 918,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "continuation": {
+            "base_observation_id": 2,
+            "delta_fallback_reason": null,
+            "generation": 18,
+            "kind": "observe_delta",
+            "next_arguments": {
+              "delta_from_observation_id": 2,
+              "mode": "interactive",
+              "projection": "semantic_v1",
+              "session_id": "session-000001a274e5e4ec-0000000000000001"
+            },
+            "next_tool": "browser_observe",
+            "snapshot_kind": "full",
+            "source": "post_observe"
+          },
+          "host_policy": {
+            "cached": true,
+            "diagnostic_reasons": [
+              "preview_truncated",
+              "target_missing"
+            ],
+            "document_generation": 2,
+            "duplicate_suppressed": true,
+            "next_action": "use_cached_observation_or_browser_v2_capability_find_elements",
+            "page_epoch": 2,
+            "reason": "page_unchanged_since_last_observe",
+            "recovery": {
+              "elapsed_ms": 480,
+              "error": null,
+              "gap": "target_missing",
+              "host_read_requests": 1,
+              "outcome": "recovered",
+              "plan": "body_text",
+              "returned_bytes": 22329,
+              "scope": "one_bounded_read_only_plan_per_observation",
+              "skipped_reason": null,
+              "stabilized": false
+            },
+            "semantic_coverage": "recovered",
+            "semantic_reason": "page_body_text_recovered",
+            "state": "ready",
+            "targeted_dom_fallback_used": false
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-3",
+          "result": {
+            "capability_id": "observe",
+            "output": {
+              "cached": true,
+              "generation": null,
+              "mode": null,
+              "observation_id": null,
+              "snapshot_kind": null,
+              "title": "Dinner Recipes",
+              "unchanged": true,
+              "url": null
+            }
+          },
+          "session_id": "session-000001a274e5e4ec-0000000000000001"
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_observe_3_5d24d107",
+      "type": "tool_end"
+    },
+    {
+      "text": "The page is unchanged since last",
+      "type": "thinking"
+    },
+    {
+      "text": " observe. The text I got from na",
+      "type": "thinking"
+    },
+    {
+      "text": "vigate was truncated at the top ",
+      "type": "thinking"
+    },
+    {
+      "text": "nav. I need the actual recipe li",
+      "type": "thinking"
+    },
+    {
+      "text": "st content. Let me use browser_v",
+      "type": "thinking"
+    },
+    {
+      "text": "2_run with page_markdown or sear",
+      "type": "thinking"
+    },
+    {
+      "text": "ch_page to find recipe links. Ac",
+      "type": "thinking"
+    },
+    {
+      "text": "tually, let me use find_text to ",
+      "type": "thinking"
+    },
+    {
+      "text": "scroll to content, or use search",
+      "type": "thinking"
+    },
+    {
+      "text": "_page for \"Dinner Recipes\". Bett",
+      "type": "thinking"
+    },
+    {
+      "text": "er: use run with page_markdown t",
+      "type": "thinking"
+    },
+    {
+      "text": "o get full page text (bounded). ",
+      "type": "thinking"
+    },
+    {
+      "text": "Or use find_elements for recipe ",
+      "type": "thinking"
+    },
+    {
+      "text": "card links.\n\nLet me use run with",
+      "type": "thinking"
+    },
+    {
+      "text": " find_elements targeting the rec",
+      "type": "thinking"
+    },
+    {
+      "text": "ipe card links. Allrecipes recip",
+      "type": "thinking"
+    },
+    {
+      "text": "e cards typically have links wit",
+      "type": "thinking"
+    },
+    {
+      "text": "h class like \"comp mntl-card-lis",
+      "type": "thinking"
+    },
+    {
+      "text": "t-card--extendable\" but I should",
+      "type": "thinking"
+    },
+    {
+      "text": "n't guess selectors too much. Al",
+      "type": "thinking"
+    },
+    {
+      "text": "ternatively page_markdown gives ",
+      "type": "thinking"
+    },
+    {
+      "text": "bounded prose content which woul",
+      "type": "thinking"
+    },
+    {
+      "text": "d list recipes.\n\nLet me do run w",
+      "type": "thinking"
+    },
+    {
+      "text": "ith page_markdown.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 2.0,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 20046
+    },
+    {
+      "text": "The page state is cached from the previous observe. Let me get the page content via page_markdown to see the recipe listings.",
+      "type": "assistant_delta"
+    },
+    {
+      "arguments": "{\"batch\": {\"actions\": [{\"page_markdown\": {}}]}, \"session_id\": \"session-000001a274e5e4ec-0000000000000001\"}",
+      "name": "browser_v2_run",
+      "tool_call_id": "browser_v2_run_4_8338dd0d",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_run",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_run_4_8338dd0d",
+            "calls": {
+              "attempted": 4,
+              "dispatched": 4,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 4
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "e2ab0499-8b28-4ac4-b0fd-79a4b78e3ae5",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "069260a3-1d8e-4bee-a093-36666d2261d4",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "513b5edd-a72e-4d8d-9333-0ae53fd4aa94",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "c79a852c-923e-4182-accd-fe0c4a39c417",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "9b31aa35-a773-4ae4-b7b3-52bb6634be64",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_run_4_8338dd0d",
+                "characters": 19913,
+                "complete": true,
+                "delivered_characters": 19913,
+                "document_id": null,
+                "evidence_id": "page_text-a02c57dd1d15c093",
+                "observation_id": null,
+                "pointer": null,
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a274e5e4ec-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "​\n[SKIP TO CONTENT](#main)\nSKIP TO CONTENT\n[Visit Allrecipes' homepage](/)\nAllrecipes\nSearch\nPlease fill out this field.\nSearch the site\nPlease fill out this field.\n[Newsletters](#)\nNewsletters\n[Sweepstakes](/sweepstakes)\nSweepstakes\nHome\nMy Saves\nMy Account\n[Get the MyRecipes app](https://www.myrecipes.com/app?regSource=vm7pic&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRNAVBR_XX_MOD_DSG_FEATR_20260824)\n[Visit Allrecipes' homepage](/)\nAllrecipes\nSearch\nPlease fill out this field.\n[DINNER TONIGHT](https://www.allrecipes.com/recipes/17562/dinner/)\nDINNER TONIGHT\nDinner Tonight\n5-Ingredient Dinners\nOne-Pot Meals\nQuick & Easy\n30-Minute Meals\nFamily Dinners\nSoups, Stews & Chili\nComfort Food\nMain Dishes\nSheet Pan Dinners\nView All\n[RECIPES](https://www.allrecipes.com/recipes-a-z-6735880)\nRECIPES\nRecipes\nBreakfast & Brunch\nLunch\nHealthy\nAppetizers & Snacks\nSalads\nSide Dishes\nSoups\nBread\nDrinks\nDesserts\nBudget\nView All\n[INGREDIENTS](https://www.allrecipes.com/ingredients-a-z-6740416)\nINGREDIENTS\nIngredients\nChicken\nBeef\nPork\nSeafood\nPasta\nFruits\nVegetables\nView All\n[OCCASIONS](https://www.allrecipes.com/recipes/85/holidays-and-events/)\nOCCASIONS\nOccasions\nChristmas Recipes\nNew Year's Recipes\nWinter Recipes\nView All\n[CUISINES](https://www.allrecipes.com/cuisine-a-z-6740455)\nCUISINES\nCuisines\nMexican\nItalian\nChinese\nIndian\nGerman\nGreek\nFilipino\nJapanese\nView All\n[IN THE KITCHEN](https://www.allrecipes.com/kitchen-tips/)\nIN THE KITCHEN\nIn the Kitchen\nTips & Tricks\nOur Favorite Products\nCleaning\nStorage & Organization\nEntertaining\n[NEWS](https://www.allrecipes.com/food-news-trends/)\nNEWS\nNews\nTrends\nRecalls\nCelebrity & Entertainment\nGrocery\nFast Food\nTaste Tests\nView All\n[COMMUNITY](https://www.allrecipes.com/community-6544902)\nCOMMUNITY\nCommunity\nMeet the Allrecipes Allstars\nFeatures\nRecipe Inspiration\n[VIDEO](https://www.allrecipes.com/video)\nVIDEO\n[ABOUT US](https://www.allrecipes.com/about-us-6648102)\nABOUT US\n[GET THE MAGAZINE](#)\nGET THE MAGAZINE\nMagazine\nManage Your Subscription\nGet Help\n[Newsletters](#)\nNewsletters\n[Sweepstakes](/sweepstakes)\nSweepstakes\nHome\nMy Saves\nMy Account\nSave our recipes & more on the MyRecipes app!\n[Download on the App Store](https://www.myrecipes.com/app?regSource=pw5ukz&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRHMBGM_XX_MOD_DSG_FEATR_20260824)\n[Get it on Google Play](https://www.myrecipes.com/app?regSource=pw5ukz&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRHMBGM_XX_MOD_DSG_FEATR_20260824)\nFollow Us\n[Visit Allrecipes's Facebook](https://www.facebook.com/allrecipes)\n[Visit Allrecipes's Instagram](https://www.instagram.com/allrecipes/)\n[Visit Allrecipes's Pinterest](https://www.pinterest.com/allrecipes/)\n[Visit Allrecipes's TikTok](https://www.tiktok.com/@allrecipes)\n[Visit Allrecipes's YouTube](https://www.youtube.com/allrecipes)\n[Visit Allrecipes's Flipboard](https://flipboard.com/@Allrecipes)\n[Visit Allrecipes's Google profile](https://profile.google.com/@allrecipes)\n[DINNER TONIGHT](https://www.allrecipes.com/recipes/17562/dinner/)\nDINNER TONIGHT\n5-Ingredient Dinners\nOne-Pot Meals\nQuick & Easy\n30-Minute Meals\nFamily Dinners\nSoups, Stews & Chili\nComfort Food\nMain Dishes\nSheet Pan Dinners\nView All\n[RECIPES](https://www.allrecipes.com/recipes-a-z-6735880)\nRECIPES\nBreakfast & Brunch\nLunch\nHealthy\nAppetizers & Snacks\nSalads\nSide Dishes\nSoups\nBread\nDrinks\nDesserts\nBudget\nView All\n[INGREDIENTS](https://www.allrecipes.com/ingredients-a-z-6740416)\nINGREDIENTS\nChicken\nBeef\nPork\nSeafood\nPasta\nFruits\nVegetables\nView All\n[OCCASIONS](https://www.allrecipes.com/recipes/85/holidays-and-events/)\nOCCASIONS\nThanksgiving Recipes\nFall Recipes\nChristmas Recipes\nView All\n[CUISINES](https://www.allrecipes.com/cuisine-a-z-6740455)\nCUISINES\nMexican\nItalian\nChinese\nIndian\nGerman\nGreek\nFilipino\nJapanese\nView All\n[IN THE KITCHEN](https://www.allrecipes.com/kitchen-tips/)\nIN THE KITCHEN\nTips & Tricks\nOur Favorite Products\nCleaning\nStorage & Organization\nEntertaining\n[NEWS](https://www.allrecipes.com/food-news-trends/)\nNEWS\nTrends\nRecalls\nCelebrity & Entertainment\nGrocery\nFast Food\nTaste Tests\nView All\n[COMMUNITY](https://www.allrecipes.com/community-6544902)\nCOMMUNITY\nMeet the Allrecipes Allstars\nFeatures\nRecipe Inspiration\n[VIDEO](https://www.allrecipes.com/video)\nVIDEO\n[ABOUT US](/about-us-6648102)\nABOUT US\n[GET THE MAGAZINE](#)\nGET THE MAGAZINE\n![a sliced chicken breast on a bed of rice]\n[RECIPES](https://www.allrecipes.com/recipes/)\nRECIPES\n# Dinner Recipes\nDinner Recipes\nWhat's for dinner? Take the work out of searching for an answer to this question with these popular 5-star dinner recipes.\n[QUICK AND EASY DINNERS FOR ONE](https://www.allrecipes.com/recipes/15054/everyday-cooking/cooking-for-one/quick-and-easy/)\nQUICK AND EASY DINNERS FOR ONE\n[COOKING FOR TWO](https://www.allrecipes.com/recipes/476/everyday-cooking/cooking-for-two/)\nCOOKING FOR TWO\n[SHEET PAN DINNERS](https://www.allrecipes.com/recipes/22992/everyday-cooking/sheet-pan-dinners/)\nSHEET PAN DINNERS\n[SLOW COOKER MAIN DISHES](https://www.allrecipes.com/recipes/17253/everyday-cooking/slow-cooker/main-dishes/)\nSLOW COOKER MAIN DISHES\n[VEGETARIAN MAIN DISHES](https://www.allrecipes.com/recipes/265/everyday-cooking/vegetarian/main-dishes/)\nVEGETARIAN MAIN DISHES\n[HEALTHY MAIN DISHES](https://www.allrecipes.com/recipes/1320/healthy-recipes/main-dishes/)\nHEALTHY MAIN DISHES\n[MAIN DISHES](https://www.allrecipes.com/recipes/80/main-dish/)\nMAIN DISHES\n[MEATLOAF](https://www.allrecipes.com/recipes/256/main-dish/meatloaf/)\nMEATLOAF\n[PASTA MAIN DISHES](https://www.allrecipes.com/recipes/17245/main-dish/pasta/)\nPASTA MAIN DISHES\n[PORK CHOPS](https://www.allrecipes.com/recipes/674/main-dish/pork/pork-chops/)\nPORK CHOPS\n[MAIN DISH SALADS](https://www.allrecipes.com/recipes/260/main-dish/salads/)\nMAIN DISH SALADS\n[BEEF STEAKS](https://www.allrecipes.com/recipes/475/meat-and-poultry/beef/steaks/)\nBEEF STEAKS\n[BAKED AND ROASTED CHICKEN](https://www.allrecipes.com/recipes/664/meat-and-poultry/chicken/baked-and-roasted/)\nBAKED AND ROASTED CHICKEN\n[SIDE DISHES](https://www.allrecipes.com/recipes/81/side-dish/)\nSIDE DISHES\n[View All](#)\nView\n## What's For Dinner?\nWhat's For Dinner?\n[Quesabirria tacos on blue platter garnished with onions and cilantro next to a bowl with sauce DINNER The 5 Best Easy Beef Taco Recipes We're Making on Repeat](https://www.allrecipes.com/best-easy-beef-taco-recipes-11802847)\n![Quesabirria tacos on blue platter garnished with onions and cilantro next to a bowl with sauce]\nThe 5 Best Easy Beef Taco Recipes We're Making on Repeat\n[A bowl of cheesy potato soup garnished with green onions and shredded cheese 5 Easy Make-Ahead Dinner Recipes for Busy Weeks](https://www.allrecipes.com/make-ahead-dinner-recipes-for-busy-weeks-11801928)\n![A bowl of cheesy potato soup garnished with green onions and shredded cheese]\n5 Easy Make-Ahead Dinner Recipes for Busy Weeks\n[overhead closeup of tacos baked on a sheet pan 20 Monday Night Dinner Recipes You'll Come Back to Again and Again](https://www.allrecipes.com/monday-night-dinner-recipes-11785445)\n![overhead closeup of tacos baked on a sheet pan]\n20 Monday Night Dinner Recipes You'll Come Back to Again and Again\n[looking down at a few spicy garlic lime chicken breasts with one fully sliced 29 Seriously Delicious Chicken Breast Recipes](https://www.allrecipes.com/gallery/best-chicken-breast-recipes/)\n![looking down at a few spicy garlic lime chicken breasts with one fully sliced]\n29 Seriously Delicious Chicken Breast Recipes\n[Creamy cheesy hashbrown casserole topped with crushed crackers. 14 Casseroles You Didn’t Know You Could Make in a Slow Cooker](https://www.allrecipes.com/slow-cooker-casseroles-12132407)\n![Creamy cheesy hashbrown casserole topped with crushed crackers.]\n14 Casseroles You Didn’t Know You Could Make in a Slow Cooker\n## Explore Dinner Recipes\nExplore Dinner Recipes\n[A bubbleup pizza casserole in a baking dish topped with pepperoni black olives and green pepper with a portion served on a plate CASSEROLE RECIPES 11 Hearty Casseroles You Can Make With 5 Ingredients or Less](https://www.allrecipes.com/hearty-five-ingredient-or-less-casserole-recipes-12296794)\n![A bubbleup pizza casserole in a baking dish topped with pepperoni black olives and green pepper with a portion served on a plate]\n11 Hearty Casseroles You Can Make With 5 Ingredients or Less\n[closeup of a serving of short ribs with carrot chunks and a rich-looking sauce served over mashed potatoes and garnished with fresh thyme COOKING FOR TWO 20 Easy Sunday Suppers for Two](https://www.allrecipes.com/sunday-suppers-for-two-12243771)\n![closeup of a serving of short ribs with carrot chunks and a rich-looking sauce served over mashed potatoes and garnished with fresh thyme]\n20 Easy Sunday Suppers for Two\n[Bowl of chili garnished with green onions shredded cheese and tortilla pieces accompanied by a Dr Pepper can on the side Save Recipe BEEF CHILI RECIPES Dr Pepper Chili 5 Ratings](https://www.allrecipes.com/dr-pepper-chili-recipe-12228799)\n![Bowl of chili garnished with green onions shredded cheese and tortilla pieces accompanied by a Dr Pepper can on the side]\nDr Pepper Chili\n5\nRatings\nWhat would you like to cook?\nSearch the site\nPlease fill out this field.\nPopular Searches\n[Chicken](https://www.allrecipes.com/search?q=Chicken)\nChicken\n[Smoothies](https://www.allrecipes.com/search?q=Smoothies)\nSmoothies\n[Banana Bread](https://www.allrecipes.com/search?q=Banana+Bread)\nBanana Bread\n[Lasagna](https://www.allrecipes.com/search?q=Lasagna)\nLasagna\n[Pancakes](https://www.allrecipes.com/search?q=Pancakes)\nPancakes\n[Meatloaf](https://www.allrecipes.com/search?q=Meatloaf)\nMeatloaf\n[Cookies](https://www.allrecipes.com/search?q=Cookies)\nCookies\n[Chili](https://www.allrecipes.com/search?q=Chili)\nChili\n[Nicole McLaughlin posing with a stack of casserole dishes over a photo of lasagna QUICK AND EASY 5 Dump-and-Bake 9x13 Dinners To Get You Through the Week](https://www.allrecipes.com/9x13-dump-and-go-dinners-12206707)\n![Nicole McLaughlin posing with a stack of casserole dishes over a photo of lasagna]\n5 Dump-and-Bake 9x13 Dinners To Get You Through the Week\n[Nicole McLaughlin posing with a bag of groceries over a photo of chicken spaghetti BUDGET COOKING RECIPES 3 Easy Dinner Recipes To Make With $50 Worth of Groceries](https://www.allrecipes.com/1-bag-groceries-3-dinners-12194957)\n![Nicole McLaughlin posing with a bag of groceries over a photo of chicken spaghetti]\n3 Easy Dinner Recipes To Make With $50 Worth of Groceries\n[Baked Stuffed Mushroom Pasta Bake topped with golden breadcrumbs and parsley in a green baking dish and on a plate MAIN DISHES 20 Cheesy Baked Pasta Dinners for Chilly Fall Nights](https://www.allrecipes.com/baked-fall-pasta-recipes-12178110)\n![Baked Stuffed Mushroom Pasta Bake topped with golden breadcrumbs and parsley in a green baking dish and on a plate]\n20 Cheesy Baked Pasta Dinners for Chilly Fall Nights\n[six can tortilla soup QUICK AND EASY 18 Dump Dinners You’ll Want to Make This Fall](https://www.allrecipes.com/fall-dump-dinner-recipes-12183416)\n![six can tortilla soup]\n18 Dump Dinners You’ll Want to Make This Fall\n[Marry Me Chicken Soup being served out of a Dutch oven. GROCERY 5 Easy Dinner Recipes To Make With a $5 Costco Rotisserie Chicken](https://www.allrecipes.com/easy-costco-rotisserie-chicken-dinners-12132382)\n![Marry Me Chicken Soup being served out of a Dutch oven.]\n5 Easy Dinner Recipes To Make With a $5 Costco Rotisserie Chicken\n[Nicole McLaughlin holding various grocery products in a blue circle over a photo of swim queso chicken QUICK AND EASY MAIN DISHES 5 Shortcut Dinners That Taste Like You Made Everything From Scratch](https://www.allrecipes.com/shortcut-dinners-taste-homemade-12181401)\n![Nicole McLaughlin holding various grocery products in a blue circle over a photo of swim queso chicken]\n5 Shortcut Dinners That Taste Like You Made Everything From Scratch\n[Easy Oven Pulled Pork Save Recipe PULLED PORK Easy Oven Pulled Pork 5 Ratings](https://www.allrecipes.com/recipe/285153/easy-oven-pulled-pork/)\n![Easy Oven Pulled Pork]\nEasy Oven Pulled Pork\n5\nRatings\n[Hearty Ground Beef Chili Save Recipe BEEF CHILI RECIPES Hearty Ground Beef Chili 7 Ratings](https://www.allrecipes.com/recipe/273990/hearty-ground-beef-chili/)\n![Hearty Ground Beef Chili]\nHearty Ground Beef Chili\n7\nRatings\n[Easy and Delicious Chicken and Rice Casserole Save Recipe RICE Easy and Delicious Chicken and Rice Casserole 540 Ratings](https://www.allrecipes.com/recipe/8895/easy-and-delicious-chicken-and-rice-casserole/)\n![Easy and Delicious Chicken and Rice Casserole]\nEasy and Delicious Chicken and Rice Casserole\n540\nRatings\n[Save Recipe CHICKEN BREAST Easy Cola Chicken 56 Ratings](https://www.allrecipes.com/recipe/99593/easy-cola-chicken/)\nEasy Cola Chicken\n56\nRatings\n[top-down view of a pan of paella with chicken, rabbit, saffron rice, and peas, garnished with chopped scallions Save Recipe PAELLA RECIPES Authentic Paella Valenciana 50 Ratings](https://www.allrecipes.com/recipe/73337/authentic-paella-valenciana/)\n![top-down view of a pan of paella with chicken, rabbit, saffron rice, and peas, garnished with chopped scallions]\nAuthentic Paella Valenciana\n50\nRatings\n[A bowl of vegetable soup with pasta on a blue plate with a spoon and bread slices nearby Save Recipe BEEF SOUP RECIPES This Busy Day Soup Only Takes 5 Minutes To Prep 7 Ratings](https://www.allrecipes.com/busy-day-soup-recipe-12128314)\n![A bowl of vegetable soup with pasta on a blue plate with a spoon and bread slices nearby]\nThis Busy Day Soup Only Takes 5 Minutes To Prep\n7\nRatings\n[A skillet spanakopita chicken pot pie with a portion removed revealing the filling Save Recipe CHICKEN POT PIE RECIPES Skillet Spanakopita Chicken Pot Pie 3 Ratings](https://www.allrecipes.com/skillet-spanakopita-chicken-pot-pie-recipe-12155222)\n![A skillet spanakopita chicken pot pie with a portion removed revealing the filling]\nSkillet Spanakopita Chicken Pot Pie\n3\nRatings\n[A plate of chicken noodle soup casserole with a fork featuring ingredients like pasta chicken and vegetables Save Recipe CHICKEN Chicken Noodle Soup Casserole 10 Ratings](https://www.allrecipes.com/chicken-noodle-soup-casserole-recipe-12128036)\n![A plate of chicken noodle soup casserole with a fork featuring ingredients like pasta chicken and vegetables]\nChicken Noodle Soup Casserole\n10\nRatings\n[Skillet of roasted chicken thighs and potatoes garnished with fresh herbs Save Recipe CHICKEN One-Pan Salt and Vinegar Chicken and Potatoes 1 Rating](https://www.allrecipes.com/one-pan-salt-and-vinegar-chicken-and-potatoes-recipe-12137449)\n![Skillet of roasted chicken thighs and potatoes garnished with fresh herbs]\nOne-Pan Salt and Vinegar Chicken and Potatoes\n1\nRating\n[A baked stuffed pepper casserole being served with a wooden spoon Save Recipe GROUND BEEF Stuffed Pepper Casserole 21 Ratings](https://www.allrecipes.com/stuffed-pepper-casserole-recipe-7372944)\n![A baked stuffed pepper casserole being served with a wooden spoon]\nStuffed Pepper Casserole\n21\nRatings\n[Scoop of Chicken Cobbler on a green plate next to a baking dish Save Recipe CHICKEN This TikTok Chicken Cobbler is Seriously Impressive 517 Ratings](https://www.allrecipes.com/chicken-cobbler-recipe-7966464)\n![Scoop of Chicken Cobbler on a green plate next to a baking dish]\nThis TikTok Chicken Cobbler is Seriously Impressive\n517\nRatings\n[overhead view of beef stroganoff and noodles on periwinkle napkin ONE-POT MEAL RECIPES 13 Dump Dinners You Can Make With 5 Ingredients (Or Fewer)](https://www.allrecipes.com/five-ingredient-dump-dinners-12132391)\n![overhead view of beef stroganoff and noodles on periwinkle napkin]\n13 Dump Dinners You Can Make With 5 Ingredients (Or Fewer)\n[A bowl of ham and beans, topped with chopped parsley and served with cornbread Save Recipe GREAT NORTHERN BEANS Ham and Beans 511 Ratings](https://www.allrecipes.com/recipe/21403/ham-and-beans/)\n![A bowl of ham and beans, topped with chopped parsley and served with cornbread]\nHam and Beans\n511\nRatings\n[a bowl of boilermaker tailgate chili, topped with corn chips and cheddar cheese Save Recipe BEEF CHILI RECIPES Boilermaker Tailgate Chili 8,308 Ratings](https://www.allrecipes.com/recipe/78299/boilermaker-tailgate-chili/)\n![a bowl of boilermaker tailgate chili, topped with corn chips and cheddar cheese]\nBoilermaker Tailgate Chili\n8,308\nRatings\n[Baked lobster tails garnished with herbs and lemon slices. Save Recipe LOBSTER Baked Lobster Tails 47 Ratings](https://www.allrecipes.com/recipe/282923/baked-lobster-tails/)\n![Baked lobster tails garnished with herbs and lemon slices.]\nBaked Lobster Tails\n47\nRatings\n[a high angle view of a plate of the best tuna noodle casserole with the casserole dish sitting nearby CASSEROLE RECIPES 22 Cheap Vintage Recipes That Have Stood the Test of Time](https://www.allrecipes.com/cheap-vintage-recipes-12132392)\n![a high angle view of a plate of the best tuna noodle casserole with the casserole dish sitting nearby]\n22 Cheap Vintage Recipes That Have Stood the Test of Time\n[Grilled pork chop with marinade on a plate Save Recipe MARINADE RECIPES Best Pork Chop Marinade 230 Ratings](https://www.allrecipes.com/recipe/234059/best-pork-chop-marinade/)\n![Grilled pork chop with marinade on a plate]\nBest Pork Chop Marinade\n230\nRatings\n[beef and barley soup in a white bowl, with sliced bread on the side Save Recipe BARLEY SOUP RECIPES Slow Cooker Beef Barley Soup 243 Ratings](https://www.allrecipes.com/recipe/16454/slow-cooker-beef-barley-soup/)\n![beef and barley soup in a white bowl, with sliced bread on the side]\nSlow Cooker Beef Barley Soup\n243\nRatings\n[a close up, overhead view of no peek chicken just out of the oven. CASSEROLE RECIPES 7 Cozy Casseroles You Can Make Without Browning the Meat First](https://www.allrecipes.com/casseroles-that-start-with-uncooked-meat-12150037)\n![a close up, overhead view of no peek chicken just out of the oven.]\n7 Cozy Casseroles You Can Make Without Browning the Meat First\n[A bowl with beef tips in gravy served over mashed potatoes garnished with herbs 5 INGREDIENT MAIN DISHES 14 Easy 5-Ingredient Dinners for Sunday Night](https://www.allrecipes.com/5-ingredient-sunday-dinners-12066383)\n![A bowl with beef tips in gravy served over mashed potatoes garnished with herbs]\n14 Easy 5-Ingredient Dinners for Sunday Night\n[looking down at a bowl of cream of mushroom chicken ONE-POT MEAL RECIPES 20 One-Pot Dinners With Leftovers You’ll Actually Want to Eat](https://www.allrecipes.com/one-pot-dinners-best-leftovers-12141259)\n![looking down at a bowl of cream of mushroom chicken]\n20 One-Pot Dinners With Leftovers You’ll Actually Want to Eat\n[Chicken casserole topped with cheese and bacon MAIN DISHES 20 Crowd-Pleasing 9x13 Casseroles To Make This Fall](https://www.allrecipes.com/9x13-fall-casserole-recipes-12132428)\n![Chicken casserole topped with cheese and bacon]\n20 Crowd-Pleasing 9x13 Casseroles To Make This Fall\n[Slow Cooker Chicken and Gravy garnished with fresh herbs and served over white rice on a plate with a fork FALL 20 Hearty 3-Step Dinners To Make All Season Long](https://www.allrecipes.com/three-step-fall-dinner-recipes-12132381)\n![Slow Cooker Chicken and Gravy garnished with fresh herbs and served over white rice on a plate with a fork]\n20 Hearty 3-Step Dinners To Make All Season Long\n[A bowl of acorn squash soup with cream swirl garnish on top accompanied by a golden spoon on the side SOUP RECIPES 13 Creamy Fall Soup Recipes You’ll Want To Make All Season](https://www.allrecipes.com/13-creamy-fall-soup-recipes-12120172)\n",
+                "truncation": {
+                  "reason": null,
+                  "truncated": false
+                },
+                "url": null
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 40668
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": true,
+              "fact_checks": [],
+              "original_task": "List 3 recommended dinner recipes in the Allrecipes Dinners section.",
+              "requirements": [
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "name",
+                    "group": "g1",
+                    "id": "c1",
+                    "object": "dinner recipe",
+                    "operator": "present",
+                    "quantity": 3,
+                    "source": "List 3 recommended dinner recipes",
+                    "value": null
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "category",
+                    "group": "g1",
+                    "id": "c2",
+                    "object": "dinner recipe",
+                    "operator": "equal",
+                    "quantity": 3,
+                    "source": "dinner recipes",
+                    "value": "dinner"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "section",
+                    "group": "g1",
+                    "id": "c3",
+                    "object": "dinner recipe",
+                    "operator": "equal",
+                    "quantity": 3,
+                    "source": "in the Allrecipes Dinners section",
+                    "value": "Allrecipes Dinners"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                }
+              ],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [
+              {
+                "literal_observed": false,
+                "reason": "literal_presence_does_not_prove_task_constraint",
+                "status": "unverified",
+                "value": "3"
+              }
+            ],
+            "constraints_verified": false,
+            "contract_complete": false,
+            "contract_issues": [
+              "recommended — ambiguous whether it imposes a verifiable 'recommended' status/filter on the recipes or is merely request phrasing; no enforceable requirement derived"
+            ],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": null,
+            "invalid_calls": 0,
+            "last_effect_status": null,
+            "navigations_used": 2,
+            "no_progress_streak": 0,
+            "observes_used": 1,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": null,
+            "page_evidence_count": 1,
+            "page_url": null,
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 3,
+            "recovery": {
+              "category": null,
+              "max_same_state_retries": 1,
+              "next": "none",
+              "remaining_operations": 96
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 96,
+            "round_trips_used": 4,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": null,
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": null,
+              "result_scope_generation": 0,
+              "result_status": null,
+              "sort_evidence": null,
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 0
+            },
+            "sequence": 4,
+            "stale_recovery_count": 0,
+            "status": "ready",
+            "submission_stage": null,
+            "submission_status": null,
+            "surface": null,
+            "task_evidence_hint": null,
+            "verification_usage": {
+              "completion_tokens": 2227,
+              "missing_usage": 0,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "990de018-7bda-47a8-8534-69d03aeebd6d",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "71e996d5-b0ac-4569-bfcf-e6b4bd9b2bb1",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 918,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "next_action": "use_returned_content; if_conditions_remain_unanswered_read_the_named_missing_section; avoid_identical_exports",
+            "read_result_compacted": true,
+            "read_result_delivered_characters": 12000,
+            "read_result_ready": true,
+            "text_reads": [
+              {
+                "action": "page_markdown",
+                "body_completeness": "unknown",
+                "delivered_characters": 12000,
+                "next": "use_delivered_facts_then_find_the_missing_section; do_not_repeat_identical_export",
+                "source_characters": 19913,
+                "status": "partial"
+              }
+            ]
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-5",
+          "result": {
+            "capability_id": "run",
+            "output": {
+              "batch": {
+                "final_focus_target_id": "C347902751E22ACC0F7D6C7A5FA59AA9",
+                "final_url": "https://www.allrecipes.com/recipes/17562/dinner/",
+                "finished_at_ms": 1797257586020,
+                "initial_focus_target_id": "C347902751E22ACC0F7D6C7A5FA59AA9",
+                "initial_url": "https://www.allrecipes.com/recipes/17562/dinner/",
+                "results": [
+                  {
+                    "action_index": 0,
+                    "action_name": "page_markdown",
+                    "duration_ms": 484,
+                    "effect": "none",
+                    "finished_at_ms": 1797257586018,
+                    "page_generation": 44,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "​\n[SKIP TO CONTENT](#main)\nSKIP TO CONTENT\n[Visit Allrecipes' homepage](/)\nAllrecipes\nSearch\nPlease fill out this field.\nSearch the site\nPlease fill out this field.\n[Newsletters](#)\nNewsletters\n[Sweepstakes](/sweepstakes)\nSweepstakes\nHome\nMy Saves\nMy Account\n[Get the MyRecipes app](https://www.myrecipes.com/app?regSource=vm7pic&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRNAVBR_XX_MOD_DSG_FEATR_20260824)\n[Visit Allrecipes' homepage](/)\nAllrecipes\nSearch\nPlease fill out this field.\n[DINNER TONIGHT](https://www.allrecipes.com/recipes/17562/dinner/)\nDINNER TONIGHT\nDinner Tonight\n5-Ingredient Dinners\nOne-Pot Meals\nQuick & Easy\n30-Minute Meals\nFamily Dinners\nSoups, Stews & Chili\nComfort Food\nMain Dishes\nSheet Pan Dinners\nView All\n[RECIPES](https://www.allrecipes.com/recipes-a-z-6735880)\nRECIPES\nRecipes\nBreakfast & Brunch\nLunch\nHealthy\nAppetizers & Snacks\nSalads\nSide Dishes\nSoups\nBread\nDrinks\nDesserts\nBudget\nView All\n[INGREDIENTS](https://www.allrecipes.com/ingredients-a-z-6740416)\nINGREDIENTS\nIngredients\nChicken\nBeef\nPork\nSeafood\nPasta\nFruits\nVegetables\nView All\n[OCCASIONS](https://www.allrecipes.com/recipes/85/holidays-and-events/)\nOCCASIONS\nOccasions\nChristmas Recipes\nNew Year's Recipes\nWinter Recipes\nView All\n[CUISINES](https://www.allrecipes.com/cuisine-a-z-6740455)\nCUISINES\nCuisines\nMexican\nItalian\nChinese\nIndian\nGerman\nGreek\nFilipino\nJapanese\nView All\n[IN THE KITCHEN](https://www.allrecipes.com/kitchen-tips/)\nIN THE KITCHEN\nIn the Kitchen\nTips & Tricks\nOur Favorite Products\nCleaning\nStorage & Organization\nEntertaining\n[NEWS](https://www.allrecipes.com/food-news-trends/)\nNEWS\nNews\nTrends\nRecalls\nCelebrity & Entertainment\nGrocery\nFast Food\nTaste Tests\nView All\n[COMMUNITY](https://www.allrecipes.com/community-6544902)\nCOMMUNITY\nCommunity\nMeet the Allrecipes Allstars\nFeatures\nRecipe Inspiration\n[VIDEO](https://www.allrecipes.com/video)\nVIDEO\n[ABOUT US](https://www.allrecipes.com/about-us-6648102)\nABOUT US\n[GET THE MAGAZINE](#)\nGET THE MAGAZINE\nMagazine\nManage Your Subscription\nGet Help\n[Newsletters](#)\nNewsletters\n[Sweepstakes](/sweepstakes)\nSweepstakes\nHome\nMy Saves\nMy Account\nSave our recipes & more on the MyRecipes app!\n[Download on the App Store](https://www.myrecipes.com/app?regSource=pw5ukz&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRHMBGM_XX_MOD_DSG_FEATR_20260824)\n[Get it on Google Play](https://www.myrecipes.com/app?regSource=pw5ukz&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRHMBGM_XX_MOD_DSG_FEATR_20260824)\nFollow Us\n[Visit Allrecipes's Facebook](https://www.facebook.com/allrecipes)\n[Visit Allrecipes's Instagram](https://www.instagram.com/allrecipes/)\n[Visit Allrecipes's Pinterest](https://www.pinterest.com/allrecipes/)\n[Visit Allrecipes's TikTok](https://www.tiktok.com/@allrecipes)\n[Visit Allrecipes's YouTube](https://www.youtube.com/allrecipes)\n[Visit Allrecipes's Flipboard](https://flipboard.com/@Allrecipes)\n[Visit Allrecipes's Google profile](https://profile.google.com/@allrecipes)\n[DINNER TONIGHT](https://www.allrecipes.com/recipes/17562/dinner/)\nDINNER TONIGHT\n5-Ingredient Dinners\nOne-Pot Meals\nQuick & Easy\n30-Minute Meals\nFamily Dinners\nSoups, Stews & Chili\nComfort Food\nMain Dishes\nSheet Pan Dinners\nView All\n[RECIPES](https://www.allrecipes.com/recipes-a-z-6735880)\nRECIPES\nBreakfast & Brunch\nLunch\nHealthy\nAppetizers & Snacks\nSalads\nSide Dishes\nSoups\nBread\nDrinks\nDesserts\nBudget\nView All\n[INGREDIENTS](https://www.allrecipes.com/ingredients-a-z-6740416)\nINGREDIENTS\nChicken\nBeef\nPork\nSeafood\nPasta\nFruits\nVegetables\nView All\n[OCCASIONS](https://www.allrecipes.com/recipes/85/holidays-and-events/)\nOCCASIONS\nThanksgiving Recipes\nFall Recipes\nChristmas Recipes\nView All\n[CUISINES](https://www.allrecipes.com/cuisine-a-z-6740455)\nCUISINES\nMexican\nItalian\nChinese\nIndian\nGerman\nGreek\nFilipino\nJapanese\nView All\n[IN THE KITCHEN](https://www.allrecipes.com/kitchen-tips/)\nIN THE KITCHEN\nTips & Tricks\nOur Favorite Products\nCleaning\nStorage & Organization\nEntertaining\n[NEWS](https://www.allrecipes.com/food-news-trends/)\nNEWS\nTrends\nRecalls\nCelebrity & Entertainment\nGrocery\nFast Food\nTaste Tests\nView All\n[COMMUNITY](https://www.allrecipes.com/community-6544902)\nCOMMUNITY\nMeet the Allrecipes Allstars\nFeatures\nRecipe Inspiration\n[VIDEO](https://www.allrecipes.com/video)\nVIDEO\n[ABOUT US](/about-us-6648102)\nABOUT US\n[GET THE MAGAZINE](#)\nGET THE MAGAZINE\n![a sliced chicken breast on a bed of rice]\n[RECIPES](https://www.allrecipes.com/recipes/)\nRECIPES\n# Dinner Recipes\nDinner Recipes\nWhat's for dinner? Take the work out of searching for an answer to this question with these popular 5-star dinner recipes.\n[QUICK AND EASY DINNERS FOR ONE](https://www.allrecipes.com/recipes/15054/everyday-cooking/cooking-for-one/quick-and-easy/)\nQUICK AND EASY DINNERS FOR ONE\n[COOKING FOR TWO](https://www.allrecipes.com/recipes/476/everyday-cooking/cooking-for-two/)\nCOOKING FOR TWO\n[SHEET PAN DINNERS](https://www.allrecipes.com/recipes/22992/everyday-cooking/sheet-pan-dinners/)\nSHEET PAN DINNERS\n[SLOW COOKER MAIN DISHES](https://www.allrecipes.com/recipes/17253/everyday-cooking/slow-cooker/main-dishes/)\nSLOW COOKER MAIN DISHES\n[VEGETARIAN MAIN DISHES](https://www.allrecipes.com/recipes/265/everyday-cooking/vegetarian/main-dishes/)\nVEGETARIAN MAIN DISHES\n[HEALTHY MAIN DISHES](https://www.allrecipes.com/recipes/1320/healthy-recipes/main-dishes/)\nHEALTHY MAIN DISHES\n[MAIN DISHES](https://www.allrecipes.com/recipes/80/main-dish/)\nMAIN DISHES\n[MEATLOAF](https://www.allrecipes.com/recipes/256/main-dish/meatloaf/)\nMEATLOAF\n[PASTA MAIN DISHES](https://www.allrecipes.com/recipes/17245/main-dish/pasta/)\nPASTA MAIN DISHES\n[PORK CHOPS](https://www.allrecipes.com/recipes/674/main-dish/pork/pork-chops/)\nPORK CHOPS\n[MAIN DISH SALADS](https://www.allrecipes.com/recipes/260/main-dish/salads/)\nMAIN DISH SALADS\n[BEEF STEAKS](https://www.allrecipes.com/recipes/475/meat-and-poultry/beef/steaks/)\nBEEF STEAKS\n[BAKED AND ROASTED CHICKEN](https://www.allrecipes.com/recipes/664/meat-and-poultry/chicken/baked-and-roasted/)\nBAKED AND ROASTED CHICKEN\n[SIDE DISHES](https://www.allrecipes.com/recipes/81/side-dish/)\nSIDE DISHES\n[View All](#)\nView\n## What's For Dinner?\nWhat's For Dinner?\n[Quesabirria tacos on blue platter garnished with onions and cilantro next to a bowl with sauce DINNER The 5 Best Easy Beef Taco Recipes We're Making on Repeat](https://www.allrecipes.com/best-easy-beef-taco-recipes-11802847)\n![Quesabirria tacos on blue platter garnished with onions and cilantro next to a bowl with sauce]\nThe 5 Best Easy Beef Taco Recipes We're Making on Repeat\n[A bowl of cheesy potato soup garnished with green onions and shredded cheese 5 Easy Make-Ahead Dinner Recipes for Busy Weeks](https://www.allrecipes.com/make-ahead-dinner-recipes-for-busy-weeks-11801928)\n![A bowl of cheesy potato soup garnished with green onions and shredded cheese]\n5 Easy Make-Ahead Dinner Recipes for Busy Weeks\n[overhead closeup of tacos baked on a sheet pan 20 Monday Night Dinner Recipes You'll Come Back to Again and Again](https://www.allrecipes.com/monday-night-dinner-recipes-11785445)\n![overhead closeup of tacos baked on a sheet pan]\n20 Monday Night Dinner Recipes You'll Come Back to Again and Again\n[looking down at a few spicy garlic lime chicken breasts with one fully sliced 29 Seriously Delicious Chicken Breast Recipes](https://www.allrecipes.com/gallery/best-chicken-breast-recipes/)\n![looking down at a few spicy garlic lime chicken breasts with one fully sliced]\n29 Seriously Delicious Chicken Breast Recipes\n[Creamy cheesy hashbrown casserole topped with crushed crackers. 14 Casseroles You Didn’t Know You Could Make in a Slow Cooker](https://www.allrecipes.com/slow-cooker-casseroles-12132407)\n![Creamy cheesy hashbrown casserole topped with crushed crackers.]\n14 Casseroles You Didn’t Know You Could Make in a Slow Cooker\n## Explore Dinner Recipes\nExplore Dinner Recipes\n[A bubbleup pizza casserole in a baking dish topped with pepperoni black olives and green pepper with a portion served on a plate CASSEROLE RECIPES 11 Hearty Casseroles You Can Make With 5 Ingredients or Less](https://www.allrecipes.com/hearty-five-ingredient-or-less-casserole-recipes-12296794)\n![A bubbleup pizza casserole in a baking dish topped with pepperoni black olives and green pepper with a portion served on a plate]\n11 Hearty Casseroles You Can Make With 5 Ingredients or Less\n[closeup of a serving of short ribs with carrot chunks and a rich-looking sauce served over mashed potatoes and garnished with fresh thyme COOKING FOR TWO 20 Easy Sunday Suppers for Two](https://www.allrecipes.com/sunday-suppers-for-two-12243771)\n![closeup of a serving of short ribs with carrot chunks and a rich-looking sauce served over mashed potatoes and garnished with fresh thyme]\n20 Easy Sunday Suppers for Two\n[Bowl of chili garnished with green onions shredded cheese and tortilla pieces accompanied by a Dr Pepper can on the side Save Recipe BEEF CHILI RECIPES Dr Pepper Chili 5 Ratings](https://www.allrecipes.com/dr-pepper-chili-recipe-12228799)\n![Bowl of chili garnished with green onions shredded cheese and tortilla pieces accompanied by a Dr Pepper can on the side]\nDr Pepper Chili\n5\nRatings\nWhat would you like to cook?\nSearch the site\nPlease fill out this field.\nPopular Searches\n[Chicken](https://www.allrecipes.com/search?q=Chicken)\nChicken\n[Smoothies](https://www.allrecipes.com/search?q=Smoothies)\nSmoothies\n[Banana Bread](https://www.allrecipes.com/search?q=Banana+Bread)\nBanana Bread\n[Lasagna](https://www.allrecipes.com/search?q=Lasagna)\nLasagna\n[Pancakes](https://www.allrecipes.com/search?q=Pancakes)\nPancakes\n[Meatloaf](https://www.allrecipes.com/search?q=Meatloaf)\nMeatloaf\n[Cookies](https://www.allrecipes.com/search?q=Cookies)\nCookies\n[Chili](https://www.allrecipes.com/search?q=Chili)\nChili\n[Nicole McLaughlin posing with a stack of casserole dishes over a photo of lasagna QUICK AND EASY 5 Dump-and-Bake 9x13 Dinners To Get You Through the Week](https://www.allrecipes.com/9x13-dump-and-go-dinners-12206707)\n![Nicole McLaughlin posing with a stack of casserole dishes over a photo of lasagna]\n5 Dump-and-Bake 9x13 Dinners To Get You Through the Week\n[Nicole McLaughlin posing with a bag of groceries over a photo of chicken spaghetti BUDGET COOKING RECIPES 3 Easy Dinner Recipes To Make With $50 Worth of Groceries](https://www.allrecipes.com/1-bag-groceries-3-dinners-12194957)\n![Nicole McLaughlin posing with a bag of groceries over a photo of chicken spaghetti]\n3 Easy Dinner Recipes To Make With $50 Worth of Groceries\n[Baked Stuffed Mushroom Pasta Bake topped with golden breadcrumbs and parsley in a green baking dish and on a plate MAIN DISHES 20 Cheesy Baked Pasta Dinners for Chilly Fall Nights](https://www.allrecipes.com/baked-fall-pasta-recipes-12178110)\n![Baked Stuffed Mushroom Pasta Bake topped with golden breadcrumbs and parsley in a green baking dish and on a plate]\n20 Cheesy Baked Pasta Dinners for Chilly Fall Nights\n[six can tortilla soup QUICK AND EASY 18 Dump Dinners You’ll Want to Make This Fall](https://www.allrecipes.com/fall-dump-dinner-recipes-12183416)\n![six can tortilla soup]\n18 Dump Dinners You’ll Want to Make This Fall\n[Marry Me Chicken Soup being served out of a Dutch oven. GROCERY 5 Easy Dinner Recipes To Make With a $5 Costco Rotisserie Chicken](https://www.allrecipes.com/easy-costco-rotisserie-chicken-dinners-12132382)\n![Marry Me Chicken Soup being served out of a Dutch oven.]\n5 Easy Dinner Recipes To Make With a $5 Costco Rotisserie Chicken\n[Nicole McLaughlin holding various grocery products in a blue circle over a photo of swim queso chicken QUICK AND EASY MAIN DISHES 5 Shortcut Dinners That Taste Like You Made Everything From S",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797257585534
+                  }
+                ],
+                "started_at_ms": 1797257585533,
+                "stopped_at": null,
+                "stopped_reason": "completed"
+              },
+              "post_observe": null,
+              "post_observe_error": null,
+              "post_wait": null,
+              "post_wait_error": null
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "raw_result_bytes": 21462,
+            "request_bytes": 442,
+            "result_bytes": 21462,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 487.464916
+          },
+          "session_id": "session-000001a274e5e4ec-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": 17584,
+            "mcp_wall_ms": 487.560125,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 266,
+              "mcp_arguments": 101,
+              "service_request": 442,
+              "structured_before_telemetry": 21817
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 0.045250000000000005,
+            "server_retry_count": 0,
+            "service_ms": 487.468792,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_run_4_8338dd0d",
+      "type": "tool_end"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 2.59,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 25881
+    },
+    {
+      "text": "I have the Dinner Recipes page content. The page shows the \"Dinner Recipes\" section with a \"What's For Dinner?\" recommendations area. The first recommended dinner recipes visible on the page include:\n\nFrom the Dinners section page at allrecipes.com/recipes/17562/dinner/, the recommended dinner recipes/articles shown are:\n\n1. **The 5 Best Easy Beef Taco Recipes We're Making on Repeat** (Quesabirria tacos)\n2. **5 Easy Make-Ahead Dinner Recipes for Busy Weeks** (cheesy potato soup)\n3. **20 Monday Night Dinner Recipes You'll Come Back to Again and Again** (sheet pan tacos)\n\nAdditional recommended dinner recipes in the \"Explore Dinner Recipes\" area include **Dr Pepper Chili** (a 5-star rated beef chili recipe).\n\nThe task is complete — I've verified these dinner recipe recommendations directly from the Allrecipes Dinners section page.",
+      "type": "assistant_delta"
+    },
+    {
+      "answer": "I'm on the Dinners section page. The post-observe text was truncated at the navigation. Let me observe the page content for the recipe listings.The page state is cached from the previous observe. Let me get the page content via page_markdown to see the recipe listings.I have the Dinner Recipes page content. The page shows the \"Dinner Recipes\" section with a \"What's For Dinner?\" recommendations area. The first recommended dinner recipes visible on the page include:\n\nFrom the Dinners section page at allrecipes.com/recipes/17562/dinner/, the recommended dinner recipes/articles shown are:\n\n1. **The 5 Best Easy Beef Taco Recipes We're Making on Repeat** (Quesabirria tacos)\n2. **5 Easy Make-Ahead Dinner Recipes for Busy Weeks** (cheesy potato soup)\n3. **20 Monday Night Dinner Recipes You'll Come Back to Again and Again** (sheet pan tacos)\n\nAdditional recommended dinner recipes in the \"Explore Dinner Recipes\" area include **Dr Pepper Chili** (a 5-star rated beef chili recipe).\n\nThe task is complete — I've verified these dinner recipe recommendations directly from the Allrecipes Dinners section page.",
+      "cancelled": false,
+      "type": "done"
+    }
+  ],
+  "session_id": "webvoyager-a34ed45df9f01a2fad3ff8e9267dbf56"
+}
