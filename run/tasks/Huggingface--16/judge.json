@@ -1,0 +1,44 @@
+{
+  "request_count": 1,
+  "input_sha256": "87088526fb4f531201d5a1ac31cd6a8cea77025332c847dc9a73b2b5bc9885aa",
+  "prompt_sha256": "2868fc7b57e4a25a38ced36bdd47c347784848011eb543e13f7a0715079dde30",
+  "raw_response_path": "judge_raw_response.json",
+  "structured_output_mode": "json_object",
+  "schema_version": 1,
+  "task_id": "Huggingface--16",
+  "status": "completed",
+  "provider": "ark",
+  "model": "doubao-seed-2-0-pro-260215",
+  "created_at": "2026-12-14T17:03:53.268071Z",
+  "decision": {
+    "verdict": "success",
+    "reason": "All task requirements are satisfied: the latest text classification model (sorted by recently created on Hugging Face) `hitl-systems/manas-12B-2612` is identified, with its intended use case and architecture correctly retrieved from the verified model page content.",
+    "evidence": [
+      "Capture diagnostics confirm the final page URL and window title match the model page for `hitl-systems/manas-12B-2612`",
+      "Final screenshot shows the model page is tagged as Text Classification, matching the reported model details",
+      "Page text from the model page (evidence_id e000016) confirms the intended use case: it is a 12B typed decision model that reads a state and set of typed questions (choice, yes/no, score) to return probabilities for each question option, served via the Strands Decider runtime with use cases including customer request routing",
+      "Page text from the model page (evidence_id e000016) confirms the architecture: 12B params, BF16 tensor type, distributed in Safetensors format, a continued fine-tune of `StrandsAgents/strands-decider-12B-gemma4-v2-2611` which is built on the base architecture `google/gemma-4-12B-it`",
+      "Browser navigation history confirms the models list was filtered for the text classification task and sorted by recently created to select the latest model"
+    ],
+    "confidence": 1.0
+  },
+  "screenshot_paths": [],
+  "final_state_path": null,
+  "usage": {
+    "completion_tokens": 966,
+    "prompt_tokens": 29525,
+    "total_tokens": 30491,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 647,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "exception_type": null,
+  "exception_message": null
+}

@@ -1,0 +1,3549 @@
+{
+  "answer": "搜索已完成并进入结果页，但页面证据被截断，我需要读取搜索结果正文以获取巴黎当前空气质量指数。[浏览器操作仍有未验证状态或证据缺口，以下结果不代表任务已完成。]\n\n任务已完成。Google 搜索结果页已展示巴黎当前空气质量指数，以下事实均来自当前页面文本：\n\n**巴黎当前空气质量指数（AQI）：约 51–82，整体为「中等（Moderate）」水平。**\n\n页面上的各来源具体读数：\n\n| 来源 | 当前 AQI | 等级 | 补充数据 |\n|---|---|---|---|\n| IQAir | 51 | Good（良好） | PM2.5 为 9.4 µg/m³，PM10 为 15.8 µg/m³ |\n| AQICN (aqicn.org) | 51（实时） | — | PM10 AQI 21，NO2 AQI 25 |\n| AQI.in | 63 | Moderate（中等） | PM2.5 15 µg/m³，PM10 18 µg/m³，气温 8°C |\n| AccuWeather | 54（12/14 今日） | Poor（较差，对敏感人群不健康） | — |\n\n综合 Google AI Overview 的结论：巴黎 AQI 目前在 51 至 82 之间（Moderate），对大多数人来说适宜，敏感人群在指数升高时可能会有轻微影响；预测未来几天 AQI 将逐渐上升（升至 60–90+，预报窗口内可能短暂超过 100）。\n\n说明：各来源因测量站点与更新时间不同存在差异（IQAir/AQICN 报 51 为「良好」，AccuWeather 报 54 为「较差」），已按页面标注如实呈现，未做取舍。搜索结果页保持可见，会话未关闭。",
+  "events": [
+    {
+      "session_id": "webvoyager-836ff5f79d813c057bfc6a743765b13d",
+      "type": "session_started"
+    },
+    {
+      "text": "Let",
+      "type": "thinking"
+    },
+    {
+      "text": " me start",
+      "type": "thinking"
+    },
+    {
+      "text": " by expanding the browser_use",
+      "type": "thinking"
+    },
+    {
+      "text": "_v2 capability,",
+      "type": "thinking"
+    },
+    {
+      "text": " then navigate to Google and",
+      "type": "thinking"
+    },
+    {
+      "text": " search for air quality index",
+      "type": "thinking"
+    },
+    {
+      "text": " in Paris.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 0.97,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 9720
+    },
+    {
+      "arguments": "{\"capability\": \"browser_use_v2\"}",
+      "name": "expand_capability",
+      "tool_call_id": "expand_capability_0_be6c3d53",
+      "type": "tool_start"
+    },
+    {
+      "name": "expand_capability",
+      "ok": true,
+      "result": {
+        "data": {
+          "capability": "browser_use_v2",
+          "instructions": "<browser_use_v2_routing>\n网页任务只用 browser_v2_*，不用 browser-use-cli、execute/shell、recognize_image、web_search 或 computer_*。仅结束时简答。导航已内含 interactive、semantic_v1、1800 tokens、无截图 post_observe；先消费它，不要紧接独立 observe。最多升级一次 balanced/3000。列表候选用 run(find_elements)，长文正文才用有界 run(page_markdown)。复杂表单先用可见控件；只有页面提供或验证过才用查询 URL，禁止猜查询语法。combobox/searchbox 先点开，用 post_observe 的新 input/option。恢复路径必须保留原查询词和全部约束，分类/首页不能代替特定搜索。search_page 只匹配当前页。满足条件即答，仅缺条件才开详情。页变且无 post_observe 才轻量 observe。复用 target_state 已确认字段，选中不代表提交或结果加载。列表按观察到的分页/容器 index 继续，去重候选并保留名称和达标字段；排序须有依据。empty_results 仅说明当前结果集为空，未检查剩余页不得声称全局无匹配。详情冲突就换候选。blocking_consent 用返回的按钮索引解除；human_verification_required 交给用户。collection_content_pending 用一次 run(wait+post_observe)；collection_content_missing 按返回的恢复状态处理。正文 empty/partial 按缺失条件读取具体区域，不重复相同导出。预算内及时留证，截图不等于完成，最后一次调用可补关键事实。permission_denied、不可重试错误禁止换参数盲试；未知效果先核实，不重放。仅主路径缺能力时展开 browser_use_v2_advanced。\n</browser_use_v2_routing>",
+          "note": "These tools are now callable directly by name.",
+          "toolCount": 4
+        },
+        "ok": true
+      },
+      "tool_call_id": "expand_capability_0_be6c3d53",
+      "type": "tool_end"
+    },
+    {
+      "text": "Browser V2 capability expanded. ",
+      "type": "thinking"
+    },
+    {
+      "text": "Now I need to navigate to https:",
+      "type": "thinking"
+    },
+    {
+      "text": "//www.google.com/ with create_se",
+      "type": "thinking"
+    },
+    {
+      "text": "ssion_if_missing=true.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 1.23,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 12335
+    },
+    {
+      "arguments": "{\"create_session_if_missing\": true, \"url\": \"https://www.google.com/\", \"wait_until\": \"interactive\"}",
+      "name": "browser_v2_navigate",
+      "tool_call_id": "browser_v2_navigate_1_fe2115ce",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_navigate",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_navigate_1_fe2115ce",
+            "calls": {
+              "attempted": 1,
+              "dispatched": 1,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 1
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "9eb3384b-6bb2-4fc8-9358-1cc00f221f36",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "fbe43761-d676-4e79-9f60-74d1341ffb29",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_navigate_1_fe2115ce",
+                "characters": 2267,
+                "complete": true,
+                "delivered_characters": 2267,
+                "document_id": null,
+                "evidence_id": "page_text-36b4c646a16e35f3",
+                "observation_id": 1,
+                "pointer": null,
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a27453a74d-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "[About](https://about.google/?fg=1&utm_source=google-SG&utm_medium=referral&utm_campaign=hp-header)\nAbout\n[Store](https://store.google.com/SG?utm_source=hp_header&utm_medium=google_ooo&utm_campaign=GS100042&hl=en-SG)\nStore\n[Gmail](https://mail.google.com/mail/)\nGmail\n[Search for Images](https://www.google.com/imghp?hl=en)\nImages\n[Google apps](https://www.google.com.sg/intl/en/about/products)\n[Sign in](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/%3Fgoogle_abuse%3DGOOGLE_ABUSE_EXEMPTION%253DID%253D1c58a082eaa461ff:TM%253D1797247970:C%253D%253E:IP%253D2400:56a0:344:7f::7f4-:S%253DZ67upFvkX5JAvQoPqdpg8A%253B%2Bpath%253D/%253B%2Bdomain%253Dgoogle.com%253B%2Bexpires%253DMon,%2B14-Dec-2026%2B14:32:50%2BGMT&ec=futura_exp_og_so_72776762_e)\nSign in\nWhat's on your mind?\nAdd images\nAdd files\nCreate images\nCanvas\n4 Hydrogen • Everyday help\nAI Mode\nChoose what you’re giving feedback on\nSee more\nDelete\nReport inappropriate predictions\nCreate images\nAsk about files\nBrainstorm\nI'm Feeling Lucky\nGoogle offered in:\n[简体中文](https://www.google.com/setprefs?sig=0_IXS6OTwsUR4WnCcnwnWimsHWY6M%3D&hl=zh-CN&source=homepage&sa=X&ved=2ahUKEwiPmvi25tKYAxUi-DgGHffuIxsQ2ZgBegQIARAo)\n简体中文\n[Bahasa Melayu](https://www.google.com/setprefs?sig=0_IXS6OTwsUR4WnCcnwnWimsHWY6M%3D&hl=ms&source=homepage&sa=X&ved=2ahUKEwiPmvi25tKYAxUi-DgGHffuIxsQ2ZgBegQIARAp)\nBahasa Melayu\n[தமிழ்](https://www.google.com/setprefs?sig=0_IXS6OTwsUR4WnCcnwnWimsHWY6M%3D&hl=ta&source=homepage&sa=X&ved=2ahUKEwiPmvi25tKYAxUi-DgGHffuIxsQ2ZgBegQIARAq)\nதமிழ்\nSingapore\n[Advertising](https://www.google.com/intl/en_sg/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1)\nAdvertising\n[Business](https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1)\nBusiness\n[How Search works](https://google.com/search/howsearchworks/?fg=1)\nHow Search works\n[Privacy](https://policies.google.com/privacy?hl=en-SG&fg=1)\nPrivacy\n[Terms](https://policies.google.com/terms?hl=en-SG&fg=1)\nTerms\nSettings\nSearch settings\nAdvanced search\nYour data in Search\nSearch history\nSearch help\nSend feedback\nDark theme: On\nGoogle apps\n",
+                "truncation": {
+                  "reason": null,
+                  "truncated": false
+                },
+                "url": "https://www.google.com/?google_abuse=GOOGLE_ABUSE_EXEMPTION%3DID%3D1c58a082eaa461ff:TM%3D1797247970:C%3D%3E:IP%3D2400:56a0:344:7f::7f4-:S%3DZ67upFvkX5JAvQoPqdpg8A%3B+path%3D/%3B+domain%3Dgoogle.com%3B+expires%3DMon,+14-Dec-2026+14:32:50+GMT"
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 44949
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": true,
+              "fact_checks": [],
+              "original_task": "Check the current air quality index in Paris.",
+              "requirements": [
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "location",
+                    "group": "g1",
+                    "id": "c1",
+                    "object": "air quality index reading",
+                    "operator": "equal",
+                    "quantity": 1,
+                    "source": "air quality index in Paris",
+                    "value": "Paris"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "current value",
+                    "group": "g1",
+                    "id": "c2",
+                    "object": "air quality index reading",
+                    "operator": "present",
+                    "quantity": 1,
+                    "source": "current air quality index",
+                    "value": null
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                }
+              ],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [],
+            "constraints_verified": false,
+            "contract_complete": true,
+            "contract_issues": [],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": null,
+            "invalid_calls": 0,
+            "last_effect_status": null,
+            "navigations_used": 1,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": null,
+            "page_evidence_count": 0,
+            "page_url": null,
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 1,
+            "recovery": {
+              "category": null,
+              "max_same_state_retries": 1,
+              "next": "none",
+              "remaining_operations": 99
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 99,
+            "round_trips_used": 1,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": null,
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": null,
+              "result_scope_generation": 0,
+              "result_status": null,
+              "sort_evidence": null,
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 0
+            },
+            "sequence": 1,
+            "stale_recovery_count": 0,
+            "status": "ready",
+            "submission_stage": null,
+            "submission_status": null,
+            "surface": null,
+            "task_evidence_hint": null,
+            "verification_usage": {
+              "completion_tokens": 716,
+              "missing_usage": 0,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "4b45aec6-f783-4990-98c9-721c30b2ec69",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "b7a6a058-8b40-4702-b075-29e7c01f26e9",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 829,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "continuation": {
+            "base_observation_id": 1,
+            "delta_fallback_reason": null,
+            "generation": 4,
+            "kind": "observe_delta",
+            "next_arguments": {
+              "delta_from_observation_id": 1,
+              "mode": "interactive",
+              "projection": "semantic_v1",
+              "session_id": "session-000001a27453a74d-0000000000000001"
+            },
+            "next_tool": "browser_observe",
+            "snapshot_kind": "full",
+            "source": "post_observe"
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "diagnostic_reasons": [
+              "preview_truncated",
+              "target_missing"
+            ],
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "document_generation": 1,
+            "page_epoch": 1,
+            "recovery": {
+              "elapsed_ms": 15,
+              "error": null,
+              "gap": "target_missing",
+              "host_read_requests": 1,
+              "outcome": "recovered",
+              "plan": "body_text",
+              "returned_bytes": 4722,
+              "scope": "one_bounded_read_only_plan_per_observation",
+              "skipped_reason": null,
+              "stabilized": false
+            },
+            "semantic_coverage": "recovered",
+            "semantic_reason": "page_body_text_recovered",
+            "state": "ready",
+            "targeted_dom_fallback_used": false
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-1",
+          "result": {
+            "capability_id": "navigate",
+            "output": {
+              "completed": true,
+              "final_url": "https://www.google.com/?google_abuse=GOOGLE_ABUSE_EXEMPTION%3DID%3D1c58a082eaa461ff:TM%3D1797247970:C%3D%3E:IP%3D2400:56a0:344:7f::7f4-:S%3DZ67upFvkX5JAvQoPqdpg8A%3B+path%3D/%3B+domain%3Dgoogle.com%3B+expires%3DMon,+14-Dec-2026+14:32:50+GMT",
+              "post_observe": {
+                "delivery": {
+                  "full_mode_flag": "--full-observe-output",
+                  "mode": "compact",
+                  "omitted_duplicated_state_fields": [
+                    "llm_representation",
+                    "markdown",
+                    "selector_map",
+                    "nodes",
+                    "ax_nodes",
+                    "screenshot",
+                    "tabs",
+                    "url",
+                    "title",
+                    "page_info",
+                    "browser_errors"
+                  ],
+                  "projection_version": "browser-use-model-observation/v1alpha3"
+                },
+                "generation": 4,
+                "model": {
+                  "body_text_recovered": true,
+                  "budget": {
+                    "estimated_tokens": 1728,
+                    "estimated_total_bytes": 5341,
+                    "host_enriched": true,
+                    "max_characters": 8000,
+                    "max_tokens": 1800,
+                    "omitted": {
+                      "attributes": 231,
+                      "budget_nodes": 111,
+                      "decorative_svg_nodes": 11,
+                      "non_content_nodes": 103,
+                      "selector_details": 84,
+                      "visual_regions": 21
+                    },
+                    "reserved_transport_bytes": 4096,
+                    "serialized_bytes": 1245,
+                    "truncated": true
+                  },
+                  "capture": {
+                    "accessibility": "success",
+                    "dom": "success",
+                    "incomplete": false,
+                    "navigation_or_tree_changed": false,
+                    "screenshot": "skipped",
+                    "stale_action_guard": "latest_observation_and_generation_required; navigation_invalidates_element_ids"
+                  },
+                  "generation": 4,
+                  "mode": "interactive",
+                  "observation_id": 1,
+                  "projection_version": "browser-use-model-observation/v1alpha3",
+                  "snapshot_kind": "full",
+                  "text": "[About](https://about.google/?fg=1&utm_source=google-SG&utm_medium=referral&utm_campaign=hp-header)\nAbout\n[Store](https://store.google.com/SG?utm_source=hp_header&utm_medium=google_ooo&utm_campaign=GS100042&hl=en-SG)\nStore\n[Gmail](https://mail.google.com/mail/)\nGmail\n[Search for Images](https://www.google.com/imghp?hl=en)\nImages\n[Google apps](https://www.google.com.sg/intl/en/about/products)\n[Sign in](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/%3Fgoogle_abuse%3DGOOGLE_ABUSE_EXEMPTION%253DID%253D1c58a082eaa461ff:TM%253D1797247970:C%253D%253E:IP%253D2400:56a0:344:7f::7f4-:S%253DZ67upFvkX5JAvQoPqdpg8A%253B%2Bpath%253D/%253B%2Bdomain%253Dgoogle.com%253B%2Bexpires%253DMon,%2B14-Dec-2026%2B14:32:50%2BGMT&ec=futura_exp_og_so_72776762_e)\nSign in\nWhat's on your mind?\nAdd images\nAdd files\nCreate images\nCanvas\n4 Hydrogen • Everyday help\nAI Mode\nChoose what you’re giving feedback on\nSee more\nDelete\nReport inappropriate predictions\nCreate images\nAsk about files\nBrainstorm\nI'm Feeling Lucky\nGoogle offered in:\n[简体中文](https://www.google.com/setprefs?sig=0_IXS6OTwsUR4WnCcnwnWimsHWY6M%3D&hl=zh-CN&source=homepage&sa=X&ved=2ahUKEwiPmvi25tKYAxUi-DgGHffuIxsQ2ZgBegQIARAo)\n简体中文\n[Bahasa Melayu](https://www.google.com/setprefs?sig=0_IXS6OTwsUR4WnCcnwnWimsHWY6M%3D&hl=ms&source=homepage&sa=X&ved=2ahUKEwiPmvi25tKYAxUi-DgGHffuIxsQ2ZgBegQIARAp)\nBahasa Melayu\n[தமிழ்](https://www.google.com/setprefs?sig=0_IXS6OTwsUR4WnCcnwnWimsHWY6M%3D&hl=ta&s",
+                  "title": "Google",
+                  "url": "https://www.google.com/?google_abuse=GOOGLE_ABUSE_EXEMPTION%3DID%3D1c58a082eaa461ff:TM%3D1797247970:C%3D%3E:IP%3D2400:56a0:344:7f::7f4-:S%3DZ67upFvkX5JAvQoPqdpg8A%3B+path%3D/%3B+domain%3Dgoogle.com%3B+expires%3DMon,+14-Dec-2026+14:32:50+GMT",
+                  "visual_regions": [
+                    {
+                      "bounds": {
+                        "height": 7.203125,
+                        "width": 7.203125,
+                        "x": 1009.2578125,
+                        "y": 398.3984375
+                      },
+                      "frame_id": "3563470407F0EEC1BB19353FE99DD60D",
+                      "kind": "suspected_occlusion",
+                      "reason": "interactive_bounds_are_covered_or_propagated",
+                      "target_id": "3563470407F0EEC1BB19353FE99DD60D"
+                    }
+                  ]
+                },
+                "observation_id": 1,
+                "state": {
+                  "budget": {
+                    "delivered_characters": 23438,
+                    "estimated_tokens": 5860,
+                    "max_ax_nodes": 600,
+                    "max_characters": 120000,
+                    "max_nodes": 800,
+                    "max_tokens": 30000,
+                    "truncation_reason": null
+                  },
+                  "capture_versions": {
+                    "after": {
+                      "cache_generation": 3,
+                      "dom_tree_version": 3,
+                      "frame_tree_version": 15,
+                      "lifecycle_event_count": 30,
+                      "navigation_version": 1,
+                      "session_count": 1,
+                      "target_count": 2
+                    },
+                    "before": {
+                      "cache_generation": 3,
+                      "dom_tree_version": 3,
+                      "frame_tree_version": 15,
+                      "lifecycle_event_count": 30,
+                      "navigation_version": 1,
+                      "session_count": 1,
+                      "target_count": 2
+                    }
+                  },
+                  "captured_at_ms": 1797247971362,
+                  "compatibility_version": "browser-use-dom/v1alpha3",
+                  "generation": 4,
+                  "navigation_or_tree_changed_during_capture": false,
+                  "observation_incomplete": false,
+                  "truncated": false
+                }
+              },
+              "post_observe_error": null,
+              "ready_state": "complete",
+              "requested_url": "https://www.google.com/",
+              "timed_out": false,
+              "timeout_ms": 5000,
+              "title": "Google",
+              "wait_until": "interactive"
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "full_observation_count": 1,
+            "model_estimated_tokens": 1336,
+            "model_projection_bytes": 1245,
+            "omitted_attributes": 231,
+            "omitted_budget_nodes": 111,
+            "omitted_decorative_svg_nodes": 11,
+            "omitted_non_content_nodes": 103,
+            "omitted_selector_details": 84,
+            "omitted_visual_regions": 21,
+            "raw_result_bytes": 314891,
+            "request_bytes": 350,
+            "result_bytes": 314891,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 2277.799125
+          },
+          "session_id": "session-000001a27453a74d-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": null,
+            "mcp_wall_ms": 2279.55025,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 623,
+              "mcp_arguments": 93,
+              "service_request": 350,
+              "structured_before_telemetry": 3981
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 1.687834,
+            "server_retry_count": 0,
+            "service_ms": 2277.803209,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_navigate_1_fe2115ce",
+      "type": "tool_end"
+    },
+    {
+      "text": "Google homepage loaded. Session ",
+      "type": "thinking"
+    },
+    {
+      "text": "id: session-000001a27453a74d-000",
+      "type": "thinking"
+    },
+    {
+      "text": "0000000000001. Now I need to sea",
+      "type": "thinking"
+    },
+    {
+      "text": "rch for air quality index in Par",
+      "type": "thinking"
+    },
+    {
+      "text": "is. There's a search box (\"What'",
+      "type": "thinking"
+    },
+    {
+      "text": "s on your mind?\"). I'll input te",
+      "type": "thinking"
+    },
+    {
+      "text": "xt and submit with Enter in one ",
+      "type": "thinking"
+    },
+    {
+      "text": "run batch with post_observe.\n\nTh",
+      "type": "thinking"
+    },
+    {
+      "text": "e observed text is truncated; I ",
+      "type": "thinking"
+    },
+    {
+      "text": "need the search input index. The",
+      "type": "thinking"
+    },
+    {
+      "text": " navigate post_observe text didn",
+      "type": "thinking"
+    },
+    {
+      "text": "'t show indexes explicitly (it s",
+      "type": "thinking"
+    },
+    {
+      "text": "hows links). Let me do a run wit",
+      "type": "thinking"
+    },
+    {
+      "text": "h input action — I need the inde",
+      "type": "thinking"
+    },
+    {
+      "text": "x of the search input. The obser",
+      "type": "thinking"
+    },
+    {
+      "text": "ve didn't list numbered elements",
+      "type": "thinking"
+    },
+    {
+      "text": " in the text shown. I'll use fin",
+      "type": "thinking"
+    },
+    {
+      "text": "d_elements for textarea or use b",
+      "type": "thinking"
+    },
+    {
+      "text": "rowser_v2_run with find_elements",
+      "type": "thinking"
+    },
+    {
+      "text": " to get the search box index.\n\nA",
+      "type": "thinking"
+    },
+    {
+      "text": "ctually the post_observe compact",
+      "type": "thinking"
+    },
+    {
+      "text": " text didn't include index numbe",
+      "type": "thinking"
+    },
+    {
+      "text": "rs. Let me run find_elements wit",
+      "type": "thinking"
+    },
+    {
+      "text": "h selector \"textarea[name='q']\" ",
+      "type": "thinking"
+    },
+    {
+      "text": "or input search.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 1.56,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 15610
+    },
+    {
+      "arguments": "{\"batch\": {\"actions\": [{\"find_elements\": {\"attributes\": [\"id\", \"placeholder\", \"aria-label\", \"name\"], \"max_results\": 10, \"selector\": \"textarea, input[type='text'], [role='combobox']\"}}]}, \"session_id\": \"session-000001a27453a74d-0000000000000001\"}",
+      "name": "browser_v2_run",
+      "tool_call_id": "browser_v2_run_2_4ee0610a",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_run",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_run_2_4ee0610a",
+            "calls": {
+              "attempted": 2,
+              "dispatched": 2,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 2
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "9eb3384b-6bb2-4fc8-9358-1cc00f221f36",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "fbe43761-d676-4e79-9f60-74d1341ffb29",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "cfb920ae-e957-42d9-8a1e-5bdd9f2d9591",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_run_2_4ee0610a",
+                "characters": 1017,
+                "complete": true,
+                "delivered_characters": 1017,
+                "document_id": null,
+                "evidence_id": "element_text-9aa58f5efec71cf8",
+                "observation_id": null,
+                "pointer": null,
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a27453a74d-0000000000000001",
+                "source_kind": "element_text",
+                "target_id": null,
+                "text": "[\n  {\n    \"attributes\": {\n      \"aria-label\": \"Search\",\n      \"id\": \"ti6dpd\",\n      \"name\": \"q\",\n      \"placeholder\": \"\"\n    },\n    \"bounds\": {\n      \"height\": 28.0,\n      \"width\": 445.859375,\n      \"x\": 461.0,\n      \"y\": 391.0\n    },\n    \"element\": {\n      \"context\": null,\n      \"enabled\": true,\n      \"in_active_dialog\": false,\n      \"in_viewport\": true,\n      \"input_value\": null,\n      \"name\": \"Search\",\n      \"role\": \"combobox\",\n      \"semantic_value\": \"Search\",\n      \"tag\": \"textarea\",\n      \"text\": \"\",\n      \"text_truncated\": false,\n      \"visible\": true\n    },\n    \"index\": 507\n  },\n  {\n    \"attributes\": {\n      \"name\": \"csi\"\n    },\n    \"bounds\": null,\n    \"element\": {\n      \"context\": null,\n      \"enabled\": true,\n      \"in_active_dialog\": false,\n      \"in_viewport\": false,\n      \"input_value\": null,\n      \"name\": null,\n      \"role\": \"textbox\",\n      \"semantic_value\": null,\n      \"tag\": \"textarea\",\n      \"text\": \"\",\n      \"text_truncated\": false,\n      \"visible\": false\n    },\n    \"index\": 508\n  }\n]",
+                "truncation": {
+                  "reason": null,
+                  "truncated": false
+                },
+                "url": null
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 44949
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": true,
+              "fact_checks": [],
+              "original_task": "Check the current air quality index in Paris.",
+              "requirements": [
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "location",
+                    "group": "g1",
+                    "id": "c1",
+                    "object": "air quality index reading",
+                    "operator": "equal",
+                    "quantity": 1,
+                    "source": "air quality index in Paris",
+                    "value": "Paris"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "current value",
+                    "group": "g1",
+                    "id": "c2",
+                    "object": "air quality index reading",
+                    "operator": "present",
+                    "quantity": 1,
+                    "source": "current air quality index",
+                    "value": null
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                }
+              ],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [],
+            "constraints_verified": false,
+            "contract_complete": true,
+            "contract_issues": [],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": null,
+            "invalid_calls": 0,
+            "last_effect_status": null,
+            "navigations_used": 1,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": null,
+            "page_evidence_count": 1,
+            "page_url": null,
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 2,
+            "recovery": {
+              "category": null,
+              "max_same_state_retries": 1,
+              "next": "none",
+              "remaining_operations": 98
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 98,
+            "round_trips_used": 2,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": null,
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": null,
+              "result_scope_generation": 0,
+              "result_status": null,
+              "sort_evidence": null,
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 0
+            },
+            "sequence": 2,
+            "stale_recovery_count": 0,
+            "status": "ready",
+            "submission_stage": null,
+            "submission_status": null,
+            "surface": null,
+            "task_evidence_hint": null,
+            "verification_usage": {
+              "completion_tokens": 716,
+              "missing_usage": 0,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "4b45aec6-f783-4990-98c9-721c30b2ec69",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "b7a6a058-8b40-4702-b075-29e7c01f26e9",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 829,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "next_action": "use_returned_bounded_results_without_repeating_the_same_read",
+            "read_result_compacted": true,
+            "read_result_delivered_characters": 444,
+            "read_result_ready": true,
+            "text_reads": [
+              {
+                "action": "find_elements",
+                "delivered_rows": 2,
+                "next": "reuse_delivered_candidates; read_only_missing_attributes_or_candidates; do_not_infer_missing_values",
+                "omitted_rows": 0,
+                "partial_rows": 0,
+                "scope": "returned_candidates_not_entire_site",
+                "source_rows": 2,
+                "status": "available"
+              }
+            ]
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-3",
+          "result": {
+            "capability_id": "run",
+            "output": {
+              "batch": {
+                "final_focus_target_id": "3563470407F0EEC1BB19353FE99DD60D",
+                "final_url": "https://www.google.com/?google_abuse=GOOGLE_ABUSE_EXEMPTION%3DID%3D1c58a082eaa461ff:TM%3D1797247970:C%3D%3E:IP%3D2400:56a0:344:7f::7f4-:S%3DZ67upFvkX5JAvQoPqdpg8A%3B+path%3D/%3B+domain%3Dgoogle.com%3B+expires%3DMon,+14-Dec-2026+14:32:50+GMT",
+                "finished_at_ms": 1797247981967,
+                "initial_focus_target_id": "3563470407F0EEC1BB19353FE99DD60D",
+                "initial_url": "https://www.google.com/?google_abuse=GOOGLE_ABUSE_EXEMPTION%3DID%3D1c58a082eaa461ff:TM%3D1797247970:C%3D%3E:IP%3D2400:56a0:344:7f::7f4-:S%3DZ67upFvkX5JAvQoPqdpg8A%3B+path%3D/%3B+domain%3Dgoogle.com%3B+expires%3DMon,+14-Dec-2026+14:32:50+GMT",
+                "results": [
+                  {
+                    "action_index": 0,
+                    "action_name": "find_elements",
+                    "duration_ms": 3,
+                    "effect": "none",
+                    "finished_at_ms": 1797247981966,
+                    "page_generation": 5,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "[{\"attributes\":{\"aria-label\":\"Search\",\"id\":\"ti6dpd\",\"name\":\"q\"},\"element\":{\"enabled\":true,\"in_active_dialog\":false,\"in_viewport\":true,\"name\":\"Search\",\"role\":\"combobox\",\"tag\":\"textarea\",\"text\":\"\",\"text_truncated\":false,\"visible\":true},\"index\":507},{\"attributes\":{\"name\":\"csi\"},\"element\":{\"enabled\":true,\"in_active_dialog\":false,\"in_viewport\":false,\"role\":\"textbox\",\"tag\":\"textarea\",\"text\":\"\",\"text_truncated\":false,\"visible\":false},\"index\":508}]",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797247981963
+                  }
+                ],
+                "started_at_ms": 1797247981963,
+                "stopped_at": null,
+                "stopped_reason": "completed"
+              },
+              "post_observe": null,
+              "post_observe_error": null,
+              "post_wait": null,
+              "post_wait_error": null
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "raw_result_bytes": 2675,
+            "request_bytes": 606,
+            "result_bytes": 2675,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 4.599792
+          },
+          "session_id": "session-000001a27453a74d-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": 10580,
+            "mcp_wall_ms": 4.690458,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 266,
+              "mcp_arguments": 232,
+              "service_request": 606,
+              "structured_before_telemetry": 3026
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 0.034582999999999996,
+            "server_retry_count": 0,
+            "service_ms": 4.602333,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_run_2_4ee0610a",
+      "type": "tool_end"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 1.78,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 17802
+    },
+    {
+      "arguments": "{\"batch\": {\"actions\": [{\"click\": {\"index\": 507}}, {\"input\": {\"clear\": true, \"index\": 507, \"text\": \"air quality index Paris\"}}, {\"send_keys\": {\"keys\": \"Enter\"}}, {\"wait\": {\"seconds\": 3}}], \"wait_between_actions_ms\": 500}, \"post_observe\": true, \"session_id\": \"session-000001a27453a74d-0000000000000001\"}",
+      "name": "browser_v2_run",
+      "tool_call_id": "browser_v2_run_3_3a64f8c2",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_run",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_run_3_3a64f8c2",
+            "calls": {
+              "attempted": 3,
+              "dispatched": 3,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 3
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "9eb3384b-6bb2-4fc8-9358-1cc00f221f36",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "fbe43761-d676-4e79-9f60-74d1341ffb29",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "cfb920ae-e957-42d9-8a1e-5bdd9f2d9591",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "35ad01bb-c4a1-4d46-ac11-fc1f18099417",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_run_3_3a64f8c2",
+                "characters": 337,
+                "complete": false,
+                "delivered_characters": 337,
+                "document_id": null,
+                "evidence_id": "page_text-9f34dce51fa0954d",
+                "observation_id": 2,
+                "pointer": "/result/output/post_observe/model/text",
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a27453a74d-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "[1047]<textarea aria-autocomplete=\"both\" aria-controls=\"Alh6id\" aria-expanded=\"false\" aria-haspopup=\"false\" aria-label=\"Search\" aria-owns=\"Alh6id\" name=\"q\" placeholder=\"\" role=\"combobox\">Search</textarea>\n[1643]<div aria-label=\"Clear\" role=\"button\">Clear</div>\n[1656]<div aria-label=\"Search by voice\" role=\"button\">Search by voice</div>\n",
+                "truncation": {
+                  "reason": "source_limit",
+                  "truncated": true
+                },
+                "url": "https://www.google.com/search?q=air+quality+index+Paris&sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjh40NgR-UGI6fNp9qsqHrESFqfsw%3A1797247970732&source=hp&ei=4tMfa4-hK6Lw4-EP992P2QE&iflsig=AHSINFcAAAAAax_h8qVILh-6DYErNQSuVpSpQjgL4UYF&uact=5&oq=air+quality+index+Paris&gs_lp=Egdnd3Mtd2l6IhdhaXIgcXVhbGl0eSBpbmRleCBQYXJpczIFEAAYgAQyBRAAGIAEMgYQABgWGB4yCxAAGIAEGIoFGIYDMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyCxAAGIAEGIoFGIYDMggQABiABBiiBDIFEAAY7wVItghQugRYugRwAXgAkAEAmAGUAaABlAGqAQMwLjGwAQC4AQPIAQD4AQGYAgKgApoBqAIKwgIKEAAY…"
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 44949
+          },
+          "browser_page_state": {
+            "collection": {
+              "containers": [],
+              "continuation": "unknown_until_remaining_pages_or_container_are_checked",
+              "count_scope": "returned_sample",
+              "has_more": null,
+              "items": [],
+              "matched_item_count": 0,
+              "scroll_targets": [],
+              "status": "not_applicable",
+              "total_item_count": null,
+              "truncated": true,
+              "visible_item_count": 0
+            },
+            "content": {
+              "body_completeness": "unknown",
+              "expanded_controls": [
+                {
+                  "bounds": {
+                    "height": 50.0,
+                    "width": 702.0,
+                    "x": 199.5,
+                    "y": 27.0
+                  },
+                  "href": null,
+                  "id": "ti6dpd",
+                  "index": 1047,
+                  "name": "Search",
+                  "role": "combobox",
+                  "value": null
+                }
+              ],
+              "next": "use_named_region_for_missing_prose; an_observation_preview_is_not_the_full_body",
+              "regions": [],
+              "scroll_guidance": {
+                "advisory": true,
+                "allowed": false,
+                "blocked_reason": "form_pending",
+                "next": "resolve_the_blocking_state_before_scrolling",
+                "progress": null,
+                "requires": "a_named_missing_target_or_a_known_content_direction; distance_below_the_fold_is_not_a_reason",
+                "targets": []
+              }
+            },
+            "controls": {
+              "candidates": [],
+              "comboboxes": [
+                {
+                  "active_candidate": null,
+                  "active_descendant": null,
+                  "candidate_identity": "unknown",
+                  "commit_status": "empty",
+                  "confirmed_candidate": null,
+                  "entity_committed": false,
+                  "expanded": false,
+                  "next": "read_the_requested_candidate_and_current_value; typed_text_alone_does_not_confirm_selection",
+                  "target": {
+                    "disabled": null,
+                    "element_id": "page-2-element-2",
+                    "id": "ti6dpd",
+                    "index": 1047,
+                    "label": "Search",
+                    "name": "Search",
+                    "role": "combobox",
+                    "selected": null,
+                    "value": null
+                  }
+                }
+              ],
+              "completeness": "unknown",
+              "date_fields": [],
+              "date_state": {
+                "boundary_mode": "none",
+                "boundary_order": "unknown",
+                "commit_ready": false,
+                "completion_control": null,
+                "fields": [],
+                "matches_requested_dates": "unknown",
+                "next": "read_every_required_boundary_back_from_the_main_form_and_close_the_picker_before_submitting",
+                "observed_trip_mode": null,
+                "picker_open": false
+              },
+              "filters": {
+                "applied_controls": [],
+                "proves_task_constraints": false,
+                "result_alignment": "unknown"
+              },
+              "grids": [],
+              "primary_submit_control": {
+                "disabled": null,
+                "element_id": "page-2-element-2",
+                "id": "ti6dpd",
+                "index": 1047,
+                "label": "Search",
+                "name": "Search",
+                "role": "combobox",
+                "selected": null,
+                "value": null
+              },
+              "provenance": "returned_selectors",
+              "result_controls": [],
+              "selected_options": [],
+              "sort_headers": [],
+              "visible_headings": []
+            },
+            "dialog": null,
+            "evidence": {
+              "capture_incomplete": false,
+              "completeness": "partial",
+              "elements": [
+                {
+                  "bounds": {
+                    "height": 50.0,
+                    "width": 702.0,
+                    "x": 199.5,
+                    "y": 27.0
+                  },
+                  "href": null,
+                  "id": "ti6dpd",
+                  "index": 1047,
+                  "name": "Search",
+                  "role": "combobox",
+                  "value": null
+                },
+                {
+                  "bounds": {
+                    "height": 28.0,
+                    "width": 44.0,
+                    "x": 901.5,
+                    "y": 38.0
+                  },
+                  "href": null,
+                  "id": null,
+                  "index": 1643,
+                  "name": "Clear",
+                  "role": "button",
+                  "value": null
+                },
+                {
+                  "bounds": {
+                    "height": 24.0,
+                    "width": 40.0,
+                    "x": 950.5,
+                    "y": 40.0
+                  },
+                  "href": null,
+                  "id": null,
+                  "index": 1656,
+                  "name": "Search by voice",
+                  "role": "button",
+                  "value": null
+                },
+                {
+                  "id": "document",
+                  "index": 0,
+                  "text": "[targeted_dom]\n[4143]<a role=\"link\" name=\"Paris Air Quality Index (AQI) and France Air Pollution\n\nIQAir\nhttps://www.iqair.com › World › France › Ile-de-France\" href=\"/goto?url=CAESdwHEIkXXkHpNlULCGVPR2D56bmigwvIiDgEYKFhI14KNFs9Xe8VTOrCJ-PROfN_KzxTMCDBOJ-XDmk5Q-ZqeRG1ZoYMkFAxY5ONAKr9uk4RCgrc7l_XgGzpYP-ZP606oJs_7_nlXYmBSqv7AWT64NKqKnbRPPATn&gsessionid=REDACTED\"></a>\n[4151]<div role=\"listitem\" name=\"AI Mode\"></div>\n[4152]<div role=\"listitem\" name=\"A"
+                }
+              ],
+              "text_preview": "[targeted_dom]\n[4143]<a role=\"link\" name=\"Paris Air Quality Index (AQI) and France Air Pollution\n\nIQAir\nhttps://www.iqair.com › World › France › Ile-de-France\" href=\"/goto?url=CAESdwHEIkXXkHpNlULCGVPR2D56bmigwvIiDgEYKFhI14KNFs9Xe8VTOrCJ-PRO...",
+              "truncated": true
+            },
+            "form": {
+              "ambiguous_fields": [],
+              "field_count": 1,
+              "fields": [
+                {
+                  "active_descendant": null,
+                  "checked": null,
+                  "controls": null,
+                  "disabled": false,
+                  "element_id": "page-2-element-2",
+                  "expanded": false,
+                  "id": "ti6dpd",
+                  "index": 1047,
+                  "name": "Search",
+                  "required": false,
+                  "role": "combobox",
+                  "selected": null,
+                  "value": null
+                }
+              ],
+              "matched_field_count": 1,
+              "pending_fields": [
+                {
+                  "action": "input",
+                  "expected": "air quality index Paris",
+                  "index_stability": "unknown",
+                  "observed": null,
+                  "property": "value",
+                  "requested_index": 507,
+                  "status": "not_observed",
+                  "target": null,
+                  "target_resolution": "missing"
+                }
+              ],
+              "reusable_fields": [],
+              "submit_indexes": [
+                1656
+              ],
+              "truncated": true,
+              "verification_status": "unverified"
+            },
+            "host_state": "ready",
+            "last_effect": {
+              "action": "click",
+              "after_fingerprint": 2114948348509597485,
+              "before_fingerprint": null,
+              "control_transition": "unknown",
+              "desired_value": "air quality index Paris",
+              "field_checks": [
+                {
+                  "action": "input",
+                  "expected": "air quality index Paris",
+                  "index_stability": "unknown",
+                  "observed": null,
+                  "property": "value",
+                  "requested_index": 507,
+                  "status": "not_observed",
+                  "target": null,
+                  "target_resolution": "missing"
+                }
+              ],
+              "next_step": "observe_target_state",
+              "retryable": false,
+              "status": "not_observed",
+              "verification_required": true
+            },
+            "obstruction": {
+              "cleared": null,
+              "close_controls": [],
+              "consent_controls": {
+                "accept": [],
+                "reject": []
+              },
+              "executed_by": "the_next_counted_browser_v2_run; the_host_never_clicks_during_observation",
+              "kind": "none",
+              "recommended_action": "none",
+              "target": null,
+              "verification": "the_next_observation_must_show_the_obstruction_gone"
+            },
+            "page": {
+              "document_id": null,
+              "generation": 10,
+              "load_state": null,
+              "navigation_generation": 1,
+              "observation_id": 2,
+              "page_epoch": 2,
+              "session_id": "session-000001a27453a74d-0000000000000001",
+              "snapshot_kind": "full_or_unspecified",
+              "target_id": null,
+              "title": "air quality index Paris - Google Search",
+              "url": "https://www.google.com/search?q=air+quality+index+Paris&sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjh40NgR-UGI6fNp9qsqHrESFqfsw%3A1797247970732&source=hp&ei=4tMfa4-hK6Lw4-EP992P2QE&iflsig=AHSINFcAAAAAax_h8qVILh-6DYErNQSuVpSpQjgL4UYF&uact=5&oq=air+quality+index+Paris&gs_lp=Egdnd3Mtd2l6IhdhaXIgcXVhbGl0eSBpbmRleCBQYXJpczIFEAAYgAQyBRAAGIAEMgYQABgWGB4yCxAAGIAEGIoFGIYDMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyCxAAGIAEGIoFGIYDMggQABiABBiiBDIFEAAY7wVItghQugRYugRwAXgAkAEAmAGUAaABlAGqAQMwLjGwAQC4AQPIAQD4AQGYAgKgApoBqAIKwgIKEAAY…"
+            },
+            "pagination": [],
+            "recovery": {
+              "category": "form_uncommitted",
+              "requires_verification": true
+            },
+            "submission": {
+              "constraints_verified": false,
+              "next_required": "read_the_pending_field_back_from_a_fresh_observation_before_submitting",
+              "stage": "value_entered_uncommitted",
+              "stages": [
+                "target_located",
+                "value_entered",
+                "candidate_confirmed",
+                "value_readback",
+                "submitted",
+                "results_ready",
+                "constraints_verified"
+              ],
+              "status": "uncommitted"
+            },
+            "surface": "form",
+            "tables": [],
+            "target_state": {
+              "field_status": "unverified",
+              "next": "verify_only_pending_fields_without_replaying_unknown_effects",
+              "pending_field_count": 1,
+              "result_status": "not_applicable",
+              "reuse_returned_facts": true,
+              "reuse_verified_fields": [],
+              "submission_status": "uncommitted"
+            },
+            "version": "browser-page-state/v1"
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": true,
+              "fact_checks": [],
+              "original_task": "Check the current air quality index in Paris.",
+              "requirements": [
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "location",
+                    "group": "g1",
+                    "id": "c1",
+                    "object": "air quality index reading",
+                    "operator": "equal",
+                    "quantity": 1,
+                    "source": "air quality index in Paris",
+                    "value": "Paris"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "current value",
+                    "group": "g1",
+                    "id": "c2",
+                    "object": "air quality index reading",
+                    "operator": "present",
+                    "quantity": 1,
+                    "source": "current air quality index",
+                    "value": null
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                }
+              ],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [],
+            "constraints_verified": false,
+            "contract_complete": true,
+            "contract_issues": [],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": 10,
+            "invalid_calls": 0,
+            "last_effect_status": "not_observed",
+            "navigations_used": 1,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": 2,
+            "page_evidence_count": 2,
+            "page_url": "https://www.google.com/search?q=air+quality+index+Paris&sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjh40NgR-UGI6fNp9qsqHrESFqfsw%3A1797247970732&source=hp&ei=4tMfa4-hK6Lw4-EP992P2QE&iflsig=AHSINFcAAAAAax_h8qVILh-6DYErNQSuVpSpQjgL4UYF&uact=5&oq=air+quality+index+Paris&gs_lp=Egdnd3Mtd2l6IhdhaXIgcXVhbGl0eSBpbmRleCBQYXJpczIFEAAYgAQyBRAAGIAEMgYQABgWGB4yCxAAGIAEGIoFGIYDMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyCxAAGIAEGIoFGIYDMggQABiABBiiBDIFEAAY7wVItghQugRYugRwAXgAkAEAmAGUAaABlAGqAQMwLjGwAQC4AQPIAQD4AQGYAgKgApoBqAIKwgIKEAAY…",
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 6,
+            "recovery": {
+              "category": "form_uncommitted",
+              "max_same_state_retries": 1,
+              "next": "Observe the original target field, confirm committed value and submit state; do not repeat typing into a different field.",
+              "remaining_operations": 97
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 97,
+            "round_trips_used": 3,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": {
+                "pagination": [],
+                "scroll_targets": []
+              },
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": "unknown",
+              "result_scope_generation": 0,
+              "result_status": "not_applicable",
+              "sort_evidence": [],
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 1
+            },
+            "sequence": 3,
+            "stale_recovery_count": 0,
+            "status": "in_progress",
+            "submission_stage": "value_entered_uncommitted",
+            "submission_status": "uncommitted",
+            "surface": "form",
+            "task_evidence_hint": null,
+            "verification_usage": {
+              "completion_tokens": 1423,
+              "missing_usage": 0,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "4b45aec6-f783-4990-98c9-721c30b2ec69",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "b7a6a058-8b40-4702-b075-29e7c01f26e9",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "fa632d03-a8aa-4285-94c5-051c1a8dc9ea",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 2186,
+              "requests": 3,
+              "token_budget": 32000,
+              "verifier_model": "ydy-kimi-K3"
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "continuation": {
+            "base_observation_id": 2,
+            "delta_fallback_reason": "navigation_changed",
+            "generation": 10,
+            "kind": "observe_delta",
+            "next_arguments": {
+              "delta_from_observation_id": 2,
+              "mode": "interactive",
+              "projection": "semantic_v1",
+              "session_id": "session-000001a27453a74d-0000000000000001"
+            },
+            "next_tool": "browser_observe",
+            "snapshot_kind": "full",
+            "source": "post_observe"
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "diagnostic_reasons": [
+              "preview_truncated",
+              "target_missing"
+            ],
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "document_generation": 1,
+            "host_features": {
+              "control_guidance": true,
+              "cookie_policy": "user_decision",
+              "evidence_recovery": true,
+              "popup_guidance": true
+            },
+            "next_action": "keep_the_first_candidate_that_meets_all_task_constraints; if_the_list_already_proves_every_required_constraint_answer_from_it; open_details_only_for_a_missing_required_constraint; do_not_scroll_requery_or_collect_alternatives",
+            "page_epoch": 2,
+            "recovery": {
+              "elapsed_ms": 2054,
+              "error": null,
+              "gap": "target_missing",
+              "host_read_requests": 2,
+              "outcome": "recovered",
+              "plan": "targeted_find",
+              "returned_bytes": 20012,
+              "scope": "one_bounded_read_only_plan_per_observation",
+              "skipped_reason": null,
+              "stabilized": true
+            },
+            "retryable": false,
+            "scroll_guidance": {
+              "advisory": true,
+              "allowed": false,
+              "blocked_reason": "form_pending",
+              "next": "resolve_the_blocking_state_before_scrolling",
+              "progress": null,
+              "requires": "a_named_missing_target_or_a_known_content_direction; distance_below_the_fold_is_not_a_reason",
+              "targets": []
+            },
+            "semantic_coverage": "recovered",
+            "semantic_reason": "collection_primary_content_recovered",
+            "state": "ready",
+            "submission": {
+              "constraints_verified": false,
+              "next_required": "read_the_pending_field_back_from_a_fresh_observation_before_submitting",
+              "stage": "value_entered_uncommitted",
+              "stages": [
+                "target_located",
+                "value_entered",
+                "candidate_confirmed",
+                "value_readback",
+                "submitted",
+                "results_ready",
+                "constraints_verified"
+              ],
+              "status": "uncommitted"
+            },
+            "targeted_dom": {
+              "delivered_characters": 156,
+              "inspected_candidates": 56,
+              "selector_indexes": [
+                4143,
+                4151,
+                4152,
+                4153,
+                4154,
+                4155,
+                4156,
+                4157
+              ],
+              "total_matches": 56,
+              "truncated": true
+            },
+            "targeted_dom_fallback_used": true
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-4",
+          "result": {
+            "capability_id": "run",
+            "output": {
+              "batch": {
+                "final_focus_target_id": "3563470407F0EEC1BB19353FE99DD60D",
+                "final_url": "https://www.google.com/search?q=air+quality+index+Paris&sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjh40NgR-UGI6fNp9qsqHrESFqfsw%3A1797247970732&source=hp&ei=4tMfa4-hK6Lw4-EP992P2QE&iflsig=AHSINFcAAAAAax_h8qVILh-6DYErNQSuVpSpQjgL4UYF&uact=5&oq=air+quality+index+Paris&gs_lp=Egdnd3Mtd2l6IhdhaXIgcXVhbGl0eSBpbmRleCBQYXJpczIFEAAYgAQyBRAAGIAEMgYQABgWGB4yCxAAGIAEGIoFGIYDMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyCxAAGIAEGIoFGIYDMggQABiABBiiBDIFEAAY7wVItghQugRYugRwAXgAkAEAmAGUAaABlAGqAQMwLjGwAQC4AQPIAQD4AQGYAgKgApoBqAIKwgIKEAAYAxiPARjqApgDAuIDBBgAIF3iAwQYACBe4gMEGAAgX-IDBBgAIGDiAwQYACBh4gMEGAAgYvEFnkgmv_wIX-GSBwMxLjGgB6YFsgcDMC4xuAeXAcIHAzAuMsgHBIAIAQ&sclient=gws-wiz&sei=9dMfa-feF7eRseMP3KqR6Ao",
+                "finished_at_ms": 1797247991624,
+                "initial_focus_target_id": "3563470407F0EEC1BB19353FE99DD60D",
+                "initial_url": "https://www.google.com/?google_abuse=GOOGLE_ABUSE_EXEMPTION%3DID%3D1c58a082eaa461ff:TM%3D1797247970:C%3D%3E:IP%3D2400:56a0:344:7f::7f4-:S%3DZ67upFvkX5JAvQoPqdpg8A%3B+path%3D/%3B+domain%3Dgoogle.com%3B+expires%3DMon,+14-Dec-2026+14:32:50+GMT",
+                "results": [
+                  {
+                    "action_index": 0,
+                    "action_name": "click",
+                    "duration_ms": 177,
+                    "effect": "unknown",
+                    "finished_at_ms": 1797247988102,
+                    "page_generation": 5,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "Clicked element",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797247987925
+                  },
+                  {
+                    "action_index": 1,
+                    "action_name": "input",
+                    "duration_ms": 11,
+                    "effect": "local_page",
+                    "finished_at_ms": 1797247988614,
+                    "page_generation": 5,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "Entered `air quality index Paris`",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797247988603
+                  },
+                  {
+                    "action_index": 2,
+                    "action_name": "send_keys",
+                    "duration_ms": 2,
+                    "effect": "unknown",
+                    "finished_at_ms": 1797247989120,
+                    "page_generation": 5,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "Sent keys `Enter`",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797247989118
+                  },
+                  {
+                    "action_index": 3,
+                    "action_name": "wait",
+                    "duration_ms": 2001,
+                    "effect": "none",
+                    "finished_at_ms": 1797247991623,
+                    "page_generation": 9,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "Waited 3 seconds",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797247989622
+                  }
+                ],
+                "started_at_ms": 1797247987924,
+                "stopped_at": 3,
+                "stopped_reason": "url_changed"
+              },
+              "post_observe": {
+                "delivery": {
+                  "full_mode_flag": "--full-observe-output",
+                  "mode": "compact",
+                  "omitted_duplicated_state_fields": [
+                    "llm_representation",
+                    "markdown",
+                    "selector_map",
+                    "nodes",
+                    "ax_nodes",
+                    "screenshot",
+                    "tabs",
+                    "url",
+                    "title",
+                    "page_info",
+                    "browser_errors"
+                  ],
+                  "projection_version": "browser-use-model-observation/v1alpha3"
+                },
+                "generation": 10,
+                "model": {
+                  "base_observation_id": 1,
+                  "budget": {
+                    "estimated_tokens": 1727,
+                    "estimated_total_bytes": 6721,
+                    "host_enriched": true,
+                    "max_characters": 8000,
+                    "max_tokens": 1800,
+                    "omitted": {
+                      "attributes": 899,
+                      "budget_nodes": 352,
+                      "decorative_svg_nodes": 29,
+                      "non_content_nodes": 417,
+                      "selector_details": 241,
+                      "visual_regions": 99
+                    },
+                    "reserved_transport_bytes": 4096,
+                    "serialized_bytes": 2625,
+                    "truncated": true
+                  },
+                  "capture": {
+                    "accessibility": "success",
+                    "dom": "success",
+                    "incomplete": false,
+                    "navigation_or_tree_changed": true,
+                    "screenshot": "skipped",
+                    "stale_action_guard": "latest_observation_and_generation_required; navigation_invalidates_element_ids"
+                  },
+                  "delta_fallback_reason": "navigation_changed",
+                  "generation": 10,
+                  "mode": "interactive",
+                  "observation_id": 2,
+                  "projection_version": "browser-use-model-observation/v1alpha3",
+                  "selectors": [
+                    {
+                      "attributes": {
+                        "aria-expanded": "false",
+                        "id": "ti6dpd"
+                      },
+                      "bounds": {
+                        "height": 50.0,
+                        "width": 702.0,
+                        "x": 199.5,
+                        "y": 27.0
+                      },
+                      "element_id": "page-2-element-2",
+                      "index": 1047,
+                      "name": "Search",
+                      "node_id": "observation-2-node-1047",
+                      "role": "combobox",
+                      "tag_name": "textarea"
+                    },
+                    {
+                      "bounds": {
+                        "height": 28.0,
+                        "width": 44.0,
+                        "x": 901.5,
+                        "y": 38.0
+                      },
+                      "element_id": "page-2-element-168",
+                      "index": 1643,
+                      "name": "Clear",
+                      "node_id": "observation-2-node-1643",
+                      "role": "button",
+                      "tag_name": "div"
+                    },
+                    {
+                      "bounds": {
+                        "height": 24.0,
+                        "width": 40.0,
+                        "x": 950.5,
+                        "y": 40.0
+                      },
+                      "element_id": "page-2-element-169",
+                      "index": 1656,
+                      "name": "Search by voice",
+                      "node_id": "observation-2-node-1656",
+                      "role": "button",
+                      "tag_name": "div"
+                    }
+                  ],
+                  "snapshot_kind": "full",
+                  "targeted_dom_recovered": true,
+                  "text": "[targeted_dom]\n[4143]<a role=\"link\" name=\"Paris Air Quality Index (AQI) and France Air Pollution\n\nIQAir\nhttps://www.iqair.com › World › France › Ile-de-France\" href=\"/goto?url=CAESdwHEIkXXkHpNlULCGVPR2D56bmigwvIiDgEYKFhI14KNFs9Xe8VTOrCJ-PROfN_KzxTMCDBOJ-XDmk5Q-ZqeRG1ZoYMkFAxY5ONAKr9uk4RCgrc7l_XgGzpYP-ZP606oJs_7_nlXYmBSqv7AWT64NKqKnbRPPATn&gsessionid=REDACTED\"></a>\n[4151]<div role=\"listitem\" name=\"AI Mode\"></div>\n[4152]<div role=\"listitem\" name=\"A",
+                  "title": "air quality index Paris - Google Search",
+                  "url": "https://www.google.com/search?q=air+quality+index+Paris&sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjh40NgR-UGI6fNp9qsqHrESFqfsw%3A1797247970732&source=hp&ei=4tMfa4-hK6Lw4-EP992P2QE&iflsig=AHSINFcAAAAAax_h8qVILh-6DYErNQSuVpSpQjgL4UYF&uact=5&oq=air+quality+index+Paris&gs_lp=Egdnd3Mtd2l6IhdhaXIgcXVhbGl0eSBpbmRleCBQYXJpczIFEAAYgAQyBRAAGIAEMgYQABgWGB4yCxAAGIAEGIoFGIYDMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyCxAAGIAEGIoFGIYDMggQABiABBiiBDIFEAAY7wVItghQugRYugRwAXgAkAEAmAGUAaABlAGqAQMwLjGwAQC4AQPIAQD4AQGYAgKgApoBqAIKwgIKEAAY…",
+                  "visual_regions": [
+                    {
+                      "bounds": {
+                        "height": 33.0,
+                        "width": 576.46875,
+                        "x": 198.5,
+                        "y": 1896.0
+                      },
+                      "frame_id": "3563470407F0EEC1BB19353FE99DD60D",
+                      "kind": "map",
+                      "reason": "spatial_relationships_require_pixels",
+                      "selector_index": 1297,
+                      "target_id": "3563470407F0EEC1BB19353FE99DD60D"
+                    }
+                  ]
+                },
+                "observation_id": 2,
+                "state": {
+                  "budget": {
+                    "delivered_characters": 104326,
+                    "estimated_tokens": 26082,
+                    "max_ax_nodes": 600,
+                    "max_characters": 120000,
+                    "max_nodes": 800,
+                    "max_tokens": 30000,
+                    "truncation_reason": "max_nodes"
+                  },
+                  "capture_versions": {
+                    "after": {
+                      "cache_generation": 9,
+                      "dom_tree_version": 57,
+                      "frame_tree_version": 41,
+                      "lifecycle_event_count": 50,
+                      "navigation_version": 3,
+                      "session_count": 2,
+                      "target_count": 3
+                    },
+                    "before": {
+                      "cache_generation": 9,
+                      "dom_tree_version": 57,
+                      "frame_tree_version": 40,
+                      "lifecycle_event_count": 50,
+                      "navigation_version": 3,
+                      "session_count": 1,
+                      "target_count": 2
+                    }
+                  },
+                  "captured_at_ms": 1797247992795,
+                  "compatibility_version": "browser-use-dom/v1alpha3",
+                  "generation": 10,
+                  "navigation_or_tree_changed_during_capture": true,
+                  "observation_incomplete": false,
+                  "truncated": true
+                }
+              },
+              "post_observe_error": null,
+              "post_wait": {
+                "elapsed_ms": 800
+              },
+              "post_wait_error": null
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "full_observation_count": 1,
+            "model_estimated_tokens": 1681,
+            "model_projection_bytes": 2625,
+            "omitted_attributes": 899,
+            "omitted_budget_nodes": 352,
+            "omitted_decorative_svg_nodes": 29,
+            "omitted_non_content_nodes": 417,
+            "omitted_selector_details": 241,
+            "omitted_visual_regions": 99,
+            "raw_result_bytes": 1191271,
+            "request_bytes": 894,
+            "result_bytes": 1191271,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 4889.239458000001
+          },
+          "session_id": "session-000001a27453a74d-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": 5957,
+            "mcp_wall_ms": 4894.718291,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 642,
+              "mcp_arguments": 504,
+              "service_request": 894,
+              "structured_before_telemetry": 7900
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 5.431166,
+            "server_retry_count": 0,
+            "service_ms": 4889.241959,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_run_3_3a64f8c2",
+      "type": "tool_end"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 2.43,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 24293
+    },
+    {
+      "text": "搜索已完成并进入结果页，但页面证据被截断，我需要读取搜索结果正文以获取巴黎当前空气质量指数。",
+      "type": "assistant_delta"
+    },
+    {
+      "arguments": "{\"batch\": {\"actions\": [{\"page_markdown\": {}}]}, \"session_id\": \"session-000001a27453a74d-0000000000000001\"}",
+      "name": "browser_v2_run",
+      "tool_call_id": "browser_v2_run_4_a4189b5c",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_run",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_run_4_a4189b5c",
+            "calls": {
+              "attempted": 4,
+              "dispatched": 4,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 4
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "9eb3384b-6bb2-4fc8-9358-1cc00f221f36",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "fbe43761-d676-4e79-9f60-74d1341ffb29",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "cfb920ae-e957-42d9-8a1e-5bdd9f2d9591",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "35ad01bb-c4a1-4d46-ac11-fc1f18099417",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "d1d7e8e0-ee93-4f4d-b20f-76257340a58a",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_run_4_a4189b5c",
+                "characters": 17018,
+                "complete": true,
+                "delivered_characters": 17018,
+                "document_id": null,
+                "evidence_id": "page_text-35d64d0088554605",
+                "observation_id": null,
+                "pointer": null,
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a27453a74d-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "Skip to main content\n[Accessibility help](https://support.google.com/websearch/answer/181196?hl=en-SG)\nAccessibility help\n[Go to Google Home](https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8QPHoECAcQBA)\nAdd images\nAdd files\nCreate images\nCanvas\n4 Hydrogen • Everyday help\nPress\n/\nto jump to the search box\nair quality index Paris\nAI Mode\nChoose what you’re giving feedback on\nDelete\nSee more\nReport inappropriate predictions\nQuick Settings\n[Google apps](https://www.google.com.sg/intl/en/about/products?tab=wh)\n[Sign in](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3Dair%2Bquality%2Bindex%2BParis%26sca_esv%3D399a82cf946c9c0b%26sxsrf%3DAKL5yDjh40NgR-UGI6fNp9qsqHrESFqfsw%253A1797247970732%26source%3Dhp%26ei%3D4tMfa4-hK6Lw4-EP992P2QE%26iflsig%3DAHSINFcAAAAAax_h8qVILh-6DYErNQSuVpSpQjgL4UYF%26uact%3D5%26oq%3Dair%2Bquality%2Bindex%2BParis%26gs_lp%3DEgdnd3Mtd2l6IhdhaXIgcXVhbGl0eSBpbmRleCBQYXJpczIFEAAYgAQyBRAAGIAEMgYQABgWGB4yCxAAGIAEGIoFGIYDMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyCxAAGIAEGIoFGIYDMggQABiABBiiBDIFEAAY7wVItghQugRYugRwAXgAkAEAmAGUAaABlAGqAQMwLjGwAQC4AQPIAQD4AQGYAgKgApoBqAIKwgIKEAAYAxiPARjqApgDAuIDBBgAIF3iAwQYACBe4gMEGAAgX-IDBBgAIGDiAwQYACBh4gMEGAAgYvEFnkgmv_wIX-GSBwMxLjGgB6YFsgcDMC4xuAeXAcIHAzAuMsgHBIAIAQ%26sclient%3Dgws-wiz%26sei%3D9dMfa-feF7eRseMP3KqR6Ao&ec=futura_srp_og_si_72236_p)\nSign in\n[AI Mode](/search?q=air+quality+index+Paris&sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&udm=50&source=hp&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVYVqWhjlaPNkJQ1hF_qwOth9dnviy2htmZL8tVaH9iyaTeiNyb4v8WnVRhTVbfDY2YnCTqayB7RLI3qyeIizbVe1F_B7AjuNc0HtK9mnjF53idx9tbF93X4SGfRDQBmzMoVP8C-IXkv5-txXkhI16tR8RmhfPO35DE7W3aqbiduE2b281g&aep=1&ntc=1&cs=1&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8Q2J8OegQIFRAD)\nAI Mode\nAll\n[Images](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVYVqWhjlaPNkJQ1hF_qwOth9dnviy2htmZL8tVaH9iyaTeiNyb4v8WnVRhTVbfDY2YnCTqayB7RLI3qyeIizbVe1F_B7AjuNc0HtK9mnjF53idx9tbF93X4SGfRDQBmzMoVP8C-IXkv5-txXkhI16tR8RmhfPO35DE7W3aqbiduE2b281g&q=air+quality+index+Paris&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8QtKgLegQIGxAB)\nImages\n[News](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&q=air+quality+index+Paris&tbm=nws&source=lnms&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVYVqWhjlaPNkJQ1hF_qwOth9dnviy2htmZL8tVaH9iyaTeiNyb4v8WnVRhTVbfDY2YnCTqayB7RLI3qyeIizbVe1F_B7AjuNc0HtK9mnjF53idx9tbF93X4SGfRDQBmzMoVP8C-IXkv5-txXkhI16tR8RmhfPO35DE7W3aqbiduE2b281g&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8Q0pQJegQIGhAB)\nNews\n[Forums](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&udm=forums&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVYVqWhjlaPNkJQ1hF_qwOth9dnviy2htmZL8tVaH9iyaTeiNyb4v8WnVRhTVbfDY2YnCTqayB7RLI3qyeIizbVe1F_B7AjuNc0HtK9mnjF53idx9tbF93X4SGfRDQBmzMoVP8C-IXkv5-txXkhI16tR8RmhfPO35DE7W3aqbiduE2b281g&q=air+quality+index+Paris&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8Qs6gLegQIGRAB)\nForums\n[Videos](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&udm=vids&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVYVqWhjlaPNkJQ1hF_qwOth9dnviy2htmZL8tVaH9iyaTeiNyb4v8WnVRhTVbfDY2YnCTqayB7RLI3qyeIizbVe1F_B7AjuNc0HtK9mnjF53idx9tbF93X4SGfRDQBmzMoVP8C-IXkv5-txXkhI16tR8RmhfPO35DE7W3aqbiduE2b281g&q=air+quality+index+Paris&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8QtKgLegQIGBAB)\nVideos\n[Shopping](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&udm=28&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVYVqWhjlaPNkJQ1hF_qwOth9dnviy2htmZL8tVaH9iyaTeiNyb4v8WnVRhTVbfDY2YnCTqayB7RLI3qyeIizbVe1F_B7AjuNc0HtK9mnjF53idx9tbF93X4SGfRDQBmzMoVP8C-IXkv5-txXkhI16tR8RmhfPO35DE7W3aqbiduE2b281g&q=air+quality+index+Paris&ved=1t:220175&ictx=111)\nShopping\nMore\nShort videos\nMaps\nBooks\nWeb\nTools\nAI Mode\nAll\nAll results\nImages\nNews\nForums\nVideos\nShopping\n# Search Results\nSearch Results\nAny time\nPast hour\nPast 24 hours\nPast week\nPast month\nPast year\nCustom range...\nCustomised date range\nFrom\nTo\nGo\nAll results\nVerbatim\nAdvanced Search\nAbout 107,000,000 results\n(0.27s)\nCtrl+Shift+X to select\nBack\nAI Mode conversation\nYou said: air quality index Paris\nair quality index Paris\nAI Overview\nAI Mode replied:\nParis's Air Quality Index (AQI) is sitting around\n[Highlight start]\n51 to 82 (Moderate)\n[Highlight end]\n. According to\n[IQAir Paris](/goto?url=CAESegHEIkXXvhHcMS71_JpH4twIgjmwmpk9jp4ABIqF_8ayarUBj1VSi5TEmH9-iaZTLJzvqCzJgugUOBUJpbuKaplov5nVw8ZvJumtYYOje37ZNGtZvQdwOPQs9Hm246FohICpZdc9QZHDAswOoA9sKWVL1kE9Rr5m1BuS)\nIQAir Paris\n, the reading is\n51\nwith\nPM2.5 at 9.4 µg/m³\nand\nPM10 at 15.8 µg/m³\n, while\n[AQICN Paris](/goto?url=CAESVQHEIkXXTXTKLWA0EmcMjWHwK57LlwiklSDCfR6hFqrnz7CkWd9ddcI_UEBkoeL5xn-Henn3Bt1BErycMrBE2TpWcy8ViTK7jMwDq6j0_WEvwkhmvxY)\nAQICN Paris\nlists a recent reading of\n82 (Moderate)\n.\n[IQAir](/goto?url=CAESegHEIkXXvhHcMS71_JpH4twIgjmwmpk9jp4ABIqF_8ayarUBj1VSi5TEmH9-iaZTLJzvqCzJgugUOBUJpbuKaplov5nVw8ZvJumtYYOje37ZNGtZvQdwOPQs9Hm246FohICpZdc9QZHDAswOoA9sKWVL1kE9Rr5m1BuS)\nIQAir\n+1\nCurrent status:\nModerate (51–82 AQI), typical for a busy European city and generally fine for most people, though very sensitive groups may notice mild effects if levels climb higher.\n[aqicn.org](/goto?url=CAESVQHEIkXXTXTKLWA0EmcMjWHwK57LlwiklSDCfR6hFqrnz7CkWd9ddcI_UEBkoeL5xn-Henn3Bt1BErycMrBE2TpWcy8ViTK7jMwDq6j0_WEvwkhmvxY)\naqicn.org\n+2\nKey particles:\nPM2.5 is around\n9.4 µg/m³\nand PM10 is around\n15.8 µg/m³\n.\n[IQAir](/goto?url=CAESegHEIkXXvhHcMS71_JpH4twIgjmwmpk9jp4ABIqF_8ayarUBj1VSi5TEmH9-iaZTLJzvqCzJgugUOBUJpbuKaplov5nVw8ZvJumtYYOje37ZNGtZvQdwOPQs9Hm246FohICpZdc9QZHDAswOoA9sKWVL1kE9Rr5m1BuS)\nIQAir\nTrend:\nForecasts show AQI gradually ticking up over the next couple of days (into the 60s–90s+, and briefly crossing 100 later in the forecast window) alongside cold temperatures and light winds.\nIQAir\nAre you planning\noutdoor activities\nin Paris soon, or checking on\nhealth sensitivities\nlike asthma? Let me know if you want a\nmulti-day forecast breakdown\nor tips on\navoiding higher-pollution spots\naround the city.\nCopied to clipboard\nFailed to copy to clipboard. Try again later.\nCopied\nFailed to copy\nCopy\nShare\nGood response\nBad response\nMore\nAbout this response\nAbout your location\n[Paris Air Quality Index (AQI) and France Air Pollution | IQAir India](/goto?url=CAESegHEIkXXvhHcMS71_JpH4twIgjmwmpk9jp4ABIqF_8ayarUBj1VSi5TEmH9-iaZTLJzvqCzJgugUOBUJpbuKaplov5nVw8ZvJumtYYOje37ZNGtZvQdwOPQs9Hm246FohICpZdc9QZHDAswOoA9sKWVL1kE9Rr5m1BuS)\nIQAir\nParis Air Quality Index (AQI) and France Air Pollution | IQAir India\n# Air quality index (AQI⁺) and PM2.5 air pollution in Paris • 15.4M Followers • 02:00, Dec 05 Local time Data attribution 3 statio...\n[Paris Air Pollution: Real](/goto?url=CAESVQHEIkXXTXTKLWA0EmcMjWHwK57LlwiklSDCfR6hFqrnz7CkWd9ddcI_UEBkoeL5xn-Henn3Bt1BErycMrBE2TpWcy8ViTK7jMwDq6j0_WEvwkhmvxY)\naqicn.org\nParis Air Pollution: Real\nParis Air Pollution: Real-time Air Quality Index 🇯🇵 🇪🇸 🇰🇷 🇷🇺 🇭🇰 🇫🇷 🇩🇪 🇧🇷 🇻🇳 🇮🇹 🇮🇩 🇳🇱 🇮🇷 🇹🇭 🇭🇺 🇬🇷 ...\nInternational Business Times\nParis Air Quality Index Is Terrible Right Now: Here's The AQI Reading ...\nMeasurements below 50 are considered normal, while levels between 50 and 101 are typical in urban areas. When the AQI rises above ...\nShow all\nShow less\niqair.com\naqicn.org\nibtimes.com\nShow more\nMy Ad Centre\n## Web result with site links\nWeb result with site links\n[Paris Air Quality Index (AQI) and France Air Pollution IQAir https://www.iqair.com › World › France › Ile-de-France](/goto?url=CAESdwHEIkXXkHpNlULCGVPR2D56bmigwvIiDgEYKFhI14KNFs9Xe8VTOrCJ-PROfN_KzxTMCDBOJ-XDmk5Q-ZqeRG1ZoYMkFAxY5ONAKr9uk4RCgrc7l_XgGzpYP-ZP606oJs_7_nlXYmBSqv7AWT64NKqKnbRPPATn&gsessionid=REDACTED)\n### Paris Air Quality Index (AQI) and France Air Pollution\nParis Air Quality Index (AQI) and France Air Pollution\nIQAir\nhttps://www.iqair.com\n› World › France › Ile-de-France\nIQAir\nhttps://www.iqair.com\n› World › France › Ile-de-France\nThe current\nair quality\nin\nParis\nis considered good.\nAir pollution\nlevels are low and there are no expected health risks, making it a good time to enjoy normal ...\n| Air quality in Paris Paris Air Quality Index (AQI) is now Good. Get real-time, historical ... |\n| Qualité de l'air à Paris Quelle est la qualité de l'air actuellement à Paris? ... La ... |\n| More results from iqair.com » |\nPeople also ask\nWhat is the air quality in Paris today?\nAn error has occurred. Please try again later.\nWhy is the air quality so poor in Paris now?\nAn error has occurred. Please try again later.\nHow clean is the air in Paris?\nAn error has occurred. Please try again later.\nWhat is the current average air quality index (AQI) in Paris?\nAn error has occurred. Please try again later.\n## Web results\nWeb results\n[Paris Air Pollution: Real-time Air Quality Index (AQI) aqicn.org https://aqicn.org › city › paris](/goto?url=CAESWAHEIkXXvRiQNZvGeZEv3oEaFUzY2RMr41eLB4SEMqAuASZkSrrSas2S3COXZuSLG0W_CRhB8KOI1E6C2QAoYZm-EeyowYtK_Zpl_nuyq0NPlf1b_GbqXNs&gsessionid=REDACTED)\n### Paris Air Pollution: Real-time Air Quality Index (AQI)\nParis Air Pollution: Real-time Air Quality Index (AQI)\naqicn.org\nhttps://aqicn.org\n› city › paris\naqicn.org\nhttps://aqicn.org\n› city › paris\nReal-time Air Quality Index (AQI\n) 51 Paris PM25 (fine particulate matter) 20 100 PM10 AQI 21 Paris PM10. AQI 25 Paris NO2 (nitrogen dioxide)\n[Paris Air Quality Index (AQI) : Real-Time Air Pollution AQI.in https://www.aqi.in › ... › France › Ile De France](/goto?url=CAESdQHEIkXXe8_w8QgHCAzLBHcVjk-uWHerKiSc3GUBdZl9RUfRULF_Rk57DoHjD23y2oeD_EaxCvw79REPgx1g9doonZCgUnpIzSV3z38gK4T-33NSNBJCgmJCXYR7Kx8tXP8tB7APSQwqq1jd63JN-EoVWGGfjQ&gsessionid=REDACTED)\n### Paris Air Quality Index (AQI) : Real-Time Air Pollution\nParis Air Quality Index (AQI) : Real-Time Air Pollution\nAQI.in\nhttps://www.aqi.in\n› ... › France › Ile De France\nAQI.in\nhttps://www.aqi.in\n› ... › France › Ile De France\nCurrent Paris Air Quality Index (AQI) is 63 Moderate level\nwith real-time air pollution PM2.5 (15µg/m³), PM10 (18µg/m³), Temperature (8°C) in Ile De France.\n[Paris, Ville de Paris, France Air Quality Index AccuWeather https://www.accuweather.com › paris › air-quality-index](/goto?url=CAESfAHEIkXXTXKaM18u9S4mSYl05m0vDIaedIefJprSg2-C-okkACwzVbEx30rBrxwST4_Gjm4d5MZHNIl3-3RN84_CH_VqMpmgvpLPzQv_fJLYsqA2lQlGjvEMSGDbdJxkFZEfKFL-bBsUvi30ZWUO5wVHtTeW0eoy7nsV1_k&gsessionid=REDACTED)\n### Paris, Ville de Paris, France Air Quality Index\nParis, Ville de Paris, France Air Quality Index\nAccuWeather\nhttps://www.accuweather.com\n› paris › air-quality-index\nAccuWeather\nhttps://www.accuweather.com\n› paris › air-quality-index\nToday 12/14 54 AQI Poor\nThe air has reached a high level of pollution and is unhealthy for sensitive groups.\n[Air Quality Paris: Live air quality and pollution Forecasts Plume Labs https://air.plumelabs.com › world air map › France](/goto?url=CAESbgHEIkXXWNzvsKOhZrRGKO8TyGjWuOZGpM5i9t3xxEsSDps35SzBS81Dj-FtnMt8c4aqXuOHHELoeKDxNT8UknApkKmvXlxdYazPmeOgFGWDKxpnwQ9_bIbqIrAxqYZXHom-R40AF7P-hQeV_PFu&gsessionid=REDACTED)\n### Air Quality Paris: Live air quality and pollution Forecasts\nAir Quality Paris: Live air quality and pollution Forecasts\nPlume Labs\nhttps://air.plumelabs.com\n› world air map › France\nPlume Labs\nhttps://air.plumelabs.com\n› world air map › France\nThe air has reached a high level of pollution\n. Stay away from pollution hotspots in Paris with our real-time, street-by-street map of air quality.\n[Air Pollution in Paris: Real-time Air Quality Index Visual Map aqicn.org https://aqicn.org › map › paris](/goto?url=CAESVwHEIkXXgAW2MWuPGLTKHSm37mvBcr9TCRv2FunPAYfMFvEb23ubIoW2-OW6sG3rrGtTeiuvZtVlYMNAVPcG4PRKJV7Xafwo8PD4p0b8ywqp4HloU_1O4A&gsessionid=REDACTED)\n### Air Pollution in Paris: Real-time Air Quality Index Visual Map\nAir Pollution in Paris: Real-time Air Quality Index Visual Map\naqicn.org\nhttps://aqicn.org\n› map › paris\naqicn.org\nhttps://aqicn.org\n› map › paris\nModerate Air quality is acceptable\n; however, for some pollutants there may be a moderate health concern for a very small number of people who are unusually ...\n[Ile-de-France Air Quality Index (AQI) and France Air Pollution IQAir https://www.iqair.com › World › France](/goto?url=CAEScQHEIkXXwK1VA-wkX2Ul_Cl0qcjCjK0TcTMkotWCEokuxK2li8JFWPbVrczKCunpL_WUnkArQ4lLPSeKuHjNHWHt11Yzd5M0FO9ywPSzG8pVnHTdjNeK31re8BoQYF3gp1HR3XEz6NGgfd8wNhAzl4Vw&gsessionid=REDACTED)\n### Ile-de-France Air Quality Index (AQI) and France Air Pollution\nIle-de-France Air Quality Index (AQI) and France Air Pollution\nIQAir\nhttps://www.iqair.com\n› World › France\nIQAir\nhttps://www.iqair.com\n› World › France\nReal-time Ile-de-France most polluted city ranking ; The national flag of France. Pantin. 53 ; The national flag of France.\nParis\n. 53.\n[Read more](/goto?url=CAES2AEBxCJF1_VwOLt0V4xmKFyQfdqZrJKEEcyKtP9u4G1dg88cncPQCgtl5noEDrL8ZrZAbxAYkH5ZS_3Q7_jnq9V9xEIPr1AHkbpd7UPNsquQFFMgBT6puMxMeVwbGVORA3qI0fASvL-5sl5Pm8y7M8r5u_PQdVwYD_CbqH3QXHqgCyugDA-kpb2InMnORbYvO33J9R-aNaJBiSBum9n2Zqy-QqHnFIwQklsU3tUDKaVCd0QPmtqCmbOD6aJzFFPFYeECl_mKZySwGftA645gUtqIyBEZAx8RDpI&gsessionid=REDACTED)\nRead more\n[Air quality Métropole du Grand Paris https://metropolegrandparis.fr › air-quality](/goto?url=CAESaAHEIkXXEgmhVAHEq5t-YUiyzw_AOV_-ofvCwUOf2O7aKpa_Wg_7IZ4PjqGnAFt4tcctQQFykhdVuq3BzS2QSuW8chZhe2yAj2vOf0zfQPl-GYJoQJhLt2FFvNTgn7GFShQ2QOKmLuDx&gsessionid=REDACTED)\n### Air quality\nAir quality\nMétropole du Grand Paris\nhttps://metropolegrandparis.fr\n› air-quality\nMétropole du Grand Paris\nhttps://metropolegrandparis.fr\n› air-quality\nA global\nindex\nindicator (ATMO\nindex\n), broken down into 6 levels, from “good”, “average”, “degraded”, “bad”, “very bad” to “extremely bad”, is produced\nPeople also search for\n[Air quality index paris today](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&q=Air+quality+index+paris+today&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8Q1QJ6BAg3EAE)\nAir quality index paris\ntoday\n[Why is the air quality in Paris so bad today](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&q=Why+is+the+air+quality+in+Paris+so+bad+today&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8Q1QJ6BAhOEAE)\nWhy is the\nair quality\nin\nParis\nso bad today\n[Air quality index paris tomorrow](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&q=Air+quality+index+paris+tomorrow&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8Q1QJ6BAhJEAE)\nAir quality index paris\ntomorrow\n[Is Paris air quality bad](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&q=Is+Paris+air+quality+bad&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8Q1QJ6BAhFEAE)\nIs\nParis air quality\nbad\n[Air quality index paris map](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&q=Air+quality+index+paris+map&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8Q1QJ6BAhBEAE)\nAir quality index paris\nmap\n[Air Quality Paris vs London](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&q=Air+Quality+Paris+vs+London&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8Q1QJ6BAhAEAE)\nAir Quality Paris\nvs London\n[Why is the air quality in Paris so bad today Reddit](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&q=Why+is+the+air+quality+in+Paris+so+bad+today+Reddit&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8Q1QJ6BAg9EAE)\nWhy is the\nair quality\nin\nParis\nso bad today Reddit\n[Paris air quality improvement](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&q=Paris+air+quality+improvement&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8Q1QJ6BAg4EAE)\nParis air quality\nimprovement\n# Page navigation\nPage navigation\n|  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | Next |\nWaiting...\nSpeak now\nListening...\nDidn't get that.\nTry again\nPlease check your microphone and audio levels.\nLearn more\nPlease check your microphone.\nLearn more\nNo Internet connection\nVoice search has been turned off.\nDetails\n%1$s voice search not available\n# Footer links\nFooter links\nSingapore\n[Singapore - From your IP address](#)\nSingapore\n-\nFrom your IP address\n-\nUpdate location\nCan't update your location\nLearn more\nUpdating location…\n[Help](https://support.google.com/websearch/?p=ws_results_help&hl=en-SG&fg=1)\nHelp\nSend feedback\n[Privacy](https://policies.google.com/privacy?hl=en-SG&fg=1)\nPrivacy\n[Terms](https://policies.google.com/terms?hl=en-SG&fg=1)\nTerms\nShare\nCopy link\nLink copied\nFacebook\nGmail\nX\nThreads\nReddit\nWhatsApp\nGoogle apps\n",
+                "truncation": {
+                  "reason": null,
+                  "truncated": false
+                },
+                "url": null
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 44949
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": true,
+              "fact_checks": [],
+              "original_task": "Check the current air quality index in Paris.",
+              "requirements": [
+                {
+                  "evidence_count": 1,
+                  "group_matched_objects": 0,
+                  "matched_objects": 1,
+                  "requirement": {
+                    "attribute": "location",
+                    "group": "g1",
+                    "id": "c1",
+                    "object": "air quality index reading",
+                    "operator": "equal",
+                    "quantity": 1,
+                    "source": "air quality index in Paris",
+                    "value": "Paris"
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                },
+                {
+                  "evidence_count": 0,
+                  "group_matched_objects": 0,
+                  "matched_objects": 0,
+                  "requirement": {
+                    "attribute": "current value",
+                    "group": "g1",
+                    "id": "c2",
+                    "object": "air quality index reading",
+                    "operator": "present",
+                    "quantity": 1,
+                    "source": "current air quality index",
+                    "value": null
+                  },
+                  "status": "unverified",
+                  "visual_coverage": "unverified"
+                }
+              ],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [],
+            "constraints_verified": false,
+            "contract_complete": true,
+            "contract_issues": [],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": 10,
+            "invalid_calls": 0,
+            "last_effect_status": "not_observed",
+            "navigations_used": 1,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": 2,
+            "page_evidence_count": 3,
+            "page_url": "https://www.google.com/search?q=air+quality+index+Paris&sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjh40NgR-UGI6fNp9qsqHrESFqfsw%3A1797247970732&source=hp&ei=4tMfa4-hK6Lw4-EP992P2QE&iflsig=AHSINFcAAAAAax_h8qVILh-6DYErNQSuVpSpQjgL4UYF&uact=5&oq=air+quality+index+Paris&gs_lp=Egdnd3Mtd2l6IhdhaXIgcXVhbGl0eSBpbmRleCBQYXJpczIFEAAYgAQyBRAAGIAEMgYQABgWGB4yCxAAGIAEGIoFGIYDMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyCxAAGIAEGIoFGIYDMggQABiABBiiBDIFEAAY7wVItghQugRYugRwAXgAkAEAmAGUAaABlAGqAQMwLjGwAQC4AQPIAQD4AQGYAgKgApoBqAIKwgIKEAAY…",
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 7,
+            "recovery": {
+              "category": "form_uncommitted",
+              "max_same_state_retries": 1,
+              "next": "Observe the original target field, confirm committed value and submit state; do not repeat typing into a different field.",
+              "remaining_operations": 96
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 96,
+            "round_trips_used": 4,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": {
+                "pagination": [],
+                "scroll_targets": []
+              },
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": "unknown",
+              "result_scope_generation": 0,
+              "result_status": "not_applicable",
+              "sort_evidence": [],
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 1
+            },
+            "sequence": 4,
+            "stale_recovery_count": 0,
+            "status": "ready",
+            "submission_stage": "value_entered_uncommitted",
+            "submission_status": "uncommitted",
+            "surface": "form",
+            "task_evidence_hint": null,
+            "verification_usage": {
+              "completion_tokens": 2589,
+              "missing_usage": 0,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "4b45aec6-f783-4990-98c9-721c30b2ec69",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "b7a6a058-8b40-4702-b075-29e7c01f26e9",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "fa632d03-a8aa-4285-94c5-051c1a8dc9ea",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                },
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "37695a1f-b376-40f5-9ac9-acfd5ce9d241",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 7006,
+              "requests": 4,
+              "token_budget": 32000,
+              "verifier_model": "ydy-kimi-K3"
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "next_action": "use_returned_content; if_conditions_remain_unanswered_read_the_named_missing_section; avoid_identical_exports",
+            "read_result_compacted": true,
+            "read_result_delivered_characters": 12000,
+            "read_result_ready": true,
+            "text_reads": [
+              {
+                "action": "page_markdown",
+                "body_completeness": "unknown",
+                "delivered_characters": 12000,
+                "next": "use_delivered_facts_then_find_the_missing_section; do_not_repeat_identical_export",
+                "source_characters": 17018,
+                "status": "partial"
+              }
+            ]
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-7",
+          "result": {
+            "capability_id": "run",
+            "output": {
+              "batch": {
+                "final_focus_target_id": "3563470407F0EEC1BB19353FE99DD60D",
+                "final_url": "https://www.google.com/search?q=air+quality+index+Paris&sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjh40NgR-UGI6fNp9qsqHrESFqfsw%3A1797247970732&source=hp&ei=4tMfa4-hK6Lw4-EP992P2QE&iflsig=AHSINFcAAAAAax_h8qVILh-6DYErNQSuVpSpQjgL4UYF&uact=5&oq=air+quality+index+Paris&gs_lp=Egdnd3Mtd2l6IhdhaXIgcXVhbGl0eSBpbmRleCBQYXJpczIFEAAYgAQyBRAAGIAEMgYQABgWGB4yCxAAGIAEGIoFGIYDMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyCxAAGIAEGIoFGIYDMggQABiABBiiBDIFEAAY7wVItghQugRYugRwAXgAkAEAmAGUAaABlAGqAQMwLjGwAQC4AQPIAQD4AQGYAgKgApoBqAIKwgIKEAAYAxiPARjqApgDAuIDBBgAIF3iAwQYACBe4gMEGAAgX-IDBBgAIGDiAwQYACBh4gMEGAAgYvEFnkgmv_wIX-GSBwMxLjGgB6YFsgcDMC4xuAeXAcIHAzAuMsgHBIAIAQ&sclient=gws-wiz&sei=9dMfa-feF7eRseMP3KqR6Ao",
+                "finished_at_ms": 1797248014759,
+                "initial_focus_target_id": "3563470407F0EEC1BB19353FE99DD60D",
+                "initial_url": "https://www.google.com/search?q=air+quality+index+Paris&sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjh40NgR-UGI6fNp9qsqHrESFqfsw%3A1797247970732&source=hp&ei=4tMfa4-hK6Lw4-EP992P2QE&iflsig=AHSINFcAAAAAax_h8qVILh-6DYErNQSuVpSpQjgL4UYF&uact=5&oq=air+quality+index+Paris&gs_lp=Egdnd3Mtd2l6IhdhaXIgcXVhbGl0eSBpbmRleCBQYXJpczIFEAAYgAQyBRAAGIAEMgYQABgWGB4yCxAAGIAEGIoFGIYDMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyCxAAGIAEGIoFGIYDMggQABiABBiiBDIFEAAY7wVItghQugRYugRwAXgAkAEAmAGUAaABlAGqAQMwLjGwAQC4AQPIAQD4AQGYAgKgApoBqAIKwgIKEAAYAxiPARjqApgDAuIDBBgAIF3iAwQYACBe4gMEGAAgX-IDBBgAIGDiAwQYACBh4gMEGAAgYvEFnkgmv_wIX-GSBwMxLjGgB6YFsgcDMC4xuAeXAcIHAzAuMsgHBIAIAQ&sclient=gws-wiz&sei=9dMfa-feF7eRseMP3KqR6Ao",
+                "results": [
+                  {
+                    "action_index": 0,
+                    "action_name": "page_markdown",
+                    "duration_ms": 380,
+                    "effect": "none",
+                    "finished_at_ms": 1797248014758,
+                    "page_generation": 11,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "Skip to main content\n[Accessibility help](https://support.google.com/websearch/answer/181196?hl=en-SG)\nAccessibility help\n[Go to Google Home](https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8QPHoECAcQBA)\nAdd images\nAdd files\nCreate images\nCanvas\n4 Hydrogen • Everyday help\nPress\n/\nto jump to the search box\nair quality index Paris\nAI Mode\nChoose what you’re giving feedback on\nDelete\nSee more\nReport inappropriate predictions\nQuick Settings\n[Google apps](https://www.google.com.sg/intl/en/about/products?tab=wh)\n[Sign in](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3Dair%2Bquality%2Bindex%2BParis%26sca_esv%3D399a82cf946c9c0b%26sxsrf%3DAKL5yDjh40NgR-UGI6fNp9qsqHrESFqfsw%253A1797247970732%26source%3Dhp%26ei%3D4tMfa4-hK6Lw4-EP992P2QE%26iflsig%3DAHSINFcAAAAAax_h8qVILh-6DYErNQSuVpSpQjgL4UYF%26uact%3D5%26oq%3Dair%2Bquality%2Bindex%2BParis%26gs_lp%3DEgdnd3Mtd2l6IhdhaXIgcXVhbGl0eSBpbmRleCBQYXJpczIFEAAYgAQyBRAAGIAEMgYQABgWGB4yCxAAGIAEGIoFGIYDMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyCxAAGIAEGIoFGIYDMggQABiABBiiBDIFEAAY7wVItghQugRYugRwAXgAkAEAmAGUAaABlAGqAQMwLjGwAQC4AQPIAQD4AQGYAgKgApoBqAIKwgIKEAAYAxiPARjqApgDAuIDBBgAIF3iAwQYACBe4gMEGAAgX-IDBBgAIGDiAwQYACBh4gMEGAAgYvEFnkgmv_wIX-GSBwMxLjGgB6YFsgcDMC4xuAeXAcIHAzAuMsgHBIAIAQ%26sclient%3Dgws-wiz%26sei%3D9dMfa-feF7eRseMP3KqR6Ao&ec=futura_srp_og_si_72236_p)\nSign in\n[AI Mode](/search?q=air+quality+index+Paris&sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&udm=50&source=hp&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVYVqWhjlaPNkJQ1hF_qwOth9dnviy2htmZL8tVaH9iyaTeiNyb4v8WnVRhTVbfDY2YnCTqayB7RLI3qyeIizbVe1F_B7AjuNc0HtK9mnjF53idx9tbF93X4SGfRDQBmzMoVP8C-IXkv5-txXkhI16tR8RmhfPO35DE7W3aqbiduE2b281g&aep=1&ntc=1&cs=1&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8Q2J8OegQIFRAD)\nAI Mode\nAll\n[Images](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVYVqWhjlaPNkJQ1hF_qwOth9dnviy2htmZL8tVaH9iyaTeiNyb4v8WnVRhTVbfDY2YnCTqayB7RLI3qyeIizbVe1F_B7AjuNc0HtK9mnjF53idx9tbF93X4SGfRDQBmzMoVP8C-IXkv5-txXkhI16tR8RmhfPO35DE7W3aqbiduE2b281g&q=air+quality+index+Paris&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8QtKgLegQIGxAB)\nImages\n[News](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&q=air+quality+index+Paris&tbm=nws&source=lnms&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVYVqWhjlaPNkJQ1hF_qwOth9dnviy2htmZL8tVaH9iyaTeiNyb4v8WnVRhTVbfDY2YnCTqayB7RLI3qyeIizbVe1F_B7AjuNc0HtK9mnjF53idx9tbF93X4SGfRDQBmzMoVP8C-IXkv5-txXkhI16tR8RmhfPO35DE7W3aqbiduE2b281g&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8Q0pQJegQIGhAB)\nNews\n[Forums](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&udm=forums&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVYVqWhjlaPNkJQ1hF_qwOth9dnviy2htmZL8tVaH9iyaTeiNyb4v8WnVRhTVbfDY2YnCTqayB7RLI3qyeIizbVe1F_B7AjuNc0HtK9mnjF53idx9tbF93X4SGfRDQBmzMoVP8C-IXkv5-txXkhI16tR8RmhfPO35DE7W3aqbiduE2b281g&q=air+quality+index+Paris&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8Qs6gLegQIGRAB)\nForums\n[Videos](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&udm=vids&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVYVqWhjlaPNkJQ1hF_qwOth9dnviy2htmZL8tVaH9iyaTeiNyb4v8WnVRhTVbfDY2YnCTqayB7RLI3qyeIizbVe1F_B7AjuNc0HtK9mnjF53idx9tbF93X4SGfRDQBmzMoVP8C-IXkv5-txXkhI16tR8RmhfPO35DE7W3aqbiduE2b281g&q=air+quality+index+Paris&sa=X&ved=2ahUKEwjerPu_5tKYAxXrUGcHHSmDPN8QtKgLegQIGBAB)\nVideos\n[Shopping](/search?sca_esv=399a82cf946c9c0b&sxsrf=AKL5yDjjccQAqD_1SMpxO_GyPTalJwFvoQ:1797247989642&udm=28&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVYVqWhjlaPNkJQ1hF_qwOth9dnviy2htmZL8tVaH9iyaTeiNyb4v8WnVRhTVbfDY2YnCTqayB7RLI3qyeIizbVe1F_B7AjuNc0HtK9mnjF53idx9tbF93X4SGfRDQBmzMoVP8C-IXkv5-txXkhI16tR8RmhfPO35DE7W3aqbiduE2b281g&q=air+quality+index+Paris&ved=1t:220175&ictx=111)\nShopping\nMore\nShort videos\nMaps\nBooks\nWeb\nTools\nAI Mode\nAll\nAll results\nImages\nNews\nForums\nVideos\nShopping\n# Search Results\nSearch Results\nAny time\nPast hour\nPast 24 hours\nPast week\nPast month\nPast year\nCustom range...\nCustomised date range\nFrom\nTo\nGo\nAll results\nVerbatim\nAdvanced Search\nAbout 107,000,000 results\n(0.27s)\nCtrl+Shift+X to select\nBack\nAI Mode conversation\nYou said: air quality index Paris\nair quality index Paris\nAI Overview\nAI Mode replied:\nParis's Air Quality Index (AQI) is sitting around\n[Highlight start]\n51 to 82 (Moderate)\n[Highlight end]\n. According to\n[IQAir Paris](/goto?url=CAESegHEIkXXvhHcMS71_JpH4twIgjmwmpk9jp4ABIqF_8ayarUBj1VSi5TEmH9-iaZTLJzvqCzJgugUOBUJpbuKaplov5nVw8ZvJumtYYOje37ZNGtZvQdwOPQs9Hm246FohICpZdc9QZHDAswOoA9sKWVL1kE9Rr5m1BuS)\nIQAir Paris\n, the reading is\n51\nwith\nPM2.5 at 9.4 µg/m³\nand\nPM10 at 15.8 µg/m³\n, while\n[AQICN Paris](/goto?url=CAESVQHEIkXXTXTKLWA0EmcMjWHwK57LlwiklSDCfR6hFqrnz7CkWd9ddcI_UEBkoeL5xn-Henn3Bt1BErycMrBE2TpWcy8ViTK7jMwDq6j0_WEvwkhmvxY)\nAQICN Paris\nlists a recent reading of\n82 (Moderate)\n.\n[IQAir](/goto?url=CAESegHEIkXXvhHcMS71_JpH4twIgjmwmpk9jp4ABIqF_8ayarUBj1VSi5TEmH9-iaZTLJzvqCzJgugUOBUJpbuKaplov5nVw8ZvJumtYYOje37ZNGtZvQdwOPQs9Hm246FohICpZdc9QZHDAswOoA9sKWVL1kE9Rr5m1BuS)\nIQAir\n+1\nCurrent status:\nModerate (51–82 AQI), typical for a busy European city and generally fine for most people, though very sensitive groups may notice mild effects if levels climb higher.\n[aqicn.org](/goto?url=CAESVQHEIkXXTXTKLWA0EmcMjWHwK57LlwiklSDCfR6hFqrnz7CkWd9ddcI_UEBkoeL5xn-Henn3Bt1BErycMrBE2TpWcy8ViTK7jMwDq6j0_WEvwkhmvxY)\naqicn.org\n+2\nKey particles:\nPM2.5 is around\n9.4 µg/m³\nand PM10 is around\n15.8 µg/m³\n.\n[IQAir](/goto?url=CAESegHEIkXXvhHcMS71_JpH4twIgjmwmpk9jp4ABIqF_8ayarUBj1VSi5TEmH9-iaZTLJzvqCzJgugUOBUJpbuKaplov5nVw8ZvJumtYYOje37ZNGtZvQdwOPQs9Hm246FohICpZdc9QZHDAswOoA9sKWVL1kE9Rr5m1BuS)\nIQAir\nTrend:\nForecasts show AQI gradually ticking up over the next couple of days (into the 60s–90s+, and briefly crossing 100 later in the forecast window) alongside cold temperatures and light winds.\nIQAir\nAre you planning\noutdoor activities\nin Paris soon, or checking on\nhealth sensitivities\nlike asthma? Let me know if you want a\nmulti-day forecast breakdown\nor tips on\navoiding higher-pollution spots\naround the city.\nCopied to clipboard\nFailed to copy to clipboard. Try again later.\nCopied\nFailed to copy\nCopy\nShare\nGood response\nBad response\nMore\nAbout this response\nAbout your location\n[Paris Air Quality Index (AQI) and France Air Pollution | IQAir India](/goto?url=CAESegHEIkXXvhHcMS71_JpH4twIgjmwmpk9jp4ABIqF_8ayarUBj1VSi5TEmH9-iaZTLJzvqCzJgugUOBUJpbuKaplov5nVw8ZvJumtYYOje37ZNGtZvQdwOPQs9Hm246FohICpZdc9QZHDAswOoA9sKWVL1kE9Rr5m1BuS)\nIQAir\nParis Air Quality Index (AQI) and France Air Pollution | IQAir India\n# Air quality index (AQI⁺) and PM2.5 air pollution in Paris • 15.4M Followers • 02:00, Dec 05 Local time Data attribution 3 statio...\n[Paris Air Pollution: Real](/goto?url=CAESVQHEIkXXTXTKLWA0EmcMjWHwK57LlwiklSDCfR6hFqrnz7CkWd9ddcI_UEBkoeL5xn-Henn3Bt1BErycMrBE2TpWcy8ViTK7jMwDq6j0_WEvwkhmvxY)\naqicn.org\nParis Air Pollution: Real\nParis Air Pollution: Real-time Air Quality Index 🇯🇵 🇪🇸 🇰🇷 🇷🇺 🇭🇰 🇫🇷 🇩🇪 🇧🇷 🇻🇳 🇮🇹 🇮🇩 🇳🇱 🇮🇷 🇹🇭 🇭🇺 🇬🇷 ...\nInternational Business Times\nParis Air Quality Index Is Terrible Right Now: Here's The AQI Reading ...\nMeasurements below 50 are considered normal, while levels between 50 and 101 are typical in urban areas. When the AQI rises above ...\nShow all\nShow less\niqair.com\naqicn.org\nibtimes.com\nShow more\nMy Ad Centre\n## Web result with site links\nWeb result with site links\n[Paris Air Quality Index (AQI) and France Air Pollution IQAir https://www.iqair.com › World › France › Ile-de-France](/goto?url=CAESdwHEIkXXkHpNlULCGVPR2D56bmigwvIiDgEYKFhI14KNFs9Xe8VTOrCJ-PROfN_KzxTMCDBOJ-XDmk5Q-ZqeRG1ZoYMkFAxY5ONAKr9uk4RCgrc7l_XgGzpYP-ZP606oJs_7_nlXYmBSqv7AWT64NKqKnbRPPATn&gsessionid=REDACTED)\n### Paris Air Quality Index (AQI) and France Air Pollution\nParis Air Quality Index (AQI) and France Air Pollution\nIQAir\nhttps://www.iqair.com\n› World › France › Ile-de-France\nIQAir\nhttps://www.iqair.com\n› World › France › Ile-de-France\nThe current\nair quality\nin\nParis\nis considered good.\nAir pollution\nlevels are low and there are no expected health risks, making it a good time to enjoy normal ...\n| Air quality in Paris Paris Air Quality Index (AQI) is now Good. Get real-time, historical ... |\n| Qualité de l'air à Paris Quelle est la qualité de l'air actuellement à Paris? ... La ... |\n| More results from iqair.com » |\nPeople also ask\nWhat is the air quality in Paris today?\nAn error has occurred. Please try again later.\nWhy is the air quality so poor in Paris now?\nAn error has occurred. Please try again later.\nHow clean is the air in Paris?\nAn error has occurred. Please try again later.\nWhat is the current average air quality index (AQI) in Paris?\nAn error has occurred. Please try again later.\n## Web results\nWeb results\n[Paris Air Pollution: Real-time Air Quality Index (AQI) aqicn.org https://aqicn.org › city › paris](/goto?url=CAESWAHEIkXXvRiQNZvGeZEv3oEaFUzY2RMr41eLB4SEMqAuASZkSrrSas2S3COXZuSLG0W_CRhB8KOI1E6C2QAoYZm-EeyowYtK_Zpl_nuyq0NPlf1b_GbqXNs&gsessionid=REDACTED)\n### Paris Air Pollution: Real-time Air Quality Index (AQI)\nParis Air Pollution: Real-time Air Quality Index (AQI)\naqicn.org\nhttps://aqicn.org\n› city › paris\naqicn.org\nhttps://aqicn.org\n› city › paris\nReal-time Air Quality Index (AQI\n) 51 Paris PM25 (fine particulate matter) 20 100 PM10 AQI 21 Paris PM10. AQI 25 Paris NO2 (nitrogen dioxide)\n[Paris Air Quality Index (AQI) : Real-Time Air Pollution AQI.in https://www.aqi.in › ... › France › Ile De France](/goto?url=CAESdQHEIkXXe8_w8QgHCAzLBHcVjk-uWHerKiSc3GUBdZl9RUfRULF_Rk57DoHjD23y2oeD_EaxCvw79REPgx1g9doonZCgUnpIzSV3z38gK4T-33NSNBJCgmJCXYR7Kx8tXP8tB7APSQwqq1jd63JN-EoVWGGfjQ&gsessionid=REDACTED)\n### Paris Air Quality Index (AQI) : Real-Time Air Pollution\nParis Air Quality Index (AQI) : Real-Time Air Pollution\nAQI.in\nhttps://www.aqi.in\n› ... › France › Ile De France\nAQI.in\nhttps://www.aqi.in\n› ... › France › Ile De France\nCurrent Paris Air Quality Index (AQI) is 63 Moderate level\nwith real-time air pollution PM2.5 (15µg/m³), PM10 (18µg/m³), Temperature (8°C) in Ile De France.\n[Paris, Ville de Paris, France Air Quality Index AccuWeather https://www.accuweather.com › paris › air-quality-index](/goto?url=CAESfAHEIkXXTXKaM18u9S4mSYl05m0vDIaedIefJprSg2-C-okkACwzVbEx30rBrxwST4_Gjm4d5MZHNIl3-3RN84_CH_VqMpmgvpLPzQv_fJLYsqA2lQlGjvEMSGDbdJxkFZEfKFL-bBsUvi30ZWUO5wVHtTeW0eoy7nsV1_k&gsessionid=REDACTED)\n### Paris, Ville de Paris, France Air Quality Index\nParis, Ville de Paris, France Air Quality Index\nAccuWeather\nhttps://www.accuweather.com\n› paris › air-quality-index\nAccuWeather\nhttps://www.accuweather.com\n› paris › air-quality-index\nToday 12/14 54 AQI Poor\nThe air has reached a high level of pollution and is unhealthy for sensitive groups.\n[Air Quality Paris: Live air quality and pollution Forecasts Plume Labs https://air.plumelabs.com › world air map › France](/goto?url=CAESbgHEIkXXWNzvsKOhZrRGKO8TyGjWuOZGpM5i9t3xxEsSDps35SzBS81Dj-FtnMt8c4aqXuOHHELoeKDxNT8UknApkKmvXlxdYazPmeOgFGWDKxpnwQ9_bIbqIrAxqYZXHom-R40AF7P-hQeV_PFu&gsessionid=REDACTED)\n### Air Quality Paris: Live air quality and pollution Forecasts\nAir Quality Paris: Live air quality and pollution Forecasts\nPlume Labs\nhttps://air.plumelabs.com\n› world air map › France\nPlume Labs\nhttps://air.plumelabs.com\n› world air map › France\nThe air has reached a high level of pollution\n. Stay away from pollution hotspots in Paris with our real-time, street-by-street map of air quality.\n[Air Pollution in Paris: Real-time Air Quality Index Visual Map aqicn.org https://aqicn.org › map › paris](/goto?url=CAESVwHEIkXXgAW2MWuPGLTKHSm37mvBcr9TCRv2FunPAYfMFvEb23ubIoW2-OW6sG3rrGtTeiuvZtVlYMNAVPcG4PRKJV7Xafwo8PD4p0b8ywqp4HloU_1",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797248014378
+                  }
+                ],
+                "started_at_ms": 1797248014377,
+                "stopped_at": null,
+                "stopped_reason": "completed"
+              },
+              "post_observe": null,
+              "post_observe_error": null,
+              "post_wait": null,
+              "post_wait_error": null
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "raw_result_bytes": 20003,
+            "request_bytes": 442,
+            "result_bytes": 20003,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 383.072959
+          },
+          "session_id": "session-000001a27453a74d-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": 19504,
+            "mcp_wall_ms": 383.159458,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 266,
+              "mcp_arguments": 101,
+              "service_request": 442,
+              "structured_before_telemetry": 20366
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 0.049334,
+            "server_retry_count": 0,
+            "service_ms": 383.076167,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_run_4_a4189b5c",
+      "type": "tool_end"
+    },
+    {
+      "text": "The search results page shows th",
+      "type": "thinking"
+    },
+    {
+      "text": "e current AQI in Paris. From the",
+      "type": "thinking"
+    },
+    {
+      "text": " page evidence:\n\n- AI Overview: ",
+      "type": "thinking"
+    },
+    {
+      "text": "Paris's AQI is around 51 to 82 (",
+      "type": "thinking"
+    },
+    {
+      "text": "Moderate). IQAir Paris reading i",
+      "type": "thinking"
+    },
+    {
+      "text": "s 51 with PM2.5 at 9.4 µg/m³ and",
+      "type": "thinking"
+    },
+    {
+      "text": " PM10 at 15.8 µg/m³; AQICN Paris",
+      "type": "thinking"
+    },
+    {
+      "text": " lists a recent reading of 82 (M",
+      "type": "thinking"
+    },
+    {
+      "text": "oderate).\n- aqicn.org: Real-time",
+      "type": "thinking"
+    },
+    {
+      "text": " AQI 51 Paris PM2.5\n- AQI.in: Cu",
+      "type": "thinking"
+    },
+    {
+      "text": "rrent Paris AQI is 63 Moderate\n-",
+      "type": "thinking"
+    },
+    {
+      "text": " AccuWeather: Today 12/14 54 AQI",
+      "type": "thinking"
+    },
+    {
+      "text": " Poor\n- IQAir: \"The current air ",
+      "type": "thinking"
+    },
+    {
+      "text": "quality in Paris is considered g",
+      "type": "thinking"
+    },
+    {
+      "text": "ood.\"\n\nThe task: \"Check the curr",
+      "type": "thinking"
+    },
+    {
+      "text": "ent air quality index in Paris.\"",
+      "type": "thinking"
+    },
+    {
+      "text": " I have sufficient evidence. The",
+      "type": "thinking"
+    },
+    {
+      "text": " most consistent answer: AQI aro",
+      "type": "thinking"
+    },
+    {
+      "text": "und 51 (Moderate/Good per IQAir ",
+      "type": "thinking"
+    },
+    {
+      "text": "& aqicn.org). I should give a co",
+      "type": "thinking"
+    },
+    {
+      "text": "ncise grounded answer citing the",
+      "type": "thinking"
+    },
+    {
+      "text": " sources from the search results",
+      "type": "thinking"
+    },
+    {
+      "text": " page. No further calls needed —",
+      "type": "thinking"
+    },
+    {
+      "text": " the page already proves the ans",
+      "type": "thinking"
+    },
+    {
+      "text": "wer. I'll answer now.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 3.35,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 33476
+    },
+    {
+      "text": "The page markdown already gave m",
+      "type": "thinking"
+    },
+    {
+      "text": "e the answer. The search results",
+      "type": "thinking"
+    },
+    {
+      "text": " page shows the AI Overview: \"Pa",
+      "type": "thinking"
+    },
+    {
+      "text": "ris's Air Quality Index (AQI) is",
+      "type": "thinking"
+    },
+    {
+      "text": " sitting around 51 to 82 (Modera",
+      "type": "thinking"
+    },
+    {
+      "text": "te). According to IQAir Paris, t",
+      "type": "thinking"
+    },
+    {
+      "text": "he reading is 51 with PM2.5 at 9",
+      "type": "thinking"
+    },
+    {
+      "text": ".4 µg/m³ and PM10 at 15.8 µg/m³,",
+      "type": "thinking"
+    },
+    {
+      "text": " while AQICN Paris lists a recen",
+      "type": "thinking"
+    },
+    {
+      "text": "t reading of 82 (Moderate).\"\n\nAl",
+      "type": "thinking"
+    },
+    {
+      "text": "so individual sources:\n- IQAir: ",
+      "type": "thinking"
+    },
+    {
+      "text": "current air quality in Paris is ",
+      "type": "thinking"
+    },
+    {
+      "text": "considered good (AQI 51)\n- aqicn",
+      "type": "thinking"
+    },
+    {
+      "text": ".org: Real-time AQI 51 Paris, PM",
+      "type": "thinking"
+    },
+    {
+      "text": "2.5 AQI 20(?), PM10 AQI 21, NO2 ",
+      "type": "thinking"
+    },
+    {
+      "text": "25\n- AQI.in: Current Paris AQI i",
+      "type": "thinking"
+    },
+    {
+      "text": "s 63 Moderate, PM2.5 15µg/m³, PM",
+      "type": "thinking"
+    },
+    {
+      "text": "10 18µg/m³, Temp 8°C\n- AccuWeath",
+      "type": "thinking"
+    },
+    {
+      "text": "er: Today 12/14 54 AQI Poor\n\nThe",
+      "type": "thinking"
+    },
+    {
+      "text": " task is just to check the curre",
+      "type": "thinking"
+    },
+    {
+      "text": "nt AQI in Paris. The evidence is",
+      "type": "thinking"
+    },
+    {
+      "text": " grounded in page text. The form",
+      "type": "thinking"
+    },
+    {
+      "text": "_uncommitted review is a heurist",
+      "type": "thinking"
+    },
+    {
+      "text": "ic — the search actually complet",
+      "type": "thinking"
+    },
+    {
+      "text": "ed and results are on the page. ",
+      "type": "thinking"
+    },
+    {
+      "text": "I can answer now without spendin",
+      "type": "thinking"
+    },
+    {
+      "text": "g more calls. The final page sta",
+      "type": "thinking"
+    },
+    {
+      "text": "te (search results) is visible f",
+      "type": "thinking"
+    },
+    {
+      "text": "or the evaluator.\n\nI'll give a c",
+      "type": "thinking"
+    },
+    {
+      "text": "oncise answer grounded in the ob",
+      "type": "thinking"
+    },
+    {
+      "text": "served page.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 3.37,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 33748
+    },
+    {
+      "text": "[浏览器操作仍有未验证状态或证据缺口，以下结果不代表任务已完成。]\n\n任务已完成。Google 搜索结果页已展示巴黎当前空气质量指数，以下事实均来自当前页面文本：\n\n**巴黎当前空气质量指数（AQI）：约 51–82，整体为「中等（Moderate）」水平。**\n\n页面上的各来源具体读数：\n\n| 来源 | 当前 AQI | 等级 | 补充数据 |\n|---|---|---|---|\n| IQAir | 51 | Good（良好） | PM2.5 为 9.4 µg/m³，PM10 为 15.8 µg/m³ |\n| AQICN (aqicn.org) | 51（实时） | — | PM10 AQI 21，NO2 AQI 25 |\n| AQI.in | 63 | Moderate（中等） | PM2.5 15 µg/m³，PM10 18 µg/m³，气温 8°C |\n| AccuWeather | 54（12/14 今日） | Poor（较差，对敏感人群不健康） | — |\n\n综合 Google AI Overview 的结论：巴黎 AQI 目前在 51 至 82 之间（Moderate），对大多数人来说适宜，敏感人群在指数升高时可能会有轻微影响；预测未来几天 AQI 将逐渐上升（升至 60–90+，预报窗口内可能短暂超过 100）。\n\n说明：各来源因测量站点与更新时间不同存在差异（IQAir/AQICN 报 51 为「良好」，AccuWeather 报 54 为「较差」），已按页面标注如实呈现，未做取舍。搜索结果页保持可见，会话未关闭。",
+      "type": "assistant_delta"
+    },
+    {
+      "answer": "搜索已完成并进入结果页，但页面证据被截断，我需要读取搜索结果正文以获取巴黎当前空气质量指数。[浏览器操作仍有未验证状态或证据缺口，以下结果不代表任务已完成。]\n\n任务已完成。Google 搜索结果页已展示巴黎当前空气质量指数，以下事实均来自当前页面文本：\n\n**巴黎当前空气质量指数（AQI）：约 51–82，整体为「中等（Moderate）」水平。**\n\n页面上的各来源具体读数：\n\n| 来源 | 当前 AQI | 等级 | 补充数据 |\n|---|---|---|---|\n| IQAir | 51 | Good（良好） | PM2.5 为 9.4 µg/m³，PM10 为 15.8 µg/m³ |\n| AQICN (aqicn.org) | 51（实时） | — | PM10 AQI 21，NO2 AQI 25 |\n| AQI.in | 63 | Moderate（中等） | PM2.5 15 µg/m³，PM10 18 µg/m³，气温 8°C |\n| AccuWeather | 54（12/14 今日） | Poor（较差，对敏感人群不健康） | — |\n\n综合 Google AI Overview 的结论：巴黎 AQI 目前在 51 至 82 之间（Moderate），对大多数人来说适宜，敏感人群在指数升高时可能会有轻微影响；预测未来几天 AQI 将逐渐上升（升至 60–90+，预报窗口内可能短暂超过 100）。\n\n说明：各来源因测量站点与更新时间不同存在差异（IQAir/AQICN 报 51 为「良好」，AccuWeather 报 54 为「较差」），已按页面标注如实呈现，未做取舍。搜索结果页保持可见，会话未关闭。",
+      "cancelled": false,
+      "type": "done"
+    }
+  ],
+  "session_id": "webvoyager-836ff5f79d813c057bfc6a743765b13d"
+}

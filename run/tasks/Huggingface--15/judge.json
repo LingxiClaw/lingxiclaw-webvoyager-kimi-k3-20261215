@@ -1,0 +1,42 @@
+{
+  "request_count": 1,
+  "input_sha256": "7e2edd9a06a86250118448f509843a1c127c70c0fee88cb56a77fc9bf04d10fb",
+  "prompt_sha256": "2868fc7b57e4a25a38ced36bdd47c347784848011eb543e13f7a0715079dde30",
+  "raw_response_path": "judge_raw_response.json",
+  "structured_output_mode": "json_object",
+  "schema_version": 1,
+  "task_id": "Huggingface--15",
+  "status": "completed",
+  "provider": "ark",
+  "model": "doubao-seed-2-0-pro-260215",
+  "created_at": "2026-12-14T17:03:52.562525Z",
+  "decision": {
+    "verdict": "success",
+    "reason": "The agent successfully filtered Hugging Face models for the PaddlePaddle library, sorted the list by downloads, and correctly identified the most downloaded PaddlePaddle models as verified by the confirmed correct page URL, window title, page element text, and final screenshot.",
+    "evidence": [
+      "Capture diagnostics confirm the final page URL is https://huggingface.co/models?library=paddlepaddle&sort=downloads with matching window title \"Models compatible with the PaddlePaddle library – Hugging Face\"",
+      "Element text (evidence_id e000011) confirms the top downloaded PaddlePaddle models and their download counts exactly match the agent's reported list: PaddlePaddle/PP-Chart2Table (6.14k downloads), logasanjeev/indian-id-validator (646 downloads), gong0907/tax-invoice-captcha-ocr (441 downloads), Kellenok/PP-OCRv6_manga (343 downloads), meister1378/VLLORA_OCRPUBLIC_v2 (268 downloads), tieubaoca/pp-ocrv6-medium-rec-vietnamese (192 downloads), PaddlePaddle/PP-DocBee2-3B (175 downloads), junnyu/roformer_chinese_base (148 downloads)",
+      "Final screenshot confirms the PaddlePaddle library filter is active, the sort is set to Most downloads, and the top listed models match the agent's reported values"
+    ],
+    "confidence": 1.0
+  },
+  "screenshot_paths": [],
+  "final_state_path": null,
+  "usage": {
+    "completion_tokens": 995,
+    "prompt_tokens": 22454,
+    "total_tokens": 23449,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 662,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "exception_type": null,
+  "exception_message": null
+}

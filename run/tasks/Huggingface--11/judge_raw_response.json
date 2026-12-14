@@ -1,0 +1,40 @@
+{
+  "id": "0217972678060096420ba9b0bebf6d6033410d340e51ea8cfe448",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\n    \"verdict\": \"success\",\n    \"reason\": \"All task requirements are satisfied: the latest updated image-to-video model on Hugging Face (sorted by last modified) is correctly identified as KCS97/PCM-world, and all summarized main features are fully confirmed by the official model card page content.\",\n    \"evidence\": [\n        \"The page text for the image-to-video models list sorted by last modified (https://huggingface.co/models?pipeline_tag=image-to-video&sort=lastModified) shows KCS97/PCM-world as the first listed model, confirming it is the most recently updated.\",\n        \"The complete page text for the KCS97/PCM-world model card verifies all summarized features: it is LoRA weights for the PCM-World point-cloud memory model built on Spatia (arxiv:2512.15716) with a Wan2.2-TI2V-5B backbone, maintains long-horizon consistency via 3D point cloud tracking, supports interactive keyboard camera control, includes 40-step rank 32 and 4-step distilled rank 128 LoRA variants delivering ~3x faster generation, outperforms the public Spatia baseline on metrics including Revisit Match Accuracy and RealEstate10K PSNR, requires an H200-equivalent GPU, has a pending license, and hosts supporting code at github.com/BAIKLAB/PCM-world.\",\n        \"The final screenshot confirms the KCS97/PCM-world model card page is successfully loaded in the browser.\"\n    ],\n    \"confidence\": 0.98\n}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "\nGot it, let's work through this step by step. First, what's the task? Identify the latest updated image-to-video model on Hugging Face and summarize its main features.\n\nFirst, check evidence: The filtered models page (sorted by last modified) has KCS97/PCM-world as the first entry, right? The browser source for that page lists h4 headings starting with KCS97/PCM-world first. Then the model card for KCS97/PCM-world is fully loaded, all the features the agent listed are present in the page text: let's confirm:\n1. It's a LoRA for PCM-World built on Spatia (arxiv 2512.15716) with Wan2.2-TI2V-5B backbone, tags match.\n2. Long-horizon consistency from 3D point cloud: the page says \"It keeps an online 3D point cloud of everything generated so far and conditions every new clip on renderings of it, so a place looks the same when the camera comes back.\" Correct.\n3. Interactive camera control: usage section has W/S/A/D/J/L keys, action prior option. Correct.\n4. Two LoRA variants: 40-step rank 32, 4-step distilled rank 128, speed 0.35 vs 1.05 FPS on H200. Correct, matches results table.\n5. Results beating Spatia baseline: the results table has Revisit Match Accuracy 0.745 vs 0.311, RealEstate10K PSNR 18.50 vs 16.99, etc. Correct.\n6. Limitations: needs GPU to keep 5B DiT resident, license TBA, code at that github link. Correct.\n\nWait, but wait: do we have confirmation that KCS97/PCM-world is indeed the latest updated? The page for the filtered models list is sorted by lastModified, and it's the first entry there, right? The source for https://huggingface.co/models?pipeline_tag=image-to-video&sort=lastModified lists KCS97/PCM-world as the first h4 heading, so that's the first result, i.e. most recent. Then all the feature details are confirmed by the model card page text and the screenshot which shows the model page is loaded correctly.\n\nWait, is there any missing? Let's see: the agent's summary matches all the content from the model card. All requirements are met: identified the latest model, summarized main features correctly, all supported by evidence.\n\nWait, but let's make sure. The verdict would be success? Let's check the evidence points:\nFirst, evidence that KCS97/PCM-world is the top (latest) in the sorted image-to-video models list: \"untrusted_browser_sources entry for url https://huggingface.co/models?pipeline_tag=image-to-video&sort=lastModified shows KCS97/PCM-world as the first listed model heading\".\nSecond, evidence of model features from the model card: the complete page text for https://huggingface.co/KCS97/PCM-world includes all the feature details summarized, and the final screenshot confirms the model card page is loaded.\nConfidence is 1.0? Wait, yes, all evidence is there.\n\nWait, reason: The latest updated image-to-video model on Hugging Face (sorted by last modified) is KCS97/PCM-world, and all summarized features are verified from the model's public card page content.\n\nWait, let's structure it properly.\nVerdict: success\nReason: All task requirements are met: the latest updated image-to-video model on Hugging Face (sorted by last modified) is correctly identified as KCS97/PCM-world, and all summarized main features are confirmed by the content of the model's official card page.\nEvidence array:\n1. \"The page text for https://huggingface.co/models?pipeline_tag=image-to-video&sort=lastModified shows KCS97/PCM-world as the first listed model in the results sorted by last modified.\"\n2. \"The complete page text for https://huggingface.co/KCS97/PCM-world confirms all summarized features: it is a LoRA for the PCM-World point-cloud memory model built on Spatia with a Wan2.2-TI2V-5B backbone, supports long-horizon consistency via 3D point cloud tracking, has interactive keyboard camera control, includes 40-step and 4-step distilled LoRA variants with ~3x faster generation, outperforms the public Spatia baseline on multiple metrics, requires an H200-equivalent GPU, has a pending license, and hosts code at github.com/BAIKLAB/PCM-world.\"\n3. \"The final screenshot confirms the KCS97/PCM-world model card page is loaded successfully.\"\nConfidence: 0.98? Wait, why not 1? Well, the sorted list text is truncated, but it's the first entry, so that's the latest. Yeah, 0.98 is okay, or 1? Let's go with 0.98, just because the list is truncated but the first entry is clear.\n\nWait, but wait: the source for the sorted list has source_incomplete true, but it shows the first entry is KCS97/PCM-world, which is the most recent, right? Because sorted descending by last modified, so first is latest. So that's sufficient.\n\nOkay, so putting it all together as JSON."
+      }
+    }
+  ],
+  "created": 1797267833,
+  "model": "doubao-seed-2-0-pro-260215",
+  "object": "chat.completion",
+  "service_tier": "default",
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 1579,
+    "prompt_tokens": 13687,
+    "total_tokens": 15266,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1222,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

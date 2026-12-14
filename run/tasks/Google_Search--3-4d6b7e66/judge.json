@@ -1,0 +1,43 @@
+{
+  "request_count": 1,
+  "input_sha256": "9362a10ba69d2c4eddf2755a60b8d435f2178510d8f68389a3566ad10b72a957",
+  "prompt_sha256": "2868fc7b57e4a25a38ced36bdd47c347784848011eb543e13f7a0715079dde30",
+  "raw_response_path": "judge_raw_response.json",
+  "structured_output_mode": "json_object",
+  "schema_version": 1,
+  "task_id": "Google Search--3",
+  "status": "completed",
+  "provider": "ark",
+  "model": "doubao-seed-2-0-pro-260215",
+  "created_at": "2026-12-14T17:01:26.317100Z",
+  "decision": {
+    "verdict": "success",
+    "reason": "All task requirements are met: the Google search results for the query 'top comedy movies by user rating' include an AI Overview section listing the top 5 comedy movies sorted in descending order of user/audience scores, with explicit rating details for each entry. The list is verified via both extracted page text and the final screenshot, and the section was confirmed to be in the viewport.",
+    "evidence": [
+      "Untrusted browser source e000010 (chunk 1) explicitly lists the 'Top-Rated Comedies by Audience & User Scores' with the top 5 entries: 3 Idiots (2009, 8.4 user rating), The Big Lebowski (1998, 8.1 IMDb/93% Rotten Tomatoes audience score), The King of Comedy (1982, 7.8 IMDb/90% Rotten Tomatoes audience score), Airplane! (1980, 7.7 IMDb/89% Rotten Tomatoes audience score), As Good as It Gets (1997, 7.7 IMDb), sorted in descending order of user ratings",
+      "Final screenshot (screenshots/final-attempt-01.png) displays the AI Overview list on the correct Google search results page",
+      "Untrusted browser source e000011 confirms the 'Top-Rated Comedies by Audience & User Scores' section was in the viewport (`was_in_viewport: true`)",
+      "Capture diagnostics confirm the final page URL matches the expected search URL (https://www.google.com/search?q=top+comedy+movies+by+user+rating) and window title matches the search query"
+    ],
+    "confidence": 1.0
+  },
+  "screenshot_paths": [],
+  "final_state_path": null,
+  "usage": {
+    "completion_tokens": 1125,
+    "prompt_tokens": 21934,
+    "total_tokens": 23059,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 764,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "exception_type": null,
+  "exception_message": null
+}

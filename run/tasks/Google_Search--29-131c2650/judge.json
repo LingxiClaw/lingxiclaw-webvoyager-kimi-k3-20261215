@@ -1,0 +1,44 @@
+{
+  "request_count": 1,
+  "input_sha256": "9bc5aac5314e7e174127530f0bac4a0d2edb506ffe03a0042dc759df57029665",
+  "prompt_sha256": "2868fc7b57e4a25a38ced36bdd47c347784848011eb543e13f7a0715079dde30",
+  "raw_response_path": "judge_raw_response.json",
+  "structured_output_mode": "json_object",
+  "schema_version": 1,
+  "task_id": "Google Search--29",
+  "status": "completed",
+  "provider": "ark",
+  "model": "doubao-seed-2-0-pro-260215",
+  "created_at": "2026-12-14T17:01:19.187473Z",
+  "decision": {
+    "verdict": "success",
+    "reason": "The agent successfully found the current men's 100m sprint world record: 9.58 seconds (wind +0.9 m/s) held by Jamaican athlete Usain Bolt, set at the 2009 World Athletics Championships in Berlin, with all claims confirmed by authoritative Wikipedia page content, tool find_text results, and visual evidence from the final screenshot.",
+    "evidence": [
+      "Wikipedia 100 metres page text explicitly states 'The current men's world record of 9.58 s is held by Usain Bolt of Jamaica, set at the 2009 World Athletics Championships final in Berlin, Germany on 16 August 2009'",
+      "find_text(\"9.58\") tool result returned context 'World | 9.58 | +0.9' confirming the record time and wind speed",
+      "find_text(\"Usain Bolt\") tool result returned context 'Usain Bolt (JAM)' confirming the record holder, with was_in_viewport marked true",
+      "Final screenshot of the Wikipedia 100 metres page displays the area records table listing the men's world record as 9.58s, +0.9 wind, held by Usain Bolt (JAM) in 2009",
+      "Capture diagnostics confirm the final loaded page is the correct authoritative Wikipedia page for 100 metres, with matching URL and title"
+    ],
+    "confidence": 1.0
+  },
+  "screenshot_paths": [],
+  "final_state_path": null,
+  "usage": {
+    "completion_tokens": 1020,
+    "prompt_tokens": 41289,
+    "total_tokens": 42309,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 714,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "exception_type": null,
+  "exception_message": null
+}
