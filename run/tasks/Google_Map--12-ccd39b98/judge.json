@@ -1,0 +1,43 @@
+{
+  "request_count": 1,
+  "input_sha256": "9c3b79b9fd17a9b70c6ef2355aa1f8a27e883cc27890a6959b5258cfc6f4d67e",
+  "prompt_sha256": "2868fc7b57e4a25a38ced36bdd47c347784848011eb543e13f7a0715079dde30",
+  "raw_response_path": "judge_raw_response.json",
+  "structured_output_mode": "json_object",
+  "schema_version": 1,
+  "task_id": "Google Map--12",
+  "status": "completed",
+  "provider": "ark",
+  "model": "doubao-seed-2-0-pro-260215",
+  "created_at": "2026-12-14T16:55:21.626682Z",
+  "decision": {
+    "verdict": "success",
+    "reason": "All task requirements are satisfied: 5 places serving burgers near zip code 44012 were retrieved from Google Maps search results, and correctly sorted by highest rating, with all details verified by captured page text and the final screenshot.",
+    "evidence": [
+      "The final page URL confirms the search query is 'burgers near 44012' on Google Maps: https://www.google.com/maps/search/burgers+near+44012/@41.4827949,-82.0621328,13z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+      "Non-truncated page text (evidence_id e000004) lists the 5 relevant places with their ratings: Sam’s Supper Club - Avon Lake, OH (4.9), Edacious Kitchen + Bar (4.7), Jake's On Lake (4.6), Parker's Grille & Tavern (4.5), Hecks of Avon (4.3)",
+      "Final screenshot confirms the search results for 'burgers near 44012' include the 5 listed places with matching ratings",
+      "The agent's output correctly sorts the 5 places from highest to lowest rating as required by the task"
+    ],
+    "confidence": 1.0
+  },
+  "screenshot_paths": [],
+  "final_state_path": null,
+  "usage": {
+    "completion_tokens": 1402,
+    "prompt_tokens": 12006,
+    "total_tokens": 13408,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1061,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "exception_type": null,
+  "exception_message": null
+}

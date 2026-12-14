@@ -1,0 +1,43 @@
+{
+  "request_count": 1,
+  "input_sha256": "e5ffb229f1e9d4a41cef7cc0e24161dc8b3261a70f5a2177050b74476b6aeb11",
+  "prompt_sha256": "2868fc7b57e4a25a38ced36bdd47c347784848011eb543e13f7a0715079dde30",
+  "raw_response_path": "judge_raw_response.json",
+  "structured_output_mode": "json_object",
+  "schema_version": 1,
+  "task_id": "Google Search--11",
+  "status": "completed",
+  "provider": "ark",
+  "model": "doubao-seed-2-0-pro-260215",
+  "created_at": "2026-12-14T16:59:35.588228Z",
+  "decision": {
+    "verdict": "failure",
+    "reason": "The agent failed to retrieve the required information: the busiest airport last week per FlightAware and its corresponding total arrivals and departures last week. All attempted FlightAware statistics page URLs returned 404 errors, the historically referenced homepage 'Busiest Airport' section from a 2020 news article was not present on the current FlightAware homepage, and no valid public source of the required weekly airport statistics was accessed.",
+    "evidence": [
+      "Multiple attempts to access FlightAware statistics paths (e.g. /statistics/, /statistics/busiest_airports/, /statistics/airports/) returned 404 Page Not Found errors.",
+      "A 2020 FlightAware news article referenced a past 'TRENDS FROM THE LAST WEEK' homepage section including Busiest Airport data, but this section was not found on the current FlightAware homepage.",
+      "The final accessed page was the KATL airport historical data purchase page, which requires paid access to historical data and does not display the required public weekly busiest airport statistics.",
+      "No evidence of the specific busiest airport name or its weekly arrival/departure totals was found in any accessed FlightAware page or search result."
+    ],
+    "confidence": 1.0
+  },
+  "screenshot_paths": [],
+  "final_state_path": null,
+  "usage": {
+    "completion_tokens": 967,
+    "prompt_tokens": 70407,
+    "total_tokens": 71374,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 710,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "exception_type": null,
+  "exception_message": null
+}
