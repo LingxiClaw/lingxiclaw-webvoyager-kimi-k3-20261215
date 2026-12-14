@@ -1,0 +1,820 @@
+{
+  "benchmark_contract": {
+    "valid": true,
+    "violations": [],
+    "allowed_non_browser_meta_tools": [
+      "expand_capability",
+      "update_plan",
+      "write_todos"
+    ]
+  },
+  "final_screenshot_capture": {
+    "version": "capture/v1",
+    "attempts": [
+      {
+        "attempt": 1,
+        "relative_path": "screenshots/final-attempt-01.png",
+        "expected_browser_pid": 42586,
+        "reason": "RuntimeError: no Chrome window title matched expected title \"Cambridge Dictionary | English Dictionary, Translations & Thesaurus\"; candidates: id=7286 title=\"IMPECCABLE | English meaning - Cambridge Dictionary\" bounds=1512x876\n",
+        "decode": "unavailable",
+        "quality": "unknown",
+        "elapsed_seconds": 0.3117880419958965
+      },
+      {
+        "attempt": 2,
+        "relative_path": "screenshots/final-attempt-02.png",
+        "expected_browser_pid": 42586,
+        "reason": "RuntimeError: no Chrome window title matched expected title \"Cambridge Dictionary | English Dictionary, Translations & Thesaurus\"; candidates: id=7286 title=\"IMPECCABLE | English meaning - Cambridge Dictionary\" bounds=1512x876\n",
+        "decode": "unavailable",
+        "quality": "unknown",
+        "elapsed_seconds": 0.3461148329952266
+      },
+      {
+        "attempt": 3,
+        "relative_path": "screenshots/final-attempt-03.png",
+        "expected_browser_pid": 42586,
+        "reason": "RuntimeError: no Chrome window title matched expected title \"Cambridge Dictionary | English Dictionary, Translations & Thesaurus\"; candidates: id=7286 title=\"IMPECCABLE | English meaning - Cambridge Dictionary\" bounds=1512x876\n",
+        "decode": "unavailable",
+        "quality": "unknown",
+        "elapsed_seconds": 0.32894970800407464
+      }
+    ],
+    "deadline_seconds": 5.0,
+    "elapsed_seconds": 2.995188540997333,
+    "deadline_overrun_seconds": 0,
+    "selected_path": null,
+    "selected_reason": "no_trusted_decodable_image",
+    "quality": "unavailable",
+    "title_matched": null,
+    "title_mismatch": null,
+    "window_title": null,
+    "expected_title": null,
+    "expected_url": null,
+    "browser_pid_matched": null,
+    "identity_error": false
+  },
+  "browser_owner_cleanup": {
+    "session_id": "webvoyager-6e8bda07fb3062295e958b952c14d89e",
+    "stopped": true,
+    "deleted": true,
+    "isolation_confirmed": true,
+    "errors": [],
+    "delete_attempts": 1,
+    "stop": {
+      "session_id": "webvoyager-6e8bda07fb3062295e958b952c14d89e",
+      "cancelled": false,
+      "completed": true
+    },
+    "delete": {
+      "browserOwnerReleased": true,
+      "removed": true
+    },
+    "elapsed_seconds": 2.4711835409980267,
+    "cleanup_error": false
+  },
+  "phase_seconds": {
+    "agent": 375.1998925000007,
+    "evidence": 3.085651291999966,
+    "cleanup": 2.4711835409980267
+  },
+  "evidence_profile": "evidence-v2",
+  "judge_input_path": "judge_input.json",
+  "evidence_error": null,
+  "browser_instance_pid": 42586,
+  "model_config_snapshot": {
+    "requested_model": "Kimi-K3(MoMA)",
+    "effective_model": "ydy-kimi-K3",
+    "worker_runtime_model": "deepseek-v4-flash",
+    "catalog_model_name": "ydy-kimi-K3",
+    "catalog_model_id": 78,
+    "temperature": 0.0,
+    "max_output_tokens": 65536,
+    "worker_runtime": {
+      "api_base": "http://127.0.0.1:18100/v1/server/ai/llm/gw/v1",
+      "mcp_url": "http://127.0.0.1:18100/v1/mcp/lingxiclaw/default",
+      "access_base_url": "http://127.0.0.1:18100/v1",
+      "model": "deepseek-v4-flash",
+      "workdir": "[LOCAL_PATH]",
+      "db_path": "[LOCAL_PATH]/worker.db",
+      "max_turns": 256,
+      "context_window_tokens": 128000,
+      "max_run_duration_seconds": 2700,
+      "max_tool_calls": 192,
+      "command_timeout_seconds": 30,
+      "security_detection": {
+        "enabled": true,
+        "endpoint": "http://127.0.0.1:17688",
+        "mode": "block",
+        "scope": "all",
+        "timeout_seconds": 5.0,
+        "user_id_present": false
+      }
+    },
+    "model_limits": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 1000000,
+      "max_thinking_tokens": 1000000
+    },
+    "parameter_transport": {
+      "model": "top-level ChatRequest.model",
+      "temperature": "ChatRequest.metadata.webvoyager_eval.temperature",
+      "max_output_tokens": "ChatRequest.metadata.webvoyager_eval.max_output_tokens",
+      "note": "The local Lingxi /v1/chat schema exposes model directly but does not expose temperature/max_output_tokens as top-level fields. Those two values are sent as audit metadata and recorded as requested values; the worker must expose them separately to prove backend enforcement."
+    }
+  },
+  "prompt_sha256": "32b6b195efdc432413def8d5f482513b2a6999f9d62f27bde65c792d355a60f6",
+  "rate_limit_delay_seconds": null,
+  "isolation_lost": false,
+  "not_dispatched": false,
+  "schema_version": 1,
+  "task": {
+    "web_name": "Cambridge Dictionary",
+    "id": "Cambridge Dictionary--10",
+    "ques": "Look up the definition and pronunciation of the word \"impeccable\" and also find an example sentence using that word.",
+    "web": "https://dictionary.cambridge.org/"
+  },
+  "status": "completed",
+  "started_at": "2026-12-14T06:12:28.482571Z",
+  "ended_at": "2026-12-14T06:18:49.232661+00:00",
+  "duration_seconds": 380.758,
+  "steps": 17,
+  "browser_operations": [
+    {
+      "index": 1,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_navigate_1_15b9c4f7",
+      "tool": "browser_v2_navigate",
+      "arguments": {
+        "create_session_if_missing": true,
+        "url": "https://dictionary.cambridge.org/",
+        "wait_until": "interactive"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 617.771541,
+      "model_wait_ms": null,
+      "payload_bytes": 10242,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 1,
+      "result_bytes_in_lingxi_event": 13229
+    },
+    {
+      "index": 2,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_2_b8555f2f",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "wait": {
+                "seconds": 8
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a2732ec108-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 7121.2817079999995,
+      "model_wait_ms": null,
+      "payload_bytes": 1267663,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 2,
+      "result_bytes_in_lingxi_event": 28367
+    },
+    {
+      "index": 3,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_3_04ca55a1",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "include_text": true,
+                "max_results": 5,
+                "selector": "input[type='text'], input[name='q'], input[placeholder*='earch']"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a2732ec108-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 3.820292,
+      "model_wait_ms": null,
+      "payload_bytes": 2657,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 3,
+      "result_bytes_in_lingxi_event": 13438
+    },
+    {
+      "index": 4,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_4_405efe0d",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "input": {
+                "index": 3847,
+                "text": "impeccable"
+              }
+            },
+            {
+              "send_keys": {
+                "index": 3847,
+                "keys": "Enter"
+              }
+            },
+            {
+              "wait": {
+                "seconds": 3
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a2732ec108-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 3456.718834,
+      "model_wait_ms": null,
+      "payload_bytes": 1263851,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 6,
+      "result_bytes_in_lingxi_event": 24731
+    },
+    {
+      "index": 5,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_5_f9a60dcf",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "index": 114
+              }
+            },
+            {
+              "wait": {
+                "seconds": 3
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a2732ec108-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 765.3864169999999,
+      "model_wait_ms": null,
+      "payload_bytes": 1179171,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 8,
+      "result_bytes_in_lingxi_event": 26167
+    },
+    {
+      "index": 6,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_6_e129d035",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "name",
+                  "placeholder",
+                  "id"
+                ],
+                "include_text": false,
+                "max_results": 5,
+                "selector": "input#searchword"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a2732ec108-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 8.381875,
+      "model_wait_ms": null,
+      "payload_bytes": 1794,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 9,
+      "result_bytes_in_lingxi_event": 17054
+    },
+    {
+      "index": 7,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_7_a48bb57a",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "send_keys": {
+                "index": 4498,
+                "keys": "Enter"
+              }
+            },
+            {
+              "wait": {
+                "seconds": 4
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a2732ec108-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 3812.513708,
+      "model_wait_ms": null,
+      "payload_bytes": 1094349,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 11,
+      "result_bytes_in_lingxi_event": 21318
+    },
+    {
+      "index": 8,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_screenshot_8_15008dba",
+      "tool": "browser_v2_screenshot",
+      "arguments": {
+        "mode": "viewport",
+        "session_id": "session-000001a2732ec108-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 162.981292,
+      "model_wait_ms": null,
+      "payload_bytes": 1398,
+      "screenshot_bytes": 1250624,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 11,
+      "result_bytes_in_lingxi_event": 19098
+    },
+    {
+      "index": 9,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_9_46bd4858",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "include_text": true,
+                "max_results": 5,
+                "selector": "[aria-label='Close'], a:has-text('Close'), span:has-text('Close')"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a2732ec108-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 64.738375,
+      "model_wait_ms": null,
+      "payload_bytes": 4888,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 12,
+      "result_bytes_in_lingxi_event": 25875
+    },
+    {
+      "index": 10,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_10_819af8f9",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "click": {
+                "coordinate_x": 2657,
+                "coordinate_y": 212
+              }
+            },
+            {
+              "wait": {
+                "seconds": 2
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a2732ec108-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 1862.36775,
+      "model_wait_ms": null,
+      "payload_bytes": 1223153,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 14,
+      "result_bytes_in_lingxi_event": 34072
+    },
+    {
+      "index": 11,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_11_0c7e84e6",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "find_elements": {
+                "attributes": [
+                  "placeholder",
+                  "id"
+                ],
+                "include_text": false,
+                "max_results": 3,
+                "selector": "input#searchword"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a2732ec108-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 7.622249999999999,
+      "model_wait_ms": null,
+      "payload_bytes": 1770,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 15,
+      "result_bytes_in_lingxi_event": 24391
+    },
+    {
+      "index": 12,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_12_52e76e17",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "send_keys": {
+                "keys": "Escape"
+              }
+            },
+            {
+              "wait": {
+                "seconds": 2
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a2732ec108-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 1792.624958,
+      "model_wait_ms": null,
+      "payload_bytes": 1223233,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 17,
+      "result_bytes_in_lingxi_event": 37073
+    },
+    {
+      "index": 13,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_13_e2e7e230",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "search_page": {
+                "max_results": 10,
+                "pattern": "Close"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a2732ec108-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 5.641375,
+      "model_wait_ms": null,
+      "payload_bytes": 1118,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 18,
+      "result_bytes_in_lingxi_event": 26098
+    },
+    {
+      "index": 14,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_14_35e2b136",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "input": {
+                "index": 4735,
+                "text": "impeccable"
+              }
+            },
+            {
+              "send_keys": {
+                "index": 4735,
+                "keys": "Enter"
+              }
+            },
+            {
+              "wait": {
+                "seconds": 4
+              }
+            }
+          ]
+        },
+        "post_observe": true,
+        "session_id": "session-000001a2732ec108-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 4442.383084,
+      "model_wait_ms": null,
+      "payload_bytes": 1223586,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 21,
+      "result_bytes_in_lingxi_event": 40693
+    },
+    {
+      "index": 15,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_navigate_15_9f768438",
+      "tool": "browser_v2_navigate",
+      "arguments": {
+        "session_id": "session-000001a2732ec108-0000000000000001",
+        "url": "https://dictionary.cambridge.org/dictionary/english/impeccable",
+        "wait_until": "interactive"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 1192.431208,
+      "model_wait_ms": null,
+      "payload_bytes": 1240224,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 22,
+      "result_bytes_in_lingxi_event": 38269
+    },
+    {
+      "index": 16,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_16_680c5d58",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "search_page": {
+                "max_results": 30,
+                "pattern": "impeccable|/ɪm|/im|perfect|fault"
+              }
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a2732ec108-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 4.360458,
+      "model_wait_ms": null,
+      "payload_bytes": 1145,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 23,
+      "result_bytes_in_lingxi_event": 30481
+    },
+    {
+      "index": 17,
+      "interface": "browser_use_v2",
+      "tool_call_id": "browser_v2_run_17_88c46641",
+      "tool": "browser_v2_run",
+      "arguments": {
+        "batch": {
+          "actions": [
+            {
+              "page_markdown": {}
+            }
+          ]
+        },
+        "post_observe": false,
+        "session_id": "session-000001a2732ec108-0000000000000001"
+      },
+      "counted": true,
+      "rejected_by_worker": false,
+      "status": "completed",
+      "ok": true,
+      "service_ms": 204.075042,
+      "model_wait_ms": null,
+      "payload_bytes": 20389,
+      "screenshot_bytes": 0,
+      "retry_count": 0,
+      "worker_primitive_actions_used": 24,
+      "result_bytes_in_lingxi_event": 64114
+    }
+  ],
+  "browser_budget": {
+    "enabled": true,
+    "max_browser_commands": 100,
+    "attempted_calls": 17,
+    "allowed_calls": 17,
+    "rejected_calls": 0,
+    "compliant": true,
+    "enforcement": "worker-side browser_task_policy budget plus post-hoc V2 tool-event audit",
+    "hard_enforced": true,
+    "worker_round_trips_used": 17,
+    "agrees_with_worker_count": true,
+    "count_semantics": "browser_v2_* calls except browser_v2_session lifecycle calls; browser_v2_run counts as one host round trip; calls the worker budget guard refused to dispatch are attempts, not spend",
+    "primitive_actions_used": 24,
+    "primitive_actions_source": "worker telemetry"
+  },
+  "final_answer": "Cloudflare check resolved — the homepage loaded. Now I'll find the search box and search for \"impeccable\".Search box found (index 3847). Now type \"impeccable\" and press Enter.A Google vignette ad overlay is blocking the page. There's a \"Close\" link at the top right. Let me find and click it.The vignette persists. Let me search for the actual ad close control in the DOM.The vignette blocks all form interaction. I'll navigate directly to the word entry using Cambridge's standard, human-readable entry URL pattern (the site shows links like `/dictionary/english/<word>` for every entry).The entry page loaded (\"IMPECCABLE | English meaning - Cambridge Dictionary\"). Now let me extract the definition, pronunciation, and example sentence.I have everything needed from the Cambridge Dictionary entry page for \"impeccable\" (https://dictionary.cambridge.org/dictionary/english/impeccable):\n\n**Word:** impeccable (adjective)\n\n**Pronunciation:**\n- UK: /ɪmˈpek.ə.bəl/\n- US: /ɪmˈpek.ə.bəl/ (American dictionary section: /ɪmˈpek·ə·bəl/)\n\n**Definition (English):** perfect, with no problems or bad parts — e.g. \"impeccable taste / manners / credentials\"\n(American dictionary: \"without mistakes or faults; perfect\")\n\n**Example sentence:** \"His English is impeccable.\"\n\nThe entry page is currently displayed in the browser as the final state.",
+  "agent_claimed_success": null,
+  "errors": [],
+  "screenshot_paths": [
+    "screenshots/evidence-01-ad60f713.png"
+  ],
+  "history_path": "lingxi_response.json",
+  "final_state_path": "final_state.json",
+  "usage": {
+    "used_tokens": 96049,
+    "max_tokens": 1000000,
+    "percentage": 9.6,
+    "summarized": false
+  },
+  "exception_type": null,
+  "exception_message": null,
+  "final_url": "https://dictionary.cambridge.org/#google_vignette",
+  "antibot_detected": false,
+  "attempt_number": 1,
+  "session_id": "webvoyager-6e8bda07fb3062295e958b952c14d89e",
+  "lingxi_error": null,
+  "http_status": null,
+  "max_browser_commands": 100,
+  "task_timeout_seconds": 4800,
+  "task_deadline_exceeded": false,
+  "lingxi_api_requests": [
+    {
+      "request_index": 1,
+      "session_id": "webvoyager-6e8bda07fb3062295e958b952c14d89e",
+      "purpose": "browser_operation_v2_agent",
+      "endpoint": "http://127.0.0.1:18721/v1/chat",
+      "started_at": "2026-12-14T06:12:28.483043+00:00",
+      "model": "ydy-kimi-K3",
+      "temperature": 0.0,
+      "max_output_tokens": 65536,
+      "timeout_seconds": 4800,
+      "image_inputs": [],
+      "latency_scope": "lingxi_v1_chat_round_trip_including_agent_loop",
+      "status": "completed",
+      "response_keys": [
+        "answer",
+        "events",
+        "session_id"
+      ],
+      "ended_at": "2026-12-14T06:18:43.675176+00:00",
+      "elapsed_ms": 375199.869
+    }
+  ],
+  "model_config": {
+    "requested_model": "Kimi-K3(MoMA)",
+    "effective_model": "ydy-kimi-K3",
+    "worker_runtime_model": "deepseek-v4-flash",
+    "catalog_model_name": "ydy-kimi-K3",
+    "catalog_model_id": 78,
+    "temperature": 0.0,
+    "max_output_tokens": 65536,
+    "worker_runtime": {
+      "api_base": "http://127.0.0.1:18100/v1/server/ai/llm/gw/v1",
+      "mcp_url": "http://127.0.0.1:18100/v1/mcp/lingxiclaw/default",
+      "access_base_url": "http://127.0.0.1:18100/v1",
+      "model": "deepseek-v4-flash",
+      "workdir": "[LOCAL_PATH]",
+      "db_path": "[LOCAL_PATH]/worker.db",
+      "max_turns": 256,
+      "context_window_tokens": 128000,
+      "max_run_duration_seconds": 2700,
+      "max_tool_calls": 192,
+      "command_timeout_seconds": 30,
+      "security_detection": {
+        "enabled": true,
+        "endpoint": "http://127.0.0.1:17688",
+        "mode": "block",
+        "scope": "all",
+        "timeout_seconds": 5.0,
+        "user_id_present": false
+      }
+    },
+    "model_limits": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 1000000,
+      "max_thinking_tokens": 1000000
+    },
+    "parameter_transport": {
+      "model": "top-level ChatRequest.model",
+      "temperature": "ChatRequest.metadata.webvoyager_eval.temperature",
+      "max_output_tokens": "ChatRequest.metadata.webvoyager_eval.max_output_tokens",
+      "note": "The local Lingxi /v1/chat schema exposes model directly but does not expose temperature/max_output_tokens as top-level fields. Those two values are sent as audit metadata and recorded as requested values; the worker must expose them separately to prove backend enforcement."
+    }
+  },
+  "browser_interface": "browser_use_v2",
+  "v2_visual_evidence": {
+    "explicit_screenshot_call": true,
+    "explicit_screenshot_evidence": true,
+    "final_observe_screenshot": false,
+    "worker_evidence_screenshot_count": 1,
+    "judge_image_count": 1,
+    "evidence_owner": "external_evaluator",
+    "window_title_matched": null,
+    "window_selection_fallback": null,
+    "accepted_source": "external_evaluator_window_capture"
+  },
+  "v2_tool_catalog": [
+    "browser_v2_session",
+    "browser_v2_tabs",
+    "browser_v2_navigate",
+    "browser_v2_observe",
+    "browser_v2_act",
+    "browser_v2_run",
+    "browser_v2_wait",
+    "browser_v2_screenshot",
+    "browser_v2_eval",
+    "browser_v2_capability"
+  ],
+  "transient_gateway_retries": 0
+}

@@ -1,0 +1,2271 @@
+{
+  "answer": "页面已加载，但内容较为稀疏。我来搜索页面上关于公司归属的信息，通常在页脚。**答案：Booking.com 属于 Booking Holdings Inc.**\n\n根据 Booking.com 首页页脚的明确文字（已通过 `find_text` 定位并滚动到可视区域）：\n\n> \"Booking.com is part of Booking Holdings Inc., the world leader in online travel and related services. Copyright © 1996–2026 Booking.com™. All rights reserved.\"\n\n任务完成 —— Booking.com 是 **Booking Holdings Inc.**（全球在线旅游及相关服务的领导者）旗下的公司。该证据来自官网首页本身，当前已保留在页面可视区域中。",
+  "events": [
+    {
+      "session_id": "webvoyager-6c62be9e34c36fc65da5153154ec5d11",
+      "type": "session_started"
+    },
+    {
+      "text": "The task is to browse Booking.co",
+      "type": "thinking"
+    },
+    {
+      "text": "m's homepage to find out which c",
+      "type": "thinking"
+    },
+    {
+      "text": "ompany it belongs to. Let me sta",
+      "type": "thinking"
+    },
+    {
+      "text": "rt by expanding the browser capa",
+      "type": "thinking"
+    },
+    {
+      "text": "bility.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 0.97,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 9729
+    },
+    {
+      "arguments": "{\"capability\": \"browser_use_v2\"}",
+      "name": "expand_capability",
+      "tool_call_id": "expand_capability_0_7c877485",
+      "type": "tool_start"
+    },
+    {
+      "name": "expand_capability",
+      "ok": true,
+      "result": {
+        "data": {
+          "capability": "browser_use_v2",
+          "instructions": "<browser_use_v2_routing>\n网页任务只用 browser_v2_*，不用 browser-use-cli、execute/shell、recognize_image、web_search 或 computer_*。仅结束时简答。导航已内含 interactive、semantic_v1、1800 tokens、无截图 post_observe；先消费它，不要紧接独立 observe。最多升级一次 balanced/3000。列表候选用 run(find_elements)，长文正文才用有界 run(page_markdown)。复杂表单先用可见控件；只有页面提供或验证过才用查询 URL，禁止猜查询语法。combobox/searchbox 先点开，用 post_observe 的新 input/option。恢复路径必须保留原查询词和全部约束，分类/首页不能代替特定搜索。search_page 只匹配当前页。满足条件即答，仅缺条件才开详情。页变且无 post_observe 才轻量 observe。复用 target_state 已确认字段，选中不代表提交或结果加载。列表按观察到的分页/容器 index 继续，去重候选并保留名称和达标字段；排序须有依据。empty_results 仅说明当前结果集为空，未检查剩余页不得声称全局无匹配。详情冲突就换候选。blocking_consent 用返回的按钮索引解除；human_verification_required 交给用户。collection_content_pending 用一次 run(wait+post_observe)；collection_content_missing 按返回的恢复状态处理。正文 empty/partial 按缺失条件读取具体区域，不重复相同导出。预算内及时留证，截图不等于完成，最后一次调用可补关键事实。permission_denied、不可重试错误禁止换参数盲试；未知效果先核实，不重放。仅主路径缺能力时展开 browser_use_v2_advanced。\n</browser_use_v2_routing>",
+          "note": "These tools are now callable directly by name.",
+          "toolCount": 4
+        },
+        "ok": true
+      },
+      "tool_call_id": "expand_capability_0_7c877485",
+      "type": "tool_end"
+    },
+    {
+      "text": "Now",
+      "type": "thinking"
+    },
+    {
+      "text": " navigate to Booking",
+      "type": "thinking"
+    },
+    {
+      "text": ".com homepage",
+      "type": "thinking"
+    },
+    {
+      "text": ".",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 1.23,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 12317
+    },
+    {
+      "arguments": "{\"url\": \"https://www.booking.com/\", \"create_session_if_missing\": true, \"wait_until\": \"interactive\"}",
+      "name": "browser_v2_navigate",
+      "tool_call_id": "browser_v2_navigate_1_21c0d1d7",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_navigate",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_navigate_1_21c0d1d7",
+            "calls": {
+              "attempted": 1,
+              "dispatched": 1,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 1
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "4bd22431-36a8-4265-aeed-15c126a402b3",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "795f4ef7-1bd6-4f23-b783-06be143e0625",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_navigate_1_21c0d1d7",
+                "characters": 0,
+                "complete": true,
+                "delivered_characters": 0,
+                "document_id": null,
+                "evidence_id": "page_text-876582a1e66e758e",
+                "observation_id": 1,
+                "pointer": null,
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a275140a40-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "",
+                "truncation": {
+                  "reason": null,
+                  "truncated": false
+                },
+                "url": "https://www.booking.com/"
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 72117
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": false,
+              "fact_checks": [],
+              "original_task": "Browse Booking's homepage to find out which company it belongs to.",
+              "requirements": [],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [],
+            "constraints_verified": false,
+            "contract_complete": false,
+            "contract_issues": [
+              "contract_planning_failed_or_timed_out"
+            ],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": null,
+            "invalid_calls": 0,
+            "last_effect_status": null,
+            "navigations_used": 1,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": null,
+            "page_evidence_count": 0,
+            "page_url": null,
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 1,
+            "recovery": {
+              "category": null,
+              "max_same_state_retries": 1,
+              "next": "none",
+              "remaining_operations": 99
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 99,
+            "round_trips_used": 1,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": null,
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": null,
+              "result_scope_generation": 0,
+              "result_status": null,
+              "sort_evidence": null,
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 0
+            },
+            "sequence": 1,
+            "stale_recovery_count": 0,
+            "status": "in_progress",
+            "submission_stage": null,
+            "submission_status": null,
+            "surface": null,
+            "task_evidence_hint": null,
+            "verification_usage": {
+              "completion_tokens": 1233,
+              "missing_usage": 1,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "9366bd02-eaa5-4185-b790-10297b557b31",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 353,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "continuation": {
+            "base_observation_id": 1,
+            "delta_fallback_reason": null,
+            "generation": 4,
+            "kind": "observe_delta",
+            "next_arguments": {
+              "delta_from_observation_id": 1,
+              "mode": "interactive",
+              "projection": "semantic_v1",
+              "session_id": "session-000001a275140a40-0000000000000001"
+            },
+            "next_tool": "browser_observe",
+            "snapshot_kind": "full",
+            "source": "post_observe"
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "diagnostic_reasons": [
+              "preview_truncated",
+              "target_missing",
+              "no_progress"
+            ],
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "document_generation": 1,
+            "next_action": "use_browser_v2_capability_find_elements",
+            "page_epoch": 1,
+            "recovery": {
+              "elapsed_ms": 1,
+              "error": null,
+              "gap": "target_missing",
+              "host_read_requests": 1,
+              "outcome": "insufficient",
+              "plan": "body_text",
+              "returned_bytes": 1904,
+              "scope": "one_bounded_read_only_plan_per_observation",
+              "skipped_reason": null,
+              "stabilized": false
+            },
+            "retryable": false,
+            "semantic_coverage": "insufficient",
+            "semantic_reason": "semantic_content_sparse",
+            "state": "semantic_insufficient",
+            "targeted_dom_fallback_used": false
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-1",
+          "result": {
+            "capability_id": "navigate",
+            "output": {
+              "completed": true,
+              "final_url": "https://www.booking.com/",
+              "post_observe": {
+                "delivery": {
+                  "full_mode_flag": "--full-observe-output",
+                  "mode": "compact",
+                  "omitted_duplicated_state_fields": [
+                    "llm_representation",
+                    "markdown",
+                    "selector_map",
+                    "nodes",
+                    "ax_nodes",
+                    "screenshot",
+                    "tabs",
+                    "url",
+                    "title",
+                    "page_info",
+                    "browser_errors"
+                  ],
+                  "projection_version": "browser-use-model-observation/v1alpha3"
+                },
+                "generation": 4,
+                "model": {
+                  "budget": {
+                    "estimated_tokens": 1184,
+                    "estimated_total_bytes": 4734,
+                    "max_characters": 8000,
+                    "max_tokens": 1800,
+                    "omitted": {
+                      "non_content_nodes": 9
+                    },
+                    "reserved_transport_bytes": 4096,
+                    "serialized_bytes": 638,
+                    "truncated": true
+                  },
+                  "capture": {
+                    "accessibility": "success",
+                    "dom": "success",
+                    "incomplete": false,
+                    "navigation_or_tree_changed": false,
+                    "screenshot": "skipped",
+                    "stale_action_guard": "latest_observation_and_generation_required; navigation_invalidates_element_ids"
+                  },
+                  "generation": 4,
+                  "mode": "interactive",
+                  "observation_id": 1,
+                  "projection_version": "browser-use-model-observation/v1alpha3",
+                  "snapshot_kind": "full",
+                  "text": "",
+                  "title": "",
+                  "url": "https://www.booking.com/"
+                },
+                "observation_id": 1,
+                "state": {
+                  "budget": {
+                    "delivered_characters": 124,
+                    "estimated_tokens": 31,
+                    "max_ax_nodes": 600,
+                    "max_characters": 120000,
+                    "max_nodes": 800,
+                    "max_tokens": 30000,
+                    "truncation_reason": null
+                  },
+                  "capture_versions": {
+                    "after": {
+                      "cache_generation": 3,
+                      "dom_tree_version": 3,
+                      "frame_tree_version": 9,
+                      "lifecycle_event_count": 19,
+                      "navigation_version": 1,
+                      "session_count": 1,
+                      "target_count": 2
+                    },
+                    "before": {
+                      "cache_generation": 3,
+                      "dom_tree_version": 3,
+                      "frame_tree_version": 9,
+                      "lifecycle_event_count": 19,
+                      "navigation_version": 1,
+                      "session_count": 1,
+                      "target_count": 2
+                    }
+                  },
+                  "captured_at_ms": 1797260578666,
+                  "compatibility_version": "browser-use-dom/v1alpha3",
+                  "generation": 4,
+                  "navigation_or_tree_changed_during_capture": false,
+                  "observation_incomplete": false,
+                  "truncated": false
+                }
+              },
+              "post_observe_error": null,
+              "ready_state": "complete",
+              "requested_url": "https://www.booking.com/",
+              "timed_out": false,
+              "timeout_ms": 5000,
+              "title": "",
+              "wait_until": "interactive"
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "full_observation_count": 1,
+            "model_estimated_tokens": 1184,
+            "model_projection_bytes": 638,
+            "omitted_non_content_nodes": 9,
+            "raw_result_bytes": 10349,
+            "request_bytes": 352,
+            "result_bytes": 10349,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 1387.130958
+          },
+          "session_id": "session-000001a275140a40-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": null,
+            "mcp_wall_ms": 1387.340709,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 623,
+              "mcp_arguments": 94,
+              "service_request": 352,
+              "structured_before_telemetry": 2998
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 0.116833,
+            "server_retry_count": 0,
+            "service_ms": 1387.133917,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_navigate_1_21c0d1d7",
+      "type": "tool_end"
+    },
+    {
+      "text": "The",
+      "type": "thinking"
+    },
+    {
+      "text": " page loaded",
+      "type": "thinking"
+    },
+    {
+      "text": " but the post",
+      "type": "thinking"
+    },
+    {
+      "text": "_observe",
+      "type": "thinking"
+    },
+    {
+      "text": " is sparse (",
+      "type": "thinking"
+    },
+    {
+      "text": "semantic",
+      "type": "thinking"
+    },
+    {
+      "text": "_content_sparse, text",
+      "type": "thinking"
+    },
+    {
+      "text": " empty,",
+      "type": "thinking"
+    },
+    {
+      "text": " title empty). The",
+      "type": "thinking"
+    },
+    {
+      "text": " page",
+      "type": "thinking"
+    },
+    {
+      "text": " may still be loading. Let",
+      "type": "thinking"
+    },
+    {
+      "text": " me do one",
+      "type": "thinking"
+    },
+    {
+      "text": " observe",
+      "type": "thinking"
+    },
+    {
+      "text": " with balanced",
+      "type": "thinking"
+    },
+    {
+      "text": " mode to get",
+      "type": "thinking"
+    },
+    {
+      "text": " the page",
+      "type": "thinking"
+    },
+    {
+      "text": " content, or use",
+      "type": "thinking"
+    },
+    {
+      "text": " find_elements",
+      "type": "thinking"
+    },
+    {
+      "text": " to look",
+      "type": "thinking"
+    },
+    {
+      "text": " for footer info about",
+      "type": "thinking"
+    },
+    {
+      "text": " the",
+      "type": "thinking"
+    },
+    {
+      "text": " company. Booking.com's",
+      "type": "thinking"
+    },
+    {
+      "text": " homepage",
+      "type": "thinking"
+    },
+    {
+      "text": " footer",
+      "type": "thinking"
+    },
+    {
+      "text": " typically contains \"Booking.com",
+      "type": "thinking"
+    },
+    {
+      "text": " is part of Booking Holdings",
+      "type": "thinking"
+    },
+    {
+      "text": " Inc.\" text",
+      "type": "thinking"
+    },
+    {
+      "text": ". Let me try a",
+      "type": "thinking"
+    },
+    {
+      "text": " run",
+      "type": "thinking"
+    },
+    {
+      "text": " with search_page",
+      "type": "thinking"
+    },
+    {
+      "text": " or find_text for",
+      "type": "thinking"
+    },
+    {
+      "text": " \"Booking Holdings\".",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 1.45,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 14534
+    },
+    {
+      "text": "页面已加载，但内容较为稀疏。我来搜索页面上关于公司归属的信息，通常在页脚。",
+      "type": "assistant_delta"
+    },
+    {
+      "arguments": "{\"batch\": {\"actions\":[{\"search_page\":{\"pattern\":\"Booking Holdings\",\"max_results\":5}}]}, \"session_id\": \"session-000001a275140a40-0000000000000001\"}",
+      "name": "browser_v2_run",
+      "tool_call_id": "browser_v2_run_2_eba9af1e",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_run",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_run_2_eba9af1e",
+            "calls": {
+              "attempted": 2,
+              "dispatched": 2,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 2
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "4bd22431-36a8-4265-aeed-15c126a402b3",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "795f4ef7-1bd6-4f23-b783-06be143e0625",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "ee0eab3f-929c-4bcc-9bb2-11170b370344",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_run_2_eba9af1e",
+                "characters": 337,
+                "complete": true,
+                "delivered_characters": 337,
+                "document_id": null,
+                "evidence_id": "page_text-acec67e0074ee3e8",
+                "observation_id": null,
+                "pointer": null,
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a275140a40-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "[\n  \".com\\nHow we work\\nSustainability\\nPress centre\\nCareers\\nInvestor relations\\nCorporate contact\\nContent guidelines and reporting\\nSGD\\nBooking.com is part of Booking Holdings Inc., the world leader in online travel and related services.\\nCopyright © 1996–2026 Booking.com™. All rights reserved.\\nSign in, save money\\n\\nSign in t\"\n]",
+                "truncation": {
+                  "reason": null,
+                  "truncated": false
+                },
+                "url": null
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 72117
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": false,
+              "fact_checks": [],
+              "original_task": "Browse Booking's homepage to find out which company it belongs to.",
+              "requirements": [],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [],
+            "constraints_verified": false,
+            "contract_complete": false,
+            "contract_issues": [
+              "contract_planning_failed_or_timed_out"
+            ],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": null,
+            "invalid_calls": 0,
+            "last_effect_status": null,
+            "navigations_used": 1,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": null,
+            "page_evidence_count": 1,
+            "page_url": null,
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 2,
+            "recovery": {
+              "category": null,
+              "max_same_state_retries": 1,
+              "next": "none",
+              "remaining_operations": 98
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 98,
+            "round_trips_used": 2,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": null,
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": null,
+              "result_scope_generation": 0,
+              "result_status": null,
+              "sort_evidence": null,
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 0
+            },
+            "sequence": 2,
+            "stale_recovery_count": 0,
+            "status": "in_progress",
+            "submission_stage": null,
+            "submission_status": null,
+            "surface": null,
+            "task_evidence_hint": null,
+            "verification_usage": {
+              "completion_tokens": 1233,
+              "missing_usage": 1,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "9366bd02-eaa5-4185-b790-10297b557b31",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 353,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "next_action": "use_returned_bounded_results_without_repeating_the_same_read",
+            "read_result_compacted": false,
+            "read_result_delivered_characters": 337,
+            "read_result_ready": true,
+            "text_reads": []
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-3",
+          "result": {
+            "capability_id": "run",
+            "output": {
+              "batch": {
+                "final_focus_target_id": "C67E6EAC92C554D4913819505BF1FBB4",
+                "final_url": "https://www.booking.com/index.en-gb.html?aid=304142&label=mkt123sc-9dce93d6-9cee-4933-8e72-a00ac56834ca&chal_t=1797260577918&force_referer=",
+                "finished_at_ms": 1797260583841,
+                "initial_focus_target_id": "C67E6EAC92C554D4913819505BF1FBB4",
+                "initial_url": "https://www.booking.com/index.en-gb.html?aid=304142&label=mkt123sc-9dce93d6-9cee-4933-8e72-a00ac56834ca&chal_t=1797260577918&force_referer=",
+                "results": [
+                  {
+                    "action_index": 0,
+                    "action_name": "search_page",
+                    "duration_ms": 0,
+                    "effect": "none",
+                    "finished_at_ms": 1797260583840,
+                    "page_generation": 7,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "[\n  \".com\\nHow we work\\nSustainability\\nPress centre\\nCareers\\nInvestor relations\\nCorporate contact\\nContent guidelines and reporting\\nSGD\\nBooking.com is part of Booking Holdings Inc., the world leader in online travel and related services.\\nCopyright © 1996–2026 Booking.com™. All rights reserved.\\nSign in, save money\\n\\nSign in t\"\n]",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797260583840
+                  }
+                ],
+                "started_at_ms": 1797260583840,
+                "stopped_at": null,
+                "stopped_reason": "completed"
+              },
+              "post_observe": null,
+              "post_observe_error": null,
+              "post_wait": null,
+              "post_wait_error": null
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "raw_result_bytes": 1654,
+            "request_bytes": 541,
+            "result_bytes": 1654,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 1.1
+          },
+          "session_id": "session-000001a275140a40-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": 5170,
+            "mcp_wall_ms": 1.180042,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 266,
+              "mcp_arguments": 143,
+              "service_request": 541,
+              "structured_before_telemetry": 2000
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 0.027958,
+            "server_retry_count": 0,
+            "service_ms": 1.103125,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_run_2_eba9af1e",
+      "type": "tool_end"
+    },
+    {
+      "text": "页面",
+      "type": "thinking"
+    },
+    {
+      "text": "页",
+      "type": "thinking"
+    },
+    {
+      "text": "脚文本",
+      "type": "thinking"
+    },
+    {
+      "text": "明确显示",
+      "type": "thinking"
+    },
+    {
+      "text": "：\"Booking.com is part of Booking",
+      "type": "thinking"
+    },
+    {
+      "text": " Holdings Inc., the world leader in online",
+      "type": "thinking"
+    },
+    {
+      "text": " travel and related services.\"\n\n任务",
+      "type": "thinking"
+    },
+    {
+      "text": "完成",
+      "type": "thinking"
+    },
+    {
+      "text": "。答案：",
+      "type": "thinking"
+    },
+    {
+      "text": "Booking.com ",
+      "type": "thinking"
+    },
+    {
+      "text": "属于",
+      "type": "thinking"
+    },
+    {
+      "text": " Booking Holdings Inc.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 1.65,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 16537
+    },
+    {
+      "text": "The",
+      "type": "thinking"
+    },
+    {
+      "text": " user is",
+      "type": "thinking"
+    },
+    {
+      "text": " asking me to do",
+      "type": "thinking"
+    },
+    {
+      "text": " a completion review",
+      "type": "thinking"
+    },
+    {
+      "text": ". The task was",
+      "type": "thinking"
+    },
+    {
+      "text": " to",
+      "type": "thinking"
+    },
+    {
+      "text": " find which company",
+      "type": "thinking"
+    },
+    {
+      "text": " Booking.com belongs to. My",
+      "type": "thinking"
+    },
+    {
+      "text": " search_page",
+      "type": "thinking"
+    },
+    {
+      "text": " already found the footer",
+      "type": "thinking"
+    },
+    {
+      "text": " text: \"Booking.com is part of",
+      "type": "thinking"
+    },
+    {
+      "text": " Booking Holdings Inc., the world leader in",
+      "type": "thinking"
+    },
+    {
+      "text": " online travel and related services.\"\n\nThe review",
+      "type": "thinking"
+    },
+    {
+      "text": " says semantic",
+      "type": "thinking"
+    },
+    {
+      "text": "_insufficient and",
+      "type": "thinking"
+    },
+    {
+      "text": " asks",
+      "type": "thinking"
+    },
+    {
+      "text": " me",
+      "type": "thinking"
+    },
+    {
+      "text": " to confirm facts",
+      "type": "thinking"
+    },
+    {
+      "text": " are",
+      "type": "thinking"
+    },
+    {
+      "text": " grounded.",
+      "type": "thinking"
+    },
+    {
+      "text": " The evidence",
+      "type": "thinking"
+    },
+    {
+      "text": " is",
+      "type": "thinking"
+    },
+    {
+      "text": " already found",
+      "type": "thinking"
+    },
+    {
+      "text": " in page text",
+      "type": "thinking"
+    },
+    {
+      "text": ". The task is",
+      "type": "thinking"
+    },
+    {
+      "text": " simple — find",
+      "type": "thinking"
+    },
+    {
+      "text": " the",
+      "type": "thinking"
+    },
+    {
+      "text": " parent company. The footer",
+      "type": "thinking"
+    },
+    {
+      "text": " text is explicit. I could",
+      "type": "thinking"
+    },
+    {
+      "text": " optionally bring",
+      "type": "thinking"
+    },
+    {
+      "text": " the evidence into",
+      "type": "thinking"
+    },
+    {
+      "text": " the viewport",
+      "type": "thinking"
+    },
+    {
+      "text": " with find_text so",
+      "type": "thinking"
+    },
+    {
+      "text": " it's",
+      "type": "thinking"
+    },
+    {
+      "text": " visible for",
+      "type": "thinking"
+    },
+    {
+      "text": " the evaluator",
+      "type": "thinking"
+    },
+    {
+      "text": ". The benchmark",
+      "type": "thinking"
+    },
+    {
+      "text": " rules say \"Bring off-screen evidence into",
+      "type": "thinking"
+    },
+    {
+      "text": " the viewport with one bounded find_text action",
+      "type": "thinking"
+    },
+    {
+      "text": " before the final answer.\" That's a",
+      "type": "thinking"
+    },
+    {
+      "text": " good use",
+      "type": "thinking"
+    },
+    {
+      "text": " of one call",
+      "type": "thinking"
+    },
+    {
+      "text": ".\n\nLet",
+      "type": "thinking"
+    },
+    {
+      "text": " me do one find_text action",
+      "type": "thinking"
+    },
+    {
+      "text": " with",
+      "type": "thinking"
+    },
+    {
+      "text": " post_observe",
+      "type": "thinking"
+    },
+    {
+      "text": " to leave",
+      "type": "thinking"
+    },
+    {
+      "text": " evidence",
+      "type": "thinking"
+    },
+    {
+      "text": " visible, then answer. Actually",
+      "type": "thinking"
+    },
+    {
+      "text": " find",
+      "type": "thinking"
+    },
+    {
+      "text": "_text scroll",
+      "type": "thinking"
+    },
+    {
+      "text": "s text",
+      "type": "thinking"
+    },
+    {
+      "text": " into view.",
+      "type": "thinking"
+    },
+    {
+      "text": " Let",
+      "type": "thinking"
+    },
+    {
+      "text": " me do",
+      "type": "thinking"
+    },
+    {
+      "text": " that.",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 1.68,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 16806
+    },
+    {
+      "arguments": "{\"batch\": {\"actions\":[{\"find_text\":{\"text\":\"Booking.com is part of Booking Holdings Inc.\"}}]}, \"post_observe\": true, \"session_id\": \"session-000001a275140a40-0000000000000001\"}",
+      "name": "browser_v2_run",
+      "tool_call_id": "browser_v2_run_3_e167d75d",
+      "type": "tool_start"
+    },
+    {
+      "name": "browser_v2_run",
+      "ok": true,
+      "result": {
+        "data": {
+          "artifacts": [],
+          "browser_call_diagnostics": {
+            "call_id": "browser_v2_run_3_e167d75d",
+            "calls": {
+              "attempted": 3,
+              "dispatched": 3,
+              "execution_count_status": "unknown_unless_reported_by_host",
+              "pending": 0,
+              "primitive_actions_executed": null,
+              "rejected": 0,
+              "scope": "counted_v2_host_calls",
+              "worker_consumed": 3
+            },
+            "model_requests": [
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "4bd22431-36a8-4265-aeed-15c126a402b3",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "795f4ef7-1bd6-4f23-b783-06be143e0625",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "ee0eab3f-929c-4bcc-9bb2-11170b370344",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "5166266e-dc1e-457a-908a-510ce8541c3c",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              },
+              {
+                "parameters": {
+                  "max_completion_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "max_tokens": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "reasoning_effort": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "seed": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "temperature": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  },
+                  "top_p": {
+                    "effective": null,
+                    "requested": null,
+                    "sent": false,
+                    "verification": "unverified"
+                  }
+                },
+                "request_id": "3099c1d2-7460-4396-ab30-ae2b5d889d2e",
+                "requested_model": "ydy-kimi-K3",
+                "server_reported_model": "kimi-k3",
+                "stream": true,
+                "version": "model-execution/v1"
+              }
+            ],
+            "task_evidence_feedback": true,
+            "worker_version": "0.1.0"
+          },
+          "browser_evidence": {
+            "sources": [
+              {
+                "call_id": "browser_v2_run_3_e167d75d",
+                "characters": 465,
+                "complete": true,
+                "delivered_characters": 465,
+                "document_id": null,
+                "evidence_id": "page_text-04895127afc7fef0",
+                "observation_id": 2,
+                "pointer": null,
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a275140a40-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "{\n  \"context\": \"Booking.com is part of Booking Holdings Inc., the world leader in online travel and related services. Copyright © 1996–2026 Booking.com™. All rights reserved.\",\n  \"context_source\": \"ancestor\",\n  \"found\": true,\n  \"in_active_dialog\": false,\n  \"matched_text\": \"Booking.com is part of Booking Holdings Inc., the world leader in online travel and related services.\",\n  \"query\": \"Booking.com is part of Booking Holdings Inc.\",\n  \"was_in_viewport\": false\n}",
+                "truncation": {
+                  "reason": null,
+                  "truncated": false
+                },
+                "url": "https://www.booking.com/index.en-gb.html?aid=304142&label=mkt123sc-9dce93d6-9cee-4933-8e72-a00ac56834ca&chal_t=1797260577918&force_referer="
+              },
+              {
+                "call_id": "browser_v2_run_3_e167d75d",
+                "characters": 10942,
+                "complete": true,
+                "delivered_characters": 10942,
+                "document_id": null,
+                "evidence_id": "page_text-56138ae327c2d1be",
+                "observation_id": 2,
+                "pointer": null,
+                "scope": "this_source_only_not_the_whole_site",
+                "session_id": "session-000001a275140a40-0000000000000001",
+                "source_kind": "page_text",
+                "target_id": null,
+                "text": "Skip to main content\nSGD\nList your property\nRegister\nSign in\nStays\nFlights\nFlight + Hotel\nCar rental\nAttractions\nTransfers\nFind your next stay\nSearch low prices on hotels, homes and much more...\nSearch in your own words\nSelect dates\nCheck-in date\n—\nCheck-out date\nSelect occupancy\n2 adults · 0 children · 1 room\nSearch\nI'm travelling for work\nWhy Booking.com?\nBook now, pay at the property\nFREE cancellation on most rooms\n300M+ reviews from fellow travellers\nGet trusted information from guests like you\n2+ million properties worldwide\nHotels, guest houses, apartments, and more…\nTrusted customer service you can rely on, 24/7\nWe're always here to help\nOffers\nPromotions, deals and special offers for you\nLate Escape Deal\n15% or more off end-of-year stays\nGet away for less with Late Escape Deals. Book by 7 Jan 2027 for stays between 1 Oct 2026 and 7 Jan 2027.\nSearch deals\n![Luxury cliffside resort with an infinity pool overlooking the ocean.]\nEarly 2027 Deals\n15% or more off stays\nBook for less now, and stay from 1 January until 1 April 2027.\nExplore deals\n![A couple stands beside an infinity pool overlooking the ocean at a tropical beachfront resort.]\nTrending destinations\nMost popular choices for travellers from Singapore\nJohor Bahru\n![Malaysia]\nSingapore\n![Singapore]\nTokyo\n![Japan]\nKuala Lumpur\n![Malaysia]\nSeoul\n![South Korea]\nProperty types unique to Singapore\nStay in style for your next trip\nShophouses\nSentosa resorts\nGarden hotels\nHistoric hotels\nQuay apartments\nShophouse pods\nSocial aparthotels\nStay at our top unique properties\nFrom castles and villas to boats and igloos, we've got it all\nHotel\nLloyd's Inn\nSingapore, Singapore\n8.4\nVery good\n812 reviews\nHotel\nThe Majestic Hotel Kuala Lumpur, Autograph Collection\nKuala Lumpur, Malaysia\n9.0\nSuperb\n2,740 reviews\nHotel\nCheong Fatt Tze - The Blue Mansion\nGeorge Town, Malaysia\n9.3\nSuperb\n1,058 reviews\nHotel\nThe Kuala Lumpur Journal Hotel\nKuala Lumpur, Malaysia\n8.8\nFabulous\n2,543 reviews\nResort\nThe Banjaran Hotsprings Retreat\nIpoh, Malaysia\n9.5\nExceptional\n894 reviews\nHotel\nThe Majestic Malacca, Melaka - Small Luxury Hotels of the World\nMelaka, Malaysia\n8.9\nFabulous\n1,125 reviews\nResort\nNatra Bintan, a Tribute Portfolio Resort\nLagoi, Indonesia\n8.7\nFabulous\n340 reviews\nResort\nThe Lakehouse Cameron Highlands\nRinglet, Malaysia\n8.8\nFabulous\n435 reviews\nHotel\nThe Smokehouse Hotel & Restaurant Cameron Highlands\nCameron Highlands, Malaysia\n8.2\nVery good\n548 reviews\nHotel\nHARRIS Hotel Batam Center\nBatam Center, Indonesia\n8.5\nVery good\n948 reviews\nHotel\nThe Light Hotel Penang\nPerai, Malaysia\n8.7\nFabulous\n1,026 reviews\nResort\nTuri Beach Resort\nNongsa, Indonesia\n7.8\nGood\n938 reviews\nResort\nTanjong Jara Resort, Terengganu - a Small Luxury Hotels of the World\nDungun, Malaysia\n8.9\nFabulous\n533 reviews\nResort\nPangkor Laut Resort - Small Luxury Hotels of the World\nPangkor, Malaysia\n8.6\nFabulous\n607 reviews\nHotel\nHotel Puri Melaka\nMelaka, Malaysia\n8.4\nVery good\n1,180 reviews\nLooking for a ski trip?\nExplore resorts, flights, and more to start planning\nJapanese Mountains\nChubu • Douou • Douhoku and more\nEuropean Alps\nAustrian Alps • Swiss Alps • Italian Alps and more\nNorth American Mountains\nColorado • California • Alberta and more\nCarpathians and Tatras\nTatras • Sudetes Mountain Range • Beskid Mountains and more\nNordics and Lapland\nSvealand • Oppland • Saariselka Ski and more\nPyrenees and Iberia\nPyrénées • South of France • Granada Province and more\nEuropean Mid-Mountains\nHarz • Black Forest • North Hessen and more\nApennines and Balkans\nPirin Mountains • Kopaonik Region • Rila Mountains and more\nSouthern Andes\nPatagonia • Villarrica National Park • Nevados de Chillan and more\nLooking for a beach trip?\nExplore beaches, flights, and more to start planning\nSoutheast Asia\nBali • Phuket Province • Boracay Island and more\nIndian Ocean Islands\nMaldives • Mauritius • Seychelles and more\nCaribbean\nBahamas • Jamaica • Aruba and more\nCentral America\nCosta Rica • Belize • Mexico and more\nOceania and the Pacific Islands\nBora Bora • Fiji • French Polynesia and more\nMediterranean Europe\nGreek Islands • Majorca • Sicily and more\nAtlantic Islands and Coast\nTenerife • Madeira Archipelago • Cape Verde and more\nDeals for the weekend\nSave on stays for 18 December - 20 December\nCrystal Crown Hotel JB\nJohor Bahru, Malaysia\n7.3\nGood\n454 reviews\nLate Escape Deal\n2 nights\nS$ 270\nS$ 165\nOriginal price S$ 270. Current price S$ 165.\nOakwood Premier Raffles Place Singapore\nSingapore, Singapore\n8.7\nFabulous\n2,584 reviews\n2 nights\nS$ 815\nS$ 734\nOriginal price S$ 815. Current price S$ 734.\nWyndham Grand Bangsar Kuala Lumpur\nKuala Lumpur, Malaysia\n8.2\nVery good\n1,424 reviews\n2 nights\nS$ 206\nS$ 166\nOriginal price S$ 206. Current price S$ 166.\nKSL Hot Spring Resort\nJohor Bahru, Malaysia\n7.8\nGood\n1,109 reviews\n2 nights\nS$ 177\nS$ 169\nOriginal price S$ 177. Current price S$ 169.\nQT Singapore\nSingapore, Singapore\n9.0\nSuperb\n1,467 reviews\n2 nights\nS$ 1,213\nS$ 1,031\nOriginal price S$ 1,213. Current price S$ 1,031.\nThe RuMa Hotel and Residences\nKuala Lumpur, Malaysia\n9.3\nSuperb\n3,607 reviews\nLate Escape Deal\n2 nights\nS$ 1,017\nS$ 575\nOriginal price S$ 1,017. Current price S$ 575.\nNew York Hotel\nJohor Bahru, Malaysia\n7.6\nGood\n1,105 reviews\nLate Escape Deal\n2 nights\nS$ 336\nS$ 181\nOriginal price S$ 336. Current price S$ 181.\nKēSa House, The Unlimited Collection managed by The Ascott Limited\nSingapore, Singapore\n8.6\nFabulous\n2,844 reviews\n2 nights\nS$ 429\nS$ 387\nOriginal price S$ 429. Current price S$ 387.\nSanta Grand Signature Kuala Lumpur\nKuala Lumpur, Malaysia\n8.5\nVery good\n10,355 reviews\nLimited-time Deal\n2 nights\nS$ 336\nS$ 216\nOriginal price S$ 336. Current price S$ 216.\nGYDEN STAYCATION #Straits Suites & Residences\nJohor Bahru, Malaysia\n8.3\nVery good\n189 reviews\nLate Escape Deal\n2 nights\nS$ 184\nS$ 153\nOriginal price S$ 184. Current price S$ 153.\nPan Pacific Orchard\nSingapore, Singapore\n8.9\nFabulous\n3,502 reviews\n2 nights\nS$ 1,043\nS$ 939\nOriginal price S$ 1,043. Current price S$ 939.\nDorsett Hartamas Kuala Lumpur\nKuala Lumpur, Malaysia\n8.1\nVery good\n2,266 reviews\n2 nights\nS$ 238\nS$ 196\nOriginal price S$ 238. Current price S$ 196.\nHomes guests love\nDiscover homes\nNĒRO Boutique Hotel\nImerovigli, Greece\n9.7\nExceptional\n162 reviews\nStarting from\nS$ 220\nPrice S$ 220\n7Seasons Apartments Budapest\n06. Terézváros, Budapest, Hungary\n8.9\nFabulous\n9,746 reviews\nStarting from\nS$ 171\nPrice S$ 171\n6 Continents Apartments by Adrez\nPrague 1, Prague, Czech Republic\n8.5\nVery good\n609 reviews\nStarting from\nS$ 164\nPrice S$ 164\nDowntown Synagogue\n07. Erzsébetváros, Budapest, Hungary\n8.8\nFabulous\n136 reviews\nStarting from\nS$ 168\nPrice S$ 168\nLeman Locke\nTower Hamlets, London, United Kingdom\n8.0\nVery good\n1,046 reviews\nStarting from\nS$ 260\nPrice S$ 260\nCasa Portuguesa Prata\nSanta Maria Maior, Lisbon, Portugal\n8.2\nVery good\n169 reviews\nStarting from\nS$ 307\nPrice S$ 307\nFlora Chiado Apartments\nSanta Maria Maior, Lisbon, Portugal\n9.6\nExceptional\n157 reviews\nStarting from\nS$ 517\nPrice S$ 517\nRepubblica Firenze Luxury Apartments | UNA Esperienze\nSanta Maria Novella, Florence, Italy\n9.0\nSuperb\n236 reviews\nStarting from\nS$ 288\nPrice S$ 288\nNew Sugar Loft Apartments\nSanta Teresa, Rio de Janeiro, Brazil\n8.1\nVery good\n884 reviews\nStarting from\nS$ 74\nPrice S$ 74\nNuma Florence Vita\nSanta Maria Novella, Florence, Italy\n9.0\nSuperb\n938 reviews\nStarting from\nS$ 171\nPrice S$ 171\nTravel more, spend less\nSign in, save money\nSave 10% or more at participating properties - just look for the blue Genius label\nSign in\nRegister\nPopular with travellers from Singapore\nDomestic cities\nInternational cities\nRegions\nCountries\nPlaces to stay\nThings to do\nSingapore hotels\nVictoria hotels\nCanada\nJohor Bahru hotels\nMalaysia\nKuala Lumpur hotels\nMalaysia\nSeoul hotels\nSouth Korea\nTokyo hotels\nJapan\nOsaka hotels\nJapan\nHanoi hotels\nVietnam\nChangsha hotels\nChina\nSydney hotels\nAustralia\nYilan City hotels\nTaiwan\nKluang hotels\nMalaysia\nČeský Krumlov hotels\nCzech Republic\nKyoto hotels\nJapan\nPhnom Penh hotels\nCambodia\nBangkok hotels\nThailand\nHakodate hotels\nJapan\nChengdu hotels\nChina\nHong Kong hotels\nHong Kong\nVelānganni hotels\nIndia\nToyama hotels\nJapan\nOita\nKoh Samui\nKrabi Province\nBatam\nUpper Bavaria\nHydra\nDubai Emirate\nKhao Yai\nMalaysia\nSingapore\nJapan\nCanada\nAustralia\nVietnam\nIreland\nIndonesia\nSouth Korea\nChina\nTaiwan\nThailand\nCzech Republic\nCambodia\nSaudi Arabia\nItaly\nSpain\nUnited Arab Emirates\nIndia\nRomania\nServiced Apartments\nRyokans\nFamily Hotels\nCheap hotels\nResorts\nHostels\nLove Hotels\nHomestays\nProperties with Onsen\nB&Bs\nIbis Hotels\nApartments\nFive-Star Hotels\nBarcelona\nSpain\nBrisbane\nAustralia\nLisbon\nPortugal\nLondon\nUnited Kingdom\nDubai\nUnited Arab Emirates\nRome\nItaly\nKraków\nPoland\nMilan\nItaly\nPorto\nPortugal\nLaunceston\nAustralia\nSplit\nCroatia\nGalway\nIreland\nSalzburg\nAustria\nAthens\nGreece\nDenizli\nTurkey\nAirlie Beach\nAustralia\nAbu Dhabi\nUnited Arab Emirates\nBristol\nUnited Kingdom\nWaterford\nIreland\nVienna\nAustria\nOxford\nUnited Kingdom\nBucharest\nRomania\nSperlonga\nItaly\nCairo\nEgypt\nBeijing\nChina\nCountries\nRegions\nCities\nDistricts\nAirports\nHotels\nPlaces of interest\nHoliday Homes\nApartments\nResorts\nVillas\nHostels\nB&Bs\nGuest Houses\nAll destinations\nAll flight destinations\nAll car hire locations\nAll holiday destinations\nTravel tips\nDiscover\nSupport\nManage your trips\nContact Customer Service\nSafety resource centre\nDiscover\nGenius loyalty programme\nSeasonal and holiday deals\nTravel articles\nBooking.com for Business\nTraveller Review Awards\nCar hire\nFlight finder\nRestaurant reservations\nBooking.com for Travel Agents\nTerms and settings\nPrivacy Notice\nTerms of Service\nAccessibility Statement\nPartner dispute\nModern Slavery Statement\nHuman Rights Statement\nPartners\nExtranet login\nPartner help\nList your property\nBecome an affiliate\nAbout\nAbout Booking.com\nHow we work\nSustainability\nPress centre\nCareers\nInvestor relations\nCorporate contact\nContent guidelines and reporting\nSGD\nBooking.com is part of Booking Holdings Inc., the world leader in online travel and related services.\nCopyright © 1996–2026 Booking.com™. All rights reserved.\n![Booking.com]\n![Priceline.com]\n![Kayak]\n![Agoda]\n![OpenTable]\n## Sign in, save money\nSign in, save money\nSign in to\nsave 10% or more\nwith a free Booking.com membership\n[Sign in or register](https://account.booking.com/auth/oauth2?client_id=vO1Kblk7xX9tUn2cpZLS&redirect_uri=https%3A%2F%2Fsecure.booking.com%2Flogin.html%3Fop%3Doauth_return&response_type=code&lang=en-gb&aid=304142&bkng_action=index&prompt=signin&state=UqYCvGPFEvWVYRWY14CghI6WKaNjgCQ4aQB6a-S4H_VP9NjkN_6jnus0UCo7p3DYjxdcTJQmqf91QMe01pCubpWA1vHMfumvatP3XBHFNyZXcSHhJE-uxhmQoVmJnCPVIF3n8sF9CmJzgWrE6yKG9a9w59hGLBrLr5A5QZEAgoJpyeE5RMArpsyKiS4a8xdZOBDM_NV0tbohbBtisTQJyIVSjRmrjmtMe0fBLLBY-liVttb6tFFsQdrLf3qkqvL56UPUlkcQyFJ6-TiQz-LpIvqss8vTZeUzgX3bTL_m2IXj2cBp0wIYb5ZzccRKiNI8l_DzfvfSVjNKUzdKY4rS0H44Xks0INLNtEMS4IhifeBrpc6CnSYmZmZJRFADHlvotF0SVZdXieK5*eyJpZCI6Imdlbml1c19pbmRleF9zaGVldCJ9)\nSign in or register\nVerifying...\n✕\nSigning in to Booking.com\n",
+                "truncation": {
+                  "reason": null,
+                  "truncated": false
+                },
+                "url": "https://www.booking.com/index.en-gb.html?aid=304142&label=mkt123sc-9dce93d6-9cee-4933-8e72-a00ac56834ca&chal_t=1797260577918&force_referer="
+              }
+            ],
+            "version": "browser-evidence/v1"
+          },
+          "browser_instance": {
+            "pid": 72117
+          },
+          "browser_task": {
+            "budget_enforced": true,
+            "constraint_coverage": {
+              "contract_valid": false,
+              "fact_checks": [],
+              "original_task": "Browse Booking's homepage to find out which company it belongs to.",
+              "requirements": [],
+              "unparsed_requirements": "unknown",
+              "verified": false,
+              "version": "browser-constraint-coverage/v1"
+            },
+            "constraint_verification_mode": "audit_only",
+            "constraints": [],
+            "constraints_verified": false,
+            "contract_complete": false,
+            "contract_issues": [
+              "contract_planning_failed_or_timed_out"
+            ],
+            "current_visual_evidence": false,
+            "evidence_delivery": {
+              "current_capture_valid": false,
+              "next": "Reuse applicable evidence; do not recapture the same state.",
+              "retained_capture_count": 0,
+              "semantic_coverage": "audit_only"
+            },
+            "evidence_manifest": null,
+            "evidence_screenshots": [],
+            "features": {
+              "task_evidence_feedback": true
+            },
+            "generation": null,
+            "invalid_calls": 0,
+            "last_effect_status": null,
+            "navigations_used": 1,
+            "no_progress_streak": 0,
+            "observes_used": 0,
+            "obstruction": {
+              "kind": "none"
+            },
+            "page_epoch": null,
+            "page_evidence_count": 2,
+            "page_url": null,
+            "pixels_above": null,
+            "pixels_below": null,
+            "primitive_actions_used": 3,
+            "recovery": {
+              "category": null,
+              "max_same_state_retries": 1,
+              "next": "none",
+              "remaining_operations": 97
+            },
+            "round_trip_limit": 100,
+            "round_trips_remaining": 97,
+            "round_trips_used": 3,
+            "screenshot_state_fingerprint": null,
+            "search_progress": {
+              "candidate_constraints": "unverified",
+              "continuation": null,
+              "coverage_scope": "single_filter_and_sort_scope",
+              "covered_time_range": null,
+              "distinct_candidate_links": 0,
+              "distinct_candidate_links_in_current_scope": 0,
+              "global_exhaustion": "unknown",
+              "history_truncated": false,
+              "new_candidate_links": 0,
+              "new_candidate_links_since_scope_change": 0,
+              "next": "use_observed_pagination_or_scroll_target_for_missing_candidates; no_new_links_does_not_prove_exhaustion",
+              "result_alignment": null,
+              "result_scope_generation": 0,
+              "result_status": null,
+              "sort_evidence": null,
+              "sort_monotonicity": "unverified",
+              "visited_page_count": 0
+            },
+            "sequence": 3,
+            "stale_recovery_count": 0,
+            "status": "ready",
+            "submission_stage": null,
+            "submission_status": null,
+            "surface": null,
+            "task_evidence_hint": null,
+            "verification_usage": {
+              "completion_tokens": 1233,
+              "missing_usage": 1,
+              "model_requests": [
+                {
+                  "parameters": {
+                    "max_completion_tokens": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "max_tokens": {
+                      "effective": null,
+                      "requested": 2048,
+                      "sent": true,
+                      "verification": "unverified"
+                    },
+                    "reasoning_effort": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "seed": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "temperature": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    },
+                    "top_p": {
+                      "effective": null,
+                      "requested": null,
+                      "sent": false,
+                      "verification": "unverified"
+                    }
+                  },
+                  "request_id": "9366bd02-eaa5-4185-b790-10297b557b31",
+                  "requested_model": "ydy-kimi-K3",
+                  "server_reported_model": "kimi-k3",
+                  "stream": false,
+                  "version": "model-execution/v1"
+                }
+              ],
+              "prompt_tokens": 353,
+              "requests": 2,
+              "token_budget": 32000,
+              "verifier_model": null
+            },
+            "version": "v1",
+            "visual_evidence_count": 0,
+            "visual_reads_used": 0
+          },
+          "continuation": {
+            "base_observation_id": 2,
+            "delta_fallback_reason": "navigation_changed",
+            "generation": 8,
+            "kind": "observe_delta",
+            "next_arguments": {
+              "delta_from_observation_id": 2,
+              "mode": "interactive",
+              "projection": "semantic_v1",
+              "session_id": "session-000001a275140a40-0000000000000001"
+            },
+            "next_tool": "browser_observe",
+            "snapshot_kind": "full",
+            "source": "post_observe"
+          },
+          "host_policy": {
+            "build": {
+              "core_version": "0.1.0",
+              "features": {
+                "control_guidance": true,
+                "cookie_policy": "user_decision",
+                "evidence_recovery": true,
+                "popup_guidance": true
+              },
+              "protocol_version": "2025-11-25",
+              "sidecar_version": "0.1.0-alpha.1"
+            },
+            "diagnostic_reasons": [
+              "preview_truncated",
+              "target_missing"
+            ],
+            "dispatch": {
+              "execution_count_status": "unknown_unless_reported_by_sidecar",
+              "host_calls": 1,
+              "navigation_retries": 0,
+              "primitive_actions_executed": null
+            },
+            "document_generation": 1,
+            "next_action": "use_returned_bounded_results_without_repeating_the_same_read",
+            "page_epoch": 2,
+            "read_result_compacted": false,
+            "read_result_delivered_characters": 465,
+            "read_result_ready": true,
+            "recovery": {
+              "elapsed_ms": 2550,
+              "error": null,
+              "gap": "target_missing",
+              "host_read_requests": 1,
+              "outcome": "recovered",
+              "plan": "body_text",
+              "returned_bytes": 13801,
+              "scope": "one_bounded_read_only_plan_per_observation",
+              "skipped_reason": null,
+              "stabilized": false
+            },
+            "semantic_coverage": "recovered",
+            "semantic_reason": "page_body_text_recovered",
+            "state": "ready",
+            "targeted_dom_fallback_used": false,
+            "text_reads": []
+          },
+          "protocol_version": "browser-use-service/v1alpha5",
+          "request_id": "mcp-4",
+          "result": {
+            "capability_id": "run",
+            "output": {
+              "batch": {
+                "final_focus_target_id": "C67E6EAC92C554D4913819505BF1FBB4",
+                "final_url": "https://www.booking.com/index.en-gb.html?aid=304142&label=mkt123sc-9dce93d6-9cee-4933-8e72-a00ac56834ca&chal_t=1797260577918&force_referer=",
+                "finished_at_ms": 1797260599937,
+                "initial_focus_target_id": "C67E6EAC92C554D4913819505BF1FBB4",
+                "initial_url": "https://www.booking.com/index.en-gb.html?aid=304142&label=mkt123sc-9dce93d6-9cee-4933-8e72-a00ac56834ca&chal_t=1797260577918&force_referer=",
+                "results": [
+                  {
+                    "action_index": 0,
+                    "action_name": "find_text",
+                    "duration_ms": 1,
+                    "effect": "local_page",
+                    "finished_at_ms": 1797260599933,
+                    "page_generation": 7,
+                    "result": {
+                      "attachments": null,
+                      "error": null,
+                      "extracted_content": "{\n  \"context\": \"Booking.com is part of Booking Holdings Inc., the world leader in online travel and related services. Copyright © 1996–2026 Booking.com™. All rights reserved.\",\n  \"context_source\": \"ancestor\",\n  \"found\": true,\n  \"in_active_dialog\": false,\n  \"matched_text\": \"Booking.com is part of Booking Holdings Inc., the world leader in online travel and related services.\",\n  \"query\": \"Booking.com is part of Booking Holdings Inc.\",\n  \"was_in_viewport\": false\n}",
+                      "images": null,
+                      "include_extracted_content_only_once": false,
+                      "include_in_memory": false,
+                      "is_done": false,
+                      "judgement": null,
+                      "long_term_memory": null,
+                      "metadata": null,
+                      "success": null
+                    },
+                    "started_at_ms": 1797260599932
+                  }
+                ],
+                "started_at_ms": 1797260599932,
+                "stopped_at": null,
+                "stopped_reason": "completed"
+              },
+              "post_observe": {
+                "delivery": {
+                  "full_mode_flag": "--full-observe-output",
+                  "mode": "compact",
+                  "omitted_duplicated_state_fields": [
+                    "llm_representation",
+                    "markdown",
+                    "selector_map",
+                    "nodes",
+                    "ax_nodes",
+                    "screenshot",
+                    "tabs",
+                    "url",
+                    "title",
+                    "page_info",
+                    "browser_errors"
+                  ],
+                  "projection_version": "browser-use-model-observation/v1alpha3"
+                },
+                "generation": 8,
+                "model": {
+                  "base_observation_id": 1,
+                  "blocking_dialog": {
+                    "blocking": true,
+                    "kind": "html_dialog",
+                    "message": "",
+                    "title": "Window offering discounts of 10% or more when you sign in to Booking.com"
+                  },
+                  "body_text_recovered": true,
+                  "budget": {
+                    "estimated_tokens": 1687,
+                    "estimated_total_bytes": 5527,
+                    "host_enriched": true,
+                    "max_characters": 8000,
+                    "max_tokens": 1800,
+                    "omitted": {
+                      "attributes": 449,
+                      "budget_nodes": 600,
+                      "decorative_svg_nodes": 8,
+                      "non_content_nodes": 192,
+                      "selector_details": 260,
+                      "visual_regions": 301
+                    },
+                    "reserved_transport_bytes": 4096,
+                    "serialized_bytes": 1431,
+                    "truncated": true
+                  },
+                  "capture": {
+                    "accessibility": "success",
+                    "dom": "success",
+                    "incomplete": false,
+                    "navigation_or_tree_changed": false,
+                    "screenshot": "skipped",
+                    "stale_action_guard": "latest_observation_and_generation_required; navigation_invalidates_element_ids"
+                  },
+                  "delta_fallback_reason": "navigation_changed",
+                  "generation": 8,
+                  "mode": "interactive",
+                  "observation_id": 2,
+                  "projection_version": "browser-use-model-observation/v1alpha3",
+                  "snapshot_kind": "full",
+                  "text": "Skip to main content\nSGD\nList your property\nRegister\nSign in\nStays\nFlights\nFlight + Hotel\nCar rental\nAttractions\nTransfers\nFind your next stay\nSearch low prices on hotels, homes and much more...\nSearch in your own words\nSelect dates\nCheck-in date\n—\nCheck-out date\nSelect occupancy\n2 adults · 0 children · 1 room\nSearch\nI'm travelling for work\nWhy Booking.com?\nBook now, pay at the property\nFREE cancellation on most rooms\n300M+ reviews from fellow travellers\nGet trusted information from guests like you\n2+ million properties worldwide\nHotels, guest houses, apartments, and more…\nTrusted customer service you can rely on, 24/7\nWe're always here to help\nOffers\nPromotions, deals and special offers for you\nLate Escape Deal\n15% or more off end-of-year stays\nGet away for less with Late Escape Deals. Book by 7 Jan 2027 for stays between 1 Oct 2026 and 7 Jan 2027.\nSearch deals\n![Luxury cliffside resort with an infinity pool overlooking the ocean.]\nEarly 2027 Deals\n15% or more off stays\nBook for less now, and stay from 1 January until 1 April 2027.\nExplore deals\n![A couple stands beside an infinity pool overlooking the ocean at a tropical bea",
+                  "title": "Booking.com | Official site | The best hotels, flights, car rentals & accommodations",
+                  "url": "https://www.booking.com/index.en-gb.html?aid=304142&label=mkt123sc-9dce93d6-9cee-4933-8e72-a00ac56834ca&chal_t=1797260577918&force_referer=",
+                  "visual_regions": [
+                    {
+                      "bounds": {
+                        "height": 18.0,
+                        "width": 95.1796875,
+                        "x": 194.5,
+                        "y": 4615.5
+                      },
+                      "frame_id": "C67E6EAC92C554D4913819505BF1FBB4",
+                      "kind": "suspected_occlusion",
+                      "reason": "interactive_bounds_are_covered_or_propagated",
+                      "target_id": "C67E6EAC92C554D4913819505BF1FBB4"
+                    }
+                  ]
+                },
+                "observation_id": 2,
+                "state": {
+                  "budget": {
+                    "delivered_characters": 63299,
+                    "estimated_tokens": 15825,
+                    "max_ax_nodes": 600,
+                    "max_characters": 120000,
+                    "max_nodes": 800,
+                    "max_tokens": 30000,
+                    "truncation_reason": "max_nodes"
+                  },
+                  "capture_versions": {
+                    "after": {
+                      "cache_generation": 7,
+                      "dom_tree_version": 7,
+                      "frame_tree_version": 78,
+                      "lifecycle_event_count": 130,
+                      "navigation_version": 2,
+                      "session_count": 5,
+                      "target_count": 6
+                    },
+                    "before": {
+                      "cache_generation": 7,
+                      "dom_tree_version": 7,
+                      "frame_tree_version": 78,
+                      "lifecycle_event_count": 130,
+                      "navigation_version": 2,
+                      "session_count": 5,
+                      "target_count": 6
+                    }
+                  },
+                  "captured_at_ms": 1797260602260,
+                  "compatibility_version": "browser-use-dom/v1alpha3",
+                  "generation": 8,
+                  "navigation_or_tree_changed_during_capture": false,
+                  "observation_incomplete": false,
+                  "truncated": true
+                }
+              },
+              "post_observe_error": null,
+              "post_wait": null,
+              "post_wait_error": null
+            },
+            "screenshot_delivery": {
+              "allowed": true,
+              "delivered_encoded_bytes": 0,
+              "image_entered_model_input": null,
+              "images_processed": 0,
+              "images_resized": 0,
+              "masks_applied": 0,
+              "original_encoded_bytes": 0,
+              "reason": null,
+              "requested": false
+            }
+          },
+          "service_telemetry": {
+            "artifact_count": 0,
+            "browser_effect_attempt_count": 1,
+            "full_observation_count": 1,
+            "model_estimated_tokens": 1382,
+            "model_projection_bytes": 1431,
+            "omitted_attributes": 449,
+            "omitted_budget_nodes": 600,
+            "omitted_decorative_svg_nodes": 8,
+            "omitted_non_content_nodes": 192,
+            "omitted_selector_details": 260,
+            "omitted_visual_regions": 301,
+            "raw_result_bytes": 1051701,
+            "request_bytes": 697,
+            "result_bytes": 1051701,
+            "retry_count": 0,
+            "screenshot_bytes": 0,
+            "service_ms": 2349.7107499999997
+          },
+          "session_id": "session-000001a275140a40-0000000000000001",
+          "telemetry": {
+            "completion_tokens": null,
+            "inter_call_gap_ms": 16091,
+            "mcp_wall_ms": 2354.961792,
+            "model_wait_ms": null,
+            "model_wait_source": "host_required",
+            "payload_bytes": {
+              "content_before_telemetry": 641,
+              "mcp_arguments": 348,
+              "service_request": 697,
+              "structured_before_telemetry": 5280
+            },
+            "prompt_tokens": null,
+            "retry_count": null,
+            "retry_count_source": "host_required",
+            "screenshot_bytes": 0,
+            "serialization_ms": 5.049542,
+            "server_retry_count": 0,
+            "service_ms": 2349.714417,
+            "token_source": "unknown_not_inferred_from_bytes"
+          }
+        },
+        "ok": true
+      },
+      "tool_call_id": "browser_v2_run_3_e167d75d",
+      "type": "tool_end"
+    },
+    {
+      "text": "The",
+      "type": "thinking"
+    },
+    {
+      "text": " find_text confirmed the footer",
+      "type": "thinking"
+    },
+    {
+      "text": " text:",
+      "type": "thinking"
+    },
+    {
+      "text": " \"Booking.com is part of Booking Holdings",
+      "type": "thinking"
+    },
+    {
+      "text": " Inc., the world leader in online travel",
+      "type": "thinking"
+    },
+    {
+      "text": " and related services.\" It",
+      "type": "thinking"
+    },
+    {
+      "text": " was scrolled into view",
+      "type": "thinking"
+    },
+    {
+      "text": " (was_in",
+      "type": "thinking"
+    },
+    {
+      "text": "_viewport: false,",
+      "type": "thinking"
+    },
+    {
+      "text": " but find",
+      "type": "thinking"
+    },
+    {
+      "text": "_text brought it into view",
+      "type": "thinking"
+    },
+    {
+      "text": "). Post-",
+      "type": "thinking"
+    },
+    {
+      "text": "observe recovered",
+      "type": "thinking"
+    },
+    {
+      "text": " page",
+      "type": "thinking"
+    },
+    {
+      "text": " body",
+      "type": "thinking"
+    },
+    {
+      "text": " text. Task",
+      "type": "thinking"
+    },
+    {
+      "text": " complete",
+      "type": "thinking"
+    },
+    {
+      "text": ".",
+      "type": "thinking"
+    },
+    {
+      "max_tokens": 1000000,
+      "percentage": 2.04,
+      "summarized": false,
+      "type": "context_usage",
+      "used_tokens": 20398
+    },
+    {
+      "text": "**答案：Booking.com 属于 Booking Holdings Inc.**\n\n根据 Booking.com 首页页脚的明确文字（已通过 `find_text` 定位并滚动到可视区域）：\n\n> \"Booking.com is part of Booking Holdings Inc., the world leader in online travel and related services. Copyright © 1996–2026 Booking.com™. All rights reserved.\"\n\n任务完成 —— Booking.com 是 **Booking Holdings Inc.**（全球在线旅游及相关服务的领导者）旗下的公司。该证据来自官网首页本身，当前已保留在页面可视区域中。",
+      "type": "assistant_delta"
+    },
+    {
+      "answer": "页面已加载，但内容较为稀疏。我来搜索页面上关于公司归属的信息，通常在页脚。**答案：Booking.com 属于 Booking Holdings Inc.**\n\n根据 Booking.com 首页页脚的明确文字（已通过 `find_text` 定位并滚动到可视区域）：\n\n> \"Booking.com is part of Booking Holdings Inc., the world leader in online travel and related services. Copyright © 1996–2026 Booking.com™. All rights reserved.\"\n\n任务完成 —— Booking.com 是 **Booking Holdings Inc.**（全球在线旅游及相关服务的领导者）旗下的公司。该证据来自官网首页本身，当前已保留在页面可视区域中。",
+      "cancelled": false,
+      "type": "done"
+    }
+  ],
+  "session_id": "webvoyager-6c62be9e34c36fc65da5153154ec5d11"
+}
