@@ -1,6 +1,6 @@
 # WebVoyager evaluation report
 
-**Lingxi AI Assistant (Kimi-K3) achieved 570/615 (92.68%)** on a fixed 615-task WebVoyager subset. This result is self-reported by China Mobile (Hangzhou) Information Technology Co., Ltd (中移（杭州）信息技术有限公司) on December 15, 2026.
+**Lingxi AI Assistant (Kimi-K3) achieved 570/615 (92.68%)** on a fixed 615-task WebVoyager subset. This result is self-reported by China Mobile (Hangzhou) Information Technology Co., Ltd on December 15, 2026.
 
 [Report](REPORT.md) · [All 615 tasks](TASKS.md) · [Methodology](METHODOLOGY.md) · [Attempts](ATTEMPTS.md) · [Evidence](EVIDENCE.md)
 

@@ -1,6 +1,6 @@
 # Lingxi AI Assistant (Kimi-K3) · WebVoyager
 
-**570 of 615 tasks succeeded (92.68%).** China Mobile (Hangzhou) Information Technology Co., Ltd (中移（杭州）信息技术有限公司) reports this system-level result on December 15, 2026. Lingxi AI Assistant is a paid, closed-source product.
+**570 of 615 tasks succeeded (92.68%).** China Mobile (Hangzhou) Information Technology Co., Ltd reports this system-level result on December 15, 2026. Lingxi AI Assistant is a paid, closed-source product.
 
 [Report](REPORT.md) · [All 615 tasks](TASKS.md) · [Methodology](METHODOLOGY.md) · [Attempts](ATTEMPTS.md) · [Evidence](EVIDENCE.md)
 
